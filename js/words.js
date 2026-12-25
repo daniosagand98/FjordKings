@@ -887,4 +887,56 @@ Oczko w głowie|Apple of your eye|Øyestenen|Numylėtinė
 Ulepszaj jedną wybraną kartę.|Upgrade one chosen card.|Oppgrader ett utvalgt kort.|Tobulink vieną pasirinktą kortą.
 Cała banda w formie|The whole gang in shape|Hele gjengen i form|Visa gauja formoje
 Ulepszaj wszystkie # kart do tego samego poziomu.|Upgrade all # cards to the same level.|Oppgrader alle # kortene til samme nivå.|Tobulink visas # kortų iki to paties lygio.
+Muzyka|Music|Musikk|Muzika
+Konto|Account|Konto|Paskyra
+Zalogowano jako:|Signed in as:|Logget inn som:|Prisijungta kaip:
+Zmień hasło|Change password|Bytt passord|Keisti slaptažodį
+Nowe hasło|New password|Nytt passord|Naujas slaptažodis
+Zapisz hasło|Save password|Lagre passord|Išsaugoti slaptažodį
+Zapisuję...|Saving...|Lagrer...|Saugoma...
+Hasło zmienione.|Password changed.|Passordet er byttet.|Slaptažodis pakeistas.
+Wyloguj się|Sign out|Logg ut|Atsijungti
+Zaloguj się|Sign in|Logg inn|Prisijungti
+Załóż konto|Create account|Opprett konto|Sukurti paskyrą
+Nie pamiętam hasła|Forgot password|Glemt passord|Pamiršau slaptažodį
+E-mail|Email|E-post|El. paštas
+Hasło|Password|Passord|Slaptažodis
+Pokaż|Show|Vis|Rodyti
+Ukryj|Hide|Skjul|Slėpti
+Imię twojego wikinga|Your viking's name|Navnet på vikingen din|Tavo vikingo vardas
+Hasło: co najmniej # znaków.|Password: at least # characters.|Passord: minst # tegn.|Slaptažodis: bent # simboliai.
+Mam już konto|I already have an account|Jeg har allerede konto|Jau turiu paskyrą
+Nie pamiętasz hasła?|Forgot your password?|Glemt passordet?|Pamiršai slaptažodį?
+Podaj e-mail, a wyślemy ci link do ustawienia nowego.|Enter your email and we'll send you a link to set a new one.|Skriv inn e-posten din, så sender vi deg en lenke for å lage et nytt.|Įvesk el. paštą ir atsiųsime nuorodą naujam slaptažodžiui nustatyti.
+Wyślij link|Send link|Send lenke|Siųsti nuorodą
+Wróć do logowania|Back to sign in|Tilbake til innlogging|Grįžti į prisijungimą
+Ustaw nowe hasło|Set a new password|Lag nytt passord|Nustatyk naują slaptažodį
+Sprawdź pocztę|Check your email|Sjekk e-posten|Patikrink el. paštą
+Wysłaliśmy link na adres:|We sent a link to:|Vi har sendt en lenke til:|Nuorodą išsiuntėme adresu:
+Kliknij go, żeby potwierdzić konto. Zajrzyj też do spamu.|Click it to confirm your account. Check your spam folder too.|Klikk på den for å bekrefte kontoen. Sjekk søppelposten også.|Spustelėk ją, kad patvirtintum paskyrą. Patikrink ir šlamšto aplanką.
+Wyślij jeszcze raz|Send again|Send på nytt|Siųsti dar kartą
+Jeśli ten adres ma konto, wysłaliśmy na niego link:|If this address has an account, we sent a link to:|Hvis denne adressen har en konto, har vi sendt en lenke til:|Jei šis adresas turi paskyrą, nuorodą išsiuntėme adresu:
+Kliknij go i ustaw nowe hasło. Zajrzyj też do spamu.|Click it and set a new password. Check your spam folder too.|Klikk på den og lag et nytt passord. Sjekk søppelposten også.|Spustelėk ją ir nustatyk naują slaptažodį. Patikrink ir šlamšto aplanką.
+Brak połączenia|No connection|Ingen forbindelse|Nėra ryšio
+Nie mogę połączyć się z serwerem gry. Sprawdź internet.|Can't reach the game server. Check your internet.|Får ikke kontakt med spillserveren. Sjekk nettet.|Nepavyksta prisijungti prie žaidimo serverio. Patikrink internetą.
+Spróbuj ponownie|Try again|Prøv igjen|Bandyti dar kartą
+Wysłane. Daj poczcie chwilę.|Sent. Give it a moment.|Sendt. Gi det et øyeblikk.|Išsiųsta. Palauk akimirką.
+Wpisz poprawny adres e-mail.|Enter a valid email address.|Skriv inn en gyldig e-postadresse.|Įvesk teisingą el. pašto adresą.
+Wpisz imię swojego wikinga.|Enter your viking's name.|Skriv inn navnet på vikingen din.|Įvesk savo vikingo vardą.
+Wpisz hasło.|Enter your password.|Skriv inn passordet.|Įvesk slaptažodį.
+Hasło musi mieć co najmniej # znaków.|The password must have at least # characters.|Passordet må ha minst # tegn.|Slaptažodį turi sudaryti bent # simboliai.
+Zły e-mail albo hasło.|Wrong email or password.|Feil e-post eller passord.|Neteisingas el. paštas arba slaptažodis.
+Najpierw potwierdź adres. Link jest w e-mailu od nas.|Confirm your address first. The link is in our email.|Bekreft adressen først. Lenken er i e-posten fra oss.|Pirmiausia patvirtink adresą. Nuoroda yra mūsų laiške.
+Ten e-mail ma już konto. Zaloguj się.|This email already has an account. Sign in.|Denne e-posten har allerede en konto. Logg inn.|Šis el. paštas jau turi paskyrą. Prisijunk.
+To hasło jest za słabe. Wymyśl dłuższe.|This password is too weak. Pick a longer one.|Passordet er for svakt. Velg et lengre.|Slaptažodis per silpnas. Sugalvok ilgesnį.
+Nowe hasło musi być inne niż stare.|The new password must be different from the old one.|Det nye passordet må være ulikt det gamle.|Naujas slaptažodis turi skirtis nuo seno.
+Za dużo e-maili naraz. Spróbuj za godzinę.|Too many emails at once. Try again in an hour.|For mange e-poster på én gang. Prøv om en time.|Per daug laiškų iš karto. Bandyk po valandos.
+Za dużo prób. Odczekaj kilka minut.|Too many attempts. Wait a few minutes.|For mange forsøk. Vent noen minutter.|Per daug bandymų. Palauk kelias minutes.
+Ten adres e-mail wygląda na błędny.|This email address looks wrong.|Denne e-postadressen ser feil ut.|Šis el. pašto adresas atrodo neteisingas.
+Wysyłka e-maili nie jest jeszcze ustawiona. Napisz do autora gry.|Email sending isn't set up yet. Contact the game's author.|E-post er ikke satt opp ennå. Kontakt spillets skaper.|El. laiškų siuntimas dar nenustatytas. Parašyk žaidimo autoriui.
+Zakładanie kont jest teraz wyłączone.|Creating accounts is currently turned off.|Kontoopprettelse er slått av nå.|Paskyrų kūrimas šiuo metu išjungtas.
+Ten link już wygasł. Wyślij nowy.|This link has expired. Send a new one.|Denne lenken er utløpt. Send en ny.|Ši nuoroda nebegalioja. Siųsk naują.
+To konto jest zablokowane.|This account is blocked.|Denne kontoen er sperret.|Ši paskyra užblokuota.
+Brak połączenia. Sprawdź internet.|No connection. Check your internet.|Ingen forbindelse. Sjekk nettet.|Nėra ryšio. Patikrink internetą.
+Coś poszło nie tak. Spróbuj jeszcze raz.|Something went wrong. Try again.|Noe gikk galt. Prøv igjen.|Kažkas nepavyko. Bandyk dar kartą.
 `.trim().split('\n').map(l=>l.split('|'));
