@@ -1,0 +1,890 @@
+/* SŁOWNIK: polski | angielski | norweski (bokmål) | litewski. # to liczba, {a} {b} to fragmenty tłumaczone osobno. */
+window.WORDS=`
+# drewno|# wood|# tømmer|# medienos
+# żelazo|# iron|# jern|# geležies
+# łososie|# salmon|# laks|# lašišų
+# miodu|# mead|# mjød|# midaus
+# miodu na początku bitwy|# mead at the start of battle|# mjød ved kampstart|# midaus mūšio pradžioje
+# oszczędza baterię, # szybciej grzeje telefon.|# saves battery, # heats the phone faster.|# sparer batteri, # varmer opp telefonen raskere.|# taupo bateriją, # greičiau kaitina telefoną.
+#% obrażeń budynkom|#% damage to buildings|#% skade på bygninger|#% žalos pastatams
+#% obrażeń celom poniżej połowy życia|#% damage to targets below half health|#% skade på mål under halv helse|#% žalos taikiniams, turintiems mažiau nei pusę gyvybių
+#% obrażeń latającym|#% damage to flyers|#% skade på flygende|#% žalos skraidantiems
+#% obrażeń latającym, zasięg strzelców #%|#% damage to flyers, shooters' range #%|#% skade på flygende, skytternes rekkevidde #%|#% žalos skraidantiems, šaulių nuotolis #%
+#% obrażeń wojownikom|#% damage to warriors|#% skade på krigere|#% žalos kariams
+#. Dowodzisz z łodzi.|#. You command from the ship.|#. Du leder fra skipet.|#. Vadovauji iš laivo.
+#. Lewa|#. Left|#. Venstre|#. Kairysis
+#. Prawa|#. Right|#. Høyre|#. Dešinysis
+#. Środkowa|#. Middle|#. Midten|#. Vidurinis
+#. Przy bramie|#. By the gate|#. Ved porten|#. Prie vartų
+#. Przeciągnij kartę na plażę.|#. Drag a card onto the beach.|#. Dra et kort til stranden.|#. Nutempk kortą į paplūdimį.
+#. Zaklęcia|#. Spells|#. Trylleformler|#. Burtai
+A ty kiedy ślub?|And when are YOU getting married?|Og når skal DU gifte deg?|O tavo vestuvės kada?
+Adres: „góra, tam gdzie grzmi”.|Address: “the mountain, where it thunders”.|Adresse: «fjellet, der det tordner».|Adresas: „kalnas, ten, kur griaudi“.
+Amulet|Amulet|Amulett|Amuletas
+Anuluj|Cancel|Avbryt|Atšaukti
+Astrid Bez Paragonu|Astrid No-Receipt|Astrid Uten Kvittering|Astrida Be Čekio
+Atak|Attack|Angrep|Puolimas
+Atakuj, ja jeszcze szukam butów.|Go ahead and attack, I'm still looking for my boots.|Bare angrip, jeg leter fortsatt etter støvlene.|Pulk, aš dar ieškau batų.
+Atrapa!|A decoy!|En attrapp!|Apgaulė!
+Auto|Auto|Auto|Auto
+Auto samo pilnuje płynności. #K bardzo obciąża telefon.|Auto keeps the game smooth by itself. #K is very heavy for a phone.|Auto holder spillet jevnt av seg selv. #K er svært tungt for telefonen.|Auto pats prižiūri sklandumą. #K labai apkrauna telefoną.
+Awizo. Odbiór w poniedziałek.|Missed delivery. Pick-up on Monday.|Hentelapp. Kan hentes på mandag.|Neradome namuose. Atsiimti pirmadienį.
+BEEE!|BAAA!|BÆÆÆ!|BEEE!
+Babcia Helga|Granny Helga|Bestemor Helga|Močiutė Helga
+Babcia Helga nie jest zła. Jest rozczarowana.|Granny Helga isn't angry. She's disappointed.|Bestemor Helga er ikke sint. Hun er skuffet.|Močiutė Helga nepyksta. Ji nusivylusi.
+Babcia Helga prosi|Granny Helga asks|Bestemor Helga ber om|Močiutė Helga prašo
+Babcia Helga: pokaż albo zwiń cel|Granny Helga: show or hide the goal|Bestemor Helga: vis eller skjul målet|Močiutė Helga: rodyti arba slėpti tikslą
+Bardzo mocno rani do trzech naziemnych wrogów.|Badly wounds up to three ground enemies.|Skader opptil tre bakkefiender svært hardt.|Labai stipriai sužeidžia iki trijų antžeminių priešų.
+Barszcz ze wszystkiego|Everything Soup|Suppe av alt mulig|Barščiai iš visko
+Beczka|Keg|Tønne|Statinė
+Beczka Miodu|Keg of Mead|Mjødtønne|Midaus statinė
+Beczka dopłynęła pierwsza. Sama.|The barrel arrived first. On its own.|Tønna kom først i mål. Alene.|Statinė atplaukė pirma. Viena.
+Berserk|Berserker|Berserk|Berserkas
+Berserk w Gaciach|Berserker in Undies|Berserk i underbuksa|Berserkas su apatiniais
+Bez perka|No perk|Ingen egenskap|Be savybės
+Bez pułapki|No trap|Ingen felle|Be spąstų
+Bez skilla|No skill|Ingen ferdighet|Be įgūdžio
+Bez spodni, bez strachu|No Pants, No Fear|Uten bukser, uten frykt|Be kelnių, be baimės
+Biegnie, wybucha i zabiera ze sobą całą okolicę. Jednorazowy.|Runs, explodes and takes the whole neighbourhood with it. Single use.|Løper, eksploderer og tar med seg hele nabolaget. Engangsbruk.|Bėga, sprogsta ir pasiima visą apylinkę. Vienkartinis.
+Bjorn Zapomniał Hełmu|Bjorn Forgot-His-Helmet|Bjørn Glemte Hjelmen|Bjornas Pamiršo Šalmą
+Bohater|Hero|Helt|Herojus
+Bohater wrócił!|The hero is back!|Helten er tilbake!|Herojus grįžo!
+Bomba|Bomb|Bombe|Bomba
+Brak|Off|Av|Nėra
+Broda|Beard|Skjegg|Barzda
+Broda z wodorostów|Seaweed Beard|Tangskjegg|Jūržolių barzda
+Broń|Weapon|Våpen|Ginklas
+Budowa trwa, jeszcze|Under construction,|Bygges, det gjenstår|Statoma, liko
+Budynek|Building|Bygning|Pastatas
+Budynek. Co # sekund wybiega z niego wojownik.|A building. A warrior runs out every # seconds.|En bygning. Hvert #. sekund løper en kriger ut.|Pastatas. Kas # sekundes iš jo išbėga karys.
+Buduję mapę...|Building the map...|Bygger kartet...|Statau žemėlapį...
+Bujna|Bushy|Fyldig|Vešli
+Burzyciele|Wreckers|Rivere|Griovėjai
+Burzyciele silniejsi o #% (Kłoda, Troll, Bomba)|Wreckers #% stronger (Log, Troll, Bomb)|Rivere #% sterkere (Stokk, Troll, Bombe)|Griovėjai #% stipresni (Rąstas, Trolis, Bomba)
+But znaleziony. Mieszkał w nim jeż.|Boot found. A hedgehog lived in it.|Støvelen er funnet. Det bodde et pinnsvin i den.|Batas rastas. Jame gyveno ežys.
+Buty|Boots|Støvler|Batai
+Było blisko|So close|Det var nære på|Buvo arti
+CHATA PADŁA!|THE HALL IS DOWN!|HALLEN HAR FALT!|TROBA KRITO!
+Cel wykonany: {a}|Goal completed: {a}|Mål fullført: {a}|Tikslas pasiektas: {a}
+Celowałem w drugiego!|I was aiming at the other one!|Jeg siktet på han andre!|Taikiausi į kitą!
+Chata #|Hall #|Hall #|Troba #
+Chata jarla|Jarl's Hall|Jarlens hall|Jarlo troba
+Cienie|Shadows|Skygger|Šešėliai
+Ciosy obszarowe sięgają o #% dalej|Area attacks reach #% further|Områdeangrep når #% lenger|Plotiniai smūgiai siekia #% toliau
+Ciotka|Aunt|Tante|Teta
+Cisza|Silent|Stille|Tyla
+Co cię bawiło, a co denerwowało?|What was fun and what was annoying?|Hva var gøy, og hva var irriterende?|Kas linksmino, o kas erzino?
+Co poprawić?|What should be improved?|Hva bør bli bedre?|Ką patobulinti?
+Co trafi, to na chwilę zamarza.|Whatever it hits freezes for a moment.|Det den treffer, fryser et øyeblikk.|Į ką pataiko, tas akimirkai sušąla.
+Cykl dnia i nocy|Day and night cycle|Dag og natt|Dienos ir nakties ciklas
+Czapka z bobra|Beaver Hat|Beverlue|Bebro kepurė
+Czas serwera|Server time|Servertid|Serverio laikas
+Czas:|Time:|Tid:|Laikas:
+DOGRYWKA!|OVERTIME!|EKSTRAOMGANG!|PRATĘSIMAS!
+Dalej|Next|Neste|Toliau
+Dalej się nie da. Rozbuduj kuźnię.|That's the limit. Upgrade the forge.|Lenger går det ikke. Bygg ut smia.|Toliau nebegalima. Tobulink kalvę.
+Desant|Landing|Landgang|Desantas
+Desant: ocena # na #|Landing: # out of #|Landgang: # av #|Desantas: # iš #
+Deska do krojenia|Chopping Board|Skjærefjøl|Pjaustymo lenta
+Deszcz strzał|Rain of Arrows|Pilregn|Strėlių lietus
+Deszcz Łososi|Salmon Rain|Lakseregn|Lašišų lietus
+Do boju!|To battle!|Til kamp!|Į mūšį!
+Do osady|To the village|Til landsbyen|Į kaimą
+Do plecaka|To backpack|I sekken|Į kuprinę
+Do roboty|Back to work|Til arbeidet|Prie darbo
+Do szesnastej i ani minuty dłużej!|Until four o'clock and not a minute longer!|Til klokka fire og ikke et minutt lenger!|Iki ketvirtos ir nė minutės ilgiau!
+Do talii|Add to deck|Til kortstokken|Į kaladę
+Do łodzi!|To the ship!|Til skipet!|Į laivą!
+Dobierz talię, talenty i przedmioty tak, żeby mu przeszkadzały.|Pick a deck, talents and items that ruin his day.|Velg kort, talenter og utstyr som ødelegger dagen hans.|Parink kaladę, talentus ir daiktus, kurie sugadins jam dieną.
+Dobijanie z grzeczności|Polite Finisher|Høflig nådestøt|Mandagus pribaigimas
+Doczepiana broda|Clip-on Beard|Løsskjegg|Prisegama barzda
+Dodaj do kolejki do poziomu #|Queue upgrade to level #|Legg i kø til nivå #|Į eilę iki # lygio
+Dodaj punkt: {a}|Add a point: {a}|Legg til et poeng: {a}|Pridėti tašką: {a}
+Dodaj pułapkę|Add a trap|Legg til felle|Pridėti spąstus
+Okrzyk dowódcy silniejszy o #%, w Potyczce # miodu na start|War cry #% stronger; in Skirmish # mead at the start|Kampropet #% sterkere; i Trefning # mjød ved start|Vado šūksnis #% stipresnis, Susirėmime # midaus pradžioje
+Dokładne|Detailed|Detaljerte|Tikslūs
+Domyślne|Defaults|Standard|Numatytieji
+Donośne gardło|Booming Voice|Kraftig røst|Skardi gerklė
+Dopłynąłeś, i to nawet do brzegu!|You made it, all the way to the shore!|Du kom fram, og det helt til land!|Atplaukei, ir net iki kranto!
+Dostajesz|You get|Du får|Gauni
+Dostarcz list Thorowi|Deliver a letter to Thor|Lever et brev til Tor|Įteik laišką Torui
+Doświadczenie: # / #|Experience: # / #|Erfaring: # / #|Patirtis: # / #
+Dowódca już zachrypł|The commander has lost his voice|Høvdingen er hes|Vadas jau užkimo
+Drugie śniadanie|Second Breakfast|Andre frokost|Antrieji pusryčiai
+Drwale tną drzewa i żarty. Lepiej wychodzą im drzewa.|The lumberjacks split logs and sides. They're better at logs.|Tømmerhoggerne feller trær og vitser. Trærne går best.|Medkirčiai skaldo malkas ir juokus. Malkos sekasi geriau.
+Drzwi od szopy|Shed Door|Uthusdør|Daržinės durys
+Durszlak|Colander|Dørslag|Kiaurasamtis
+Dużo|High|Mye|Daug
+Duży może więcej|Go Big|Stort er best|Didelis gali daugiau
+Dwóch strzelców. Co siódma strzała leci w krzaki. Trafiają latające cele.|Two archers. Every seventh arrow ends up in the bushes. They can hit flyers.|To bueskyttere. Hver sjuende pil havner i buskene. Treffer flygende mål.|Du lankininkai. Kas septinta strėlė skrenda į krūmus. Pataiko į skraidančius.
+Dyrygent|Conductor|Dirigent|Dirigentas
+Dzień|Day|Dag|Diena
+Dzwonek krowy|Cowbell|Kubjelle|Karvės varpelis
+Dłuższa ręka|Longer Arm|Lengre arm|Ilgesnė ranka
+Dźwięk|Sound|Lyd|Garsas
+Efekty|Effects|Effekter|Efektai
+Ekipa rozbiórkowa|Demolition Crew|Rivingsgjengen|Griovimo brigada
+Epicka|Epic|Episk|Epinė
+{a}, poziom #|{a}, level #|{a}, nivå #|{a}, # lygis
+{a}: poziom #|{a}: level #|{a}: nivå #|{a}: # lygis
+{a}: ukończono poziom #|{a}: level # finished|{a}: nivå # er ferdig|{a}: pasiektas # lygis
+Fałszywa chata|Fake Cottage|Falsk hytte|Netikra trobelė
+Fiord|Fjord|Fjord|Fjordas
+Garnek|Cooking Pot|Gryte|Puodas
+Gdy w zasięgu jest czterech wrogów, spada na nich grad strzał.|When four enemies are in range, arrows rain down on them.|Når fire fiender er innen rekkevidde, hagler pilene ned.|Kai pasiekiami keturi priešai, ant jų krenta strėlių kruša.
+Gdzie jest pudełko?!|Where's the lunch box?!|Hvor er matboksen?!|Kur dėžutė?!
+Gdzie ją ukryć?|Where to hide it?|Hvor skal den gjemmes?|Kur paslėpti?
+Gniazdo kruków|Raven Nest|Ravnerede|Varnų lizdas
+Gotowe|Done|Ferdig|Atlikta
+Grafika|Graphics|Grafikk|Grafika
+Gruba skóra|Thick Skin|Tykk hud|Stora oda
+Gruby mur|Thick Wall|Tykk mur|Stora siena
+Grupa przewraca się i leży # sekundy.|The group slips and lies down for # seconds.|Gruppen sklir og blir liggende i # sekunder.|Grupė paslysta ir guli # sekundes.
+Gunhilda Głośna|Gunhild the Loud|Gunhild den Høylytte|Gunhilda Garsioji
+Głowa|Head|Hode|Galva
+{a}: puste|{a}: empty|{a}: tom|{a}: tuščia
+Głośny Chrap|Loud-Snore|Høysnork|Garsusis Knarkimas
+Głupi pomysł|Stupid Idea|Dum idé|Kvaila idėja
+Helga|Helga|Helga|Helga
+Hełm|Helmet|Hjelm|Šalmas
+Imię|Name|Navn|Vardas
+Ja tylko sałatkę...|Just a salad for me...|Bare en salat til meg...|Man tik salotų...
+Jadłeś coś dzisiaj?!|Have you eaten today?!|Har du spist i dag?!|Ar šiandien valgei?!
+Jak w wiosce|Same as village|Som i landsbyen|Kaip kaime
+Jak wygrać potyczkę|How to win a skirmish|Slik vinner du en trefning|Kaip laimėti susirėmimą
+Jak zdobyć osadę|How to take a village|Slik tar du en landsby|Kaip užimti kaimą
+Jarl Wielki Ingwar Mały|Jarl Ingvar the Great Small|Jarl Ingvar den Store Lille|Didysis jarlas Ingvaras Mažasis
+Jednym spojrzeniem zamraża cel. Pytaniem też.|Freezes a target with one look. Or one question.|Fryser målet med ett blikk. Eller ett spørsmål.|Vienu žvilgsniu sušaldo taikinį. Klausimu irgi.
+Jego talenty|His talents|Talentene hans|Jo talentai
+Jego talia|His deck|Kortstokken hans|Jo kaladė
+Jego śpiew rani grupę wrogów i ich spowalnia.|His singing hurts a group of enemies and slows them.|Sangen hans skader og sinker en gruppe fiender.|Jo dainavimas žeidžia ir lėtina priešų grupę.
+Jej poziom ogranicza, jak bardzo ulepszysz karty w talii.|Its level limits how far you can upgrade your cards.|Nivået bestemmer hvor mye du kan oppgradere kortene.|Jos lygis riboja, kiek gali patobulinti kortas.
+Jeszcze nic się nie wydarzyło. Podejrzanie spokojnie.|Nothing has happened yet. Suspiciously quiet.|Ingenting har skjedd ennå. Mistenkelig stille.|Dar nieko nenutiko. Įtartinai ramu.
+Jeszcze raz|Again|En gang til|Dar kartą
+Jeż pod tarczą|Hedgehog Under the Shield|Pinnsvin under skjoldet|Ežys po skydu
+Jury jest surowe i ma nożyczki.|The jury is strict and has scissors.|Juryen er streng og har saks.|Komisija griežta ir turi žirkles.
+Język|Language|Språk|Kalba
+Język gry|Game language|Spillets språk|Žaidimo kalba
+Kalosze|Wellies|Gummistøvler|Guminiai batai
+Kamera|Camera|Kamera|Kamera
+Kamień dalej leży. Teraz na tobie.|The stone is still lying there. On top of you.|Steinen ligger der fortsatt. Nå oppå deg.|Akmuo tebeguli. Dabar ant tavęs.
+Kapcie|Slippers|Tøfler|Šlepetės
+Kapsel szczęścia|Lucky Bottle Cap|Lykkekork|Laimės kamštelis
+Karczma|Tavern|Vertshus|Smuklė
+Karczma „Pod Mokrym Łosiem”|The Wet Moose Tavern|Vertshuset Den Våte Elgen|Smuklė „Pas šlapią briedį“
+Kask po dziadku|Grandpa's Hard Hat|Bestefars hjelm|Senelio šalmas
+Katapulta z łososiami|Salmon Catapult|Lakseslynge|Lašišų katapulta
+Każdy kolejny cios w ten sam cel boli bardziej. Tłum go rozprasza.|Each hit on the same target hurts more. Crowds distract him.|Hvert slag mot samme mål gjør mer vondt. Folkemengder forstyrrer ham.|Kiekvienas smūgis tam pačiam taikiniui skauda labiau. Minia jį blaško.
+Klatki na sekundę|Frames per second|Bilder i sekundet|Kadrai per sekundę
+Knut Trzy Drzemki|Knut Three-Naps|Knut Tre Lurer|Knutas Trys Pogulėliai
+Kogo wymienić?|Who gets replaced?|Hvem skal byttes ut?|Ką pakeisti?
+Kolczuga z puszek|Tin-Can Mail|Ringbrynje av bokser|Šarvai iš skardinių
+Kolejka jest pełna (jedna budowa i dwie czekające).|The queue is full (one in progress, two waiting).|Køen er full (én pågår og to venter).|Eilė pilna (viena statyba ir dvi laukia).
+Konie nie walczą, ale dowożą na bitwę. Twoje jednostki poruszają się szybciej.|Horses don't fight, but they drive you to battle. Your units move faster.|Hestene slåss ikke, men de kjører til kampen. Enhetene dine beveger seg raskere.|Arkliai nekovoja, bet nuveža į mūšį. Tavo kariai juda greičiau.
+Kopalnia|Mine|Gruve|Kasykla
+Kopiuj|Copy|Kopier|Kopijuoti
+Koszary|Barracks|Brakke|Kareivinės
+Kotwica po wuju|Uncle's Anchor|Onkels anker|Dėdės inkaras
+Koza uciekła na dach i żąda negocjatora.|The goat is on the roof and demands a negotiator.|Geita har rømt opp på taket og krever en forhandler.|Ožka pabėgo ant stogo ir reikalauja derybininko.
+Koza wróciła. Sołtys dalej na dachu.|The goat is back. The village elder is still on the roof.|Geita er tilbake. Lensmannen er fortsatt på taket.|Ožka grįžo. Seniūnas vis dar ant stogo.
+Koza wygrała negocjacje.|The goat won the negotiations.|Geita vant forhandlingene.|Ožka laimėjo derybas.
+Koło od wozu|Cart Wheel|Vognhjul|Vežimo ratas
+Kra! Słyszałaś?|Caw! Did you hear?|Kra! Har du hørt?|Kra! Ar girdėjai?
+Kronika osady|Village chronicle|Landsbyens krønike|Kaimo kronika
+Kronika wydarzeń|Event log|Hendelseslogg|Įvykių kronika
+Kruki|Ravens|Ravner|Varnos
+Kruki Plotkarki|Gossip Ravens|Sladreravner|Paskalų varnos
+Krzywy Topór|Crooked-Axe|Skjevøks|Kreivas Kirvis
+Królicza łapka|Rabbit's Foot|Kaninpote|Triušio kojelė
+Krótka|Short|Kort|Trumpa
+Kto depcze mi grządki?!|Who's trampling my vegetables?!|Hvem tråkker i kjøkkenhagen min?!|Kas mindo mano lysves?!
+Kto mi zabrał spodnie?!|Who took my trousers?!|Hvem har tatt buksene mine?!|Kas paėmė mano kelnes?!
+Kto powiedział „mały”?!|Who said “small”?!|Hvem sa «liten»?!|Kas pasakė „mažas“?!
+Kto uderzy twoich z bliska, sam obrywa #%|Melee attackers take back #% of the damage|Den som slår dine på nært hold, får #% i retur|Kas trenkia saviškiams iš arti, pats gauna #%
+Kto zabrał środkową?!|Who took the middle one?!|Hvem tok det midterste?!|Kas paėmė vidurinį?!
+Kupcy wymienią każdy surowiec na inny. Uczciwie, jak na kupców.|Merchants swap any resource for another. Honestly, for merchants.|Kjøpmennene bytter alt mot alt. Ærlig, til kjøpmenn å være.|Pirkliai iškeis bet kurią žaliavą į kitą. Sąžiningai, kaip pirkliai.
+Kuźnia|Forge|Smie|Kalvė
+Kąt zmienisz też na mapie: przesuń dwa palce razem w górę albo w dół.|You can also tilt on the map: slide two fingers up or down together.|Du kan også vippe på kartet: dra to fingre sammen opp eller ned.|Kampą gali keisti ir žemėlapyje: slink du pirštus kartu aukštyn arba žemyn.
+Kłoda|Log|Stokk|Rąstas
+Kłoda i Dwóch Kolegów|A Log and Two Mates|En stokk og to kamerater|Rąstas ir du draugeliai
+Lata i tnie obszarowo. W piątki kończy wcześniej.|Flies and slashes groups. Leaves early on Fridays.|Flyr og hogger løs på grupper. Går tidlig på fredager.|Skraido ir kapoja grupes. Penktadieniais baigia anksčiau.
+Latają, więc większość piechoty może tylko krzyczeć.|They fly, so most infantry can only shout at them.|De flyr, så de fleste på bakken kan bare rope.|Jos skraido, tad dauguma pėstininkų gali tik šaukti.
+Leczenie: # → #|Healing: # → #|Helbredelse: # → #|Gydymas: # → #
+Leczy wszystkich swoich w pobliżu. Rosół podaje także wrogom, ale wrzący.|Heals all friends nearby. Serves soup to enemies too, but boiling.|Helbreder alle venner i nærheten. Gir suppe til fiender også, men kokende.|Gydo visus savus netoliese. Sultiniu vaišina ir priešus, tik verdančiu.
+Legendarna|Legendary|Legendarisk|Legendinė
+Legendarny|Legendary|Legendarisk|Legendinis
+Lepkie palce|Sticky Fingers|Klissete fingre|Lipnūs pirštai
+Lewa|Left|Venstre|Kairysis
+Lewa ścieżka|Left path|Venstre sti|Kairysis takas
+Lewa ścieżka przy plaży|Left path by the beach|Venstre sti ved stranden|Kairysis takas prie paplūdimio
+Lewe podejście do bramy|Left approach to the gate|Venstre vei mot porten|Kairysis kelias prie vartų
+lewa|left|venstre|kairysis
+prawa|right|høyre|dešinysis
+środkowa|middle|midten|vidurinis
+przy bramie|by the gate|ved porten|prie vartų
+Lewy. Zapach powinien pomóc.|The left one. The smell should help.|Den venstre. Lukten bør hjelpe.|Kairys. Kvapas turėtų padėti.
+Leży od grudnia do końca lutego.|Lies from December to the end of February.|Ligger fra desember til slutten av februar.|Guli nuo gruodžio iki vasario pabaigos.
+Leży. To właśnie jest podejrzane.|It just lies there. That's what's suspicious.|Den ligger der. Det er nettopp det som er mistenkelig.|Guli. Būtent tai ir įtartina.
+Licznik klatek|Frame counter|Bildeteller|Kadrų skaitiklis
+Lodowa|Ice Tower|Istårn|Ledo bokštas
+Lodowata Ciotka|Icy Aunt|Iskald tante|Ledinė teta
+Losowa|Random|Tilfeldig|Atsitiktinė
+Losowa jest tego samego dnia u wszystkich i widać ją w nocy. Podgląd pokazuje ją każdej nocy.|Random comes on the same day for everyone and shows at night. Preview shows it every night.|Tilfeldig kommer samme dag for alle og vises om natten. Forhåndsvisning viser det hver natt.|Atsitiktinė visiems pasirodo tą pačią dieną ir matoma naktį. Peržiūra rodo ją kasnakt.
+Losuj|Random|Tilfeldig|Atsitiktinis
+Ludność|Population|Innbyggere|Gyventojai
+Lądujesz na plaży i wybierasz drogę do chaty. Wróg ustawia wieże z perkami i pułapki. Miodu masz tyle, ile weźmiesz.|You land on the beach and choose a path to the hall. The enemy sets towers with perks and traps. You only have the mead you bring.|Du går i land og velger vei til hallen. Fienden setter opp tårn med egenskaper og feller. Du har bare den mjøden du tar med.|Išsilaipini paplūdimyje ir renkiesi kelią į trobą. Priešas stato bokštus su savybėmis ir spąstus. Midaus turi tiek, kiek pasiimi.
+Magazyn|Storehouse|Lager|Sandėlis
+Mapa|Map|Kart|Žemėlapis
+Mapa jest, ale narysował ją Olaf.|There is a map, but Olaf drew it.|Det finnes et kart, men Olaf har tegnet det.|Žemėlapis yra, bet jį piešė Olafas.
+Mapa obrony|Defence map|Forsvarskart|Gynybos žemėlapis
+Mapa zmieni się po bitwie|The map will change after the battle|Kartet byttes etter kampen|Žemėlapis pasikeis po mūšio
+Mało|Low|Lite|Mažai
+Miejscowi mówią, że to potwór albo Skald.|Locals say it's a monster or the Skald.|De lokale sier det er et monster eller skalden.|Vietiniai sako, kad tai pabaisa arba Skaldas.
+Mieści drewno i żelazo. Oraz rzeczy, których nikt nie zamawiał.|Holds wood and iron. And things nobody ordered.|Rommer tømmer og jern. Og ting ingen har bestilt.|Telpa mediena ir geležis. Ir daiktai, kurių niekas neužsakė.
+Miodowa|Honey Tower|Honningtårn|Medaus bokštas
+Miód|Mead|Mjød|Midus
+Miód #|Mead #|Mjød #|Midus #
+Miód # (leci dwa razy szybciej)|Mead # (twice as fast)|Mjød # (dobbelt så raskt)|Midus # (dvigubai greičiau)
+Miód się nie odnawia. Dostajesz go za zburzone budynki, więc wybieraj drogę mądrze.|Mead does not refill. You get it for destroyed buildings, so choose your path wisely.|Mjøden fylles ikke på. Du får den for ødelagte bygninger, så velg vei med omhu.|Midus neatsinaujina. Jo gauni už sugriautus pastatus, tad kelią rinkis išmintingai.
+Miód:|Mead:|Mjød:|Midus:
+Moja obrona|My defence|Mitt forsvar|Mano gynyba
+Mokra Broda|Wet-Beard|Våtskjegg|Šlapia Barzda
+Możemy to załatwić na leżąco?|Can we settle this lying down?|Kan vi ordne dette liggende?|Gal galim išspręsti gulėdami?
+Mrożony łosoś|Frozen Salmon|Frossen laks|Šaldyta lašiša
+Mróz!|Frost!|Frost!|Šaltis!
+Mur na wejściu|Doorway Wall|Mur i døra|Siena prie durų
+Młot|Hammer|Hammer|Kūjis
+Młotek na niedzielę|Sunday Hammer|Søndagshammer|Sekmadieninis plaktukas
+NAPRZÓD, ŁOSOSIE!|FORWARD, SALMON!|FRAM, LAKSER!|PIRMYN, LAŠIŠOS!
+Na każdym progu wybierasz jeden z trzech. Zmiana jest darmowa, więc próbuj.|Pick one of three at each step. Changing is free, so experiment.|Velg én av tre på hvert trinn. Det er gratis å bytte, så prøv deg fram.|Kiekvienoje pakopoje renkiesi vieną iš trijų. Keisti nemokama, tad bandyk.
+Na nich!|Get them!|Ta dem!|Pirmyn!
+Na razie rządzą tu jarlowie sterowani przez komputer. W kolejnym etapie zastąpią ich znajomi.|For now, computer jarls rule here. Your friends will replace them in the next stage.|Foreløpig styrer datamaskinens jarler her. Vennene dine tar over i neste etappe.|Kol kas čia valdo kompiuterio jarlai. Kitame etape juos pakeis draugai.
+Nagrody z wypraw: #% → #%|Quest rewards: #% → #%|Belønning fra ferder: #% → #%|Žygių atlygis: #% → #%
+Najazd|Raid|Plyndring|Antpuolis
+Najazd potrzebuje widoku 3D|Raids need the 3D view|Plyndring krever 3D-visning|Antpuoliui reikia 3D vaizdo
+Najazdy|Raids|Plyndringer|Antpuoliai
+Najpierw pokonaj poprzedniego jarla.|Defeat the previous jarl first.|Beseir den forrige jarlen først.|Pirma nugalėk ankstesnį jarlą.
+Najpierw rozbuduj chatę jarla.|Upgrade the jarl's hall first.|Bygg ut jarlens hall først.|Pirma patobulink jarlo trobą.
+Najpierw wysadź załogę|Land your crew first|Sett mannskapet i land først|Pirma išlaipink įgulą
+Najszybsze w fiordzie. Najpierw rzucają się na strzelców i szamanów.|Fastest in the fjord. They go for shooters and shamans first.|Raskest i fjorden. Går først løs på skyttere og sjamaner.|Greičiausi fjorde. Pirmiausia puola šaulius ir šamanus.
+Najwyższy poziom kart: # → #|Highest card level: # → #|Høyeste kortnivå: # → #|Aukščiausias kortų lygis: # → #
+Narty|Skis|Ski|Slidės
+Nic tu nie nosisz|Nothing equipped here|Ingenting her|Čia nieko nedėvi
+Nie budź mnie, to nie będzie bolało.|Don't wake me and it won't hurt.|Ikke vekk meg, så gjør det ikke vondt.|Nežadink manęs ir neskaudės.
+Nie było cię #. Ludzie pracowali, a przynajmniej tak mówią.|You were away for #. People worked, or so they say.|Du var borte i #. Folk jobbet, eller det sier de i hvert fall.|Tavęs nebuvo #. Žmonės dirbo, bent jau taip sako.
+Nie było cię # min # s. Ludzie pracowali, a przynajmniej tak mówią.|You were away for # min # s. People worked, or so they say.|Du var borte i # min # s. Folk jobbet, eller det sier de i hvert fall.|Tavęs nebuvo # min # s. Žmonės dirbo, bent jau taip sako.
+Nie było cię # h # min. Ludzie pracowali, a przynajmniej tak mówią.|You were away for # h # min. People worked, or so they say.|Du var borte i # t # min. Folk jobbet, eller det sier de i hvert fall.|Tavęs nebuvo # val. # min. Žmonės dirbo, bent jau taip sako.
+Nie wybrano|Not chosen|Ikke valgt|Nepasirinkta
+Nie ściskaj mnie!|Don't squeeze me!|Ikke klem på meg!|Nespausk manęs!
+Niedźwiedź|Bear|Bjørn|Lokys
+Niedźwiedź Księgowy|Accountant Bear|Regnskapsbjørn|Lokys buhalteris
+Niedźwiedź wyszedł. Dżemy na # z plusem.|The bear left. The jams got a B plus.|Bjørnen gikk. Syltetøyet fikk # pluss.|Lokys išėjo. Uogienės gavo # su pliusu.
+Niezły|Decent|Bra|Neblogas
+Nieudana wyprawa: {a}|Failed quest: {a}|Mislykket ferd: {a}|Nepavykęs žygis: {a}
+Nieudany najazd: {a}, łup #%|Failed raid: {a}, loot #%|Mislykket plyndring: {a}, bytte #%|Nepavykęs antpuolis: {a}, grobis #%
+Niska|Low|Lav|Žema
+No, prawie|Well, almost|Nesten|Na, beveik
+Noc|Night|Natt|Naktis
+Nowa karta: {a}|New card: {a}|Nytt kort: {a}|Nauja korta: {a}
+Oblewa grupę miodem i mocno ją spowalnia. Obrażenia małe.|Pours honey over a group and slows it a lot. Low damage.|Heller honning over en gruppe og sinker den kraftig. Lav skade.|Aplieja grupę medumi ir stipriai sulėtina. Žala maža.
+Obrażenia obszarowe i zaklęcia słabsze o #%|Area damage and spells hurt #% less|Områdeskade og trylleformler #% svakere|Plotinė žala ir burtai #% silpnesni
+Obrażenia: # → #|Damage: # → #|Skade: # → #|Žala: # → #
+Obrona wytrzymała!|The defence held!|Forsvaret holdt!|Gynyba atlaikė!
+Oceń|Rate|Vurder|Įvertinti
+Odbierz|Collect|Hent|Atsiimti
+Odblokuje karty: {a}|Unlocks cards: {a}|Låser opp kort: {a}|Atrakina kortas: {a}
+Odblokujesz na poziomie #.|Unlocks at level #.|Låses opp på nivå #.|Atsirakins # lygyje.
+Odblokujesz, gdy chata jarla osiągnie poziom #.|Unlocks when the jarl's hall reaches level #.|Låses opp når jarlens hall når nivå #.|Atsirakins, kai jarlo troba pasieks # lygį.
+Oddajesz|You give|Du gir|Atiduodi
+Odgłosy osady|Village sounds|Landsbylyder|Kaimo garsai
+Odporność na kaca|Hangover Proof|Tåler bakrus|Atsparumas pagirioms
+Odwrót|Retreat|Retrett|Atsitraukti
+Odwrót?|Retreat?|Retrett?|Trauktis?
+Odzyskaj kozę sołtysa|Get the elder's goat back|Få tilbake lensmannens geit|Sugrąžink seniūno ožką
+Odłamki|Shrapnel|Splinter|Skeveldros
+Okrzyk|War cry|Kamprop|Šūksnis
+Okrzyk dowódcy|Commander's war cry|Høvdingens kamprop|Vado šūksnis
+Olbrzym, który idzie zjeść najbliższy budynek. Sałatka była mała.|A giant on his way to eat the nearest building. The salad was small.|En kjempe på vei for å spise nærmeste bygning. Salaten var liten.|Milžinas, einantis suvalgyti artimiausio pastato. Salotos buvo mažos.
+Olgierd Zły Kierunek|Olgerd Wrong-Way|Olgeir Feil Vei|Algirdas Ne Ta Kryptis
+Osada|Village|Landsby|Kaimas
+Osada stoi!|The village still stands!|Landsbyen står!|Kaimas tebestovi!
+Osada w trzech wymiarach. Przesuwaj palcem, przybliżaj dwoma palcami.|The village in 3D. Drag with one finger, zoom with two.|Landsbyen i 3D. Dra med én finger, zoom med to.|Kaimas trimis matmenimis. Stumk vienu pirštu, artink dviem.
+Osada zdobyta!|Village taken!|Landsbyen er tatt!|Kaimas užimtas!
+Ostatni prezent|Parting Gift|Siste gave|Paskutinė dovana
+Ostatnie słowo|Last Word|Siste ord|Paskutinis žodis
+Owce|Sheep|Sauer|Avys
+Owczy pęd|Herd Rush|Saueflokk|Avių banda
+Parasol z dębu|Oak Umbrella|Eikeparaply|Ąžuolinis skėtis
+Perk|Perk|Egenskap|Savybė
+Perk (działa stale)|Perk (always active)|Egenskap (alltid aktiv)|Savybė (veikia nuolat)
+Pierwsze miejsce i zniżka na szampon!|First place and a discount on shampoo!|Førsteplass og rabatt på sjampo!|Pirma vieta ir nuolaida šampūnui!
+Piorun|Lightning|Lyn|Žaibas
+Piorun na Zamówienie|Lightning on Demand|Lyn på bestilling|Žaibas pagal užsakymą
+Pięć owiec, zero litości.|Five sheep, zero mercy.|Fem sauer, null nåde.|Penkios avys, jokio gailesčio.
+Plac targowy|Market square|Torget|Turgaus aikštė
+Plansza najazdu|Raid board|Plyndringskart|Antpuolio laukas
+Plecak jest pełny|The backpack is full|Sekken er full|Kuprinė pilna
+Plecak jest pełny. Przetop coś w zakładce Bohater.|The backpack is full. Melt something down in the Hero tab.|Sekken er full. Smelt om noe i Helt-fanen.|Kuprinė pilna. Ką nors perlydyk Herojaus skiltyje.
+Pod kamieniem był skarb!|There was treasure under the stone!|Det lå en skatt under steinen!|Po akmeniu buvo lobis!
+Podbiłeś cały fiord. Łososie śpiewają o tobie pieśni.|You have conquered the whole fjord. The salmon sing songs about you.|Du har erobret hele fjorden. Laksen synger om deg.|Užkariavai visą fjordą. Lašišos apie tave dainuoja.
+Podgląd|Preview|Forhåndsvisning|Peržiūra
+Podpalenie|Set Alight|Antenning|Padegimas
+Podpisał odbiór piorunem.|He signed for it with lightning.|Han kvitterte med et lyn.|Pasirašė žaibu.
+Pogromca ptactwa|Bird Bane|Fugleskremsel|Paukščių siaubas
+Pojemność: # → #|Capacity: # → #|Kapasitet: # → #|Talpa: # → #
+Pokonaj trzech jarlów|Defeat three jarls|Beseir tre jarler|Nugalėk tris jarlus
+Pokonaj wszystkich dziesięciu jarlów|Defeat all ten jarls|Beseir alle ti jarlene|Nugalėk visus dešimt jarlų
+Pokonany wojownik wybucha za #% swojego życia|A fallen warrior explodes for #% of their health|En falt kriger eksploderer for #% av sin helse|Žuvęs karys sprogsta už #% savo gyvybių
+Pokrywka|Pot Lid|Grytelokk|Dangtis
+Popiół|Ash|Aske|Pelenai
+Pora dnia|Time of day|Tid på døgnet|Paros metas
+Pora dnia w najazdach|Time of day in raids|Tid på døgnet i plyndringer|Paros metas antpuoliuose
+Portret bohatera|Hero portrait|Portrett av helten|Herojaus portretas
+Porządna wyprawa|Proper Quest|Skikkelig ferd|Rimtas žygis
+Pospolita|Common|Vanlig|Paprasta
+Postaw wieżę|Build a tower|Sett opp tårn|Statyti bokštą
+Postęp jest wspólny, zmienia się tylko wygląd.|Progress is shared, only the look changes.|Framgangen er felles, bare utseendet endres.|Pažanga bendra, keičiasi tik išvaizda.
+Potyczka|Skirmish|Trefning|Susirėmimas
+Potyczka: ocena # na #|Skirmish: # out of #|Trefning: # av #|Susirėmimas: # iš #
+Poziom #|Level #|Nivå #|# lygis
+Poziom #, trofea: #|Level #, trophies: #|Nivå #, trofeer: #|# lygis, trofėjai: #
+Poziom #, w kolejce do #|Level #, queued to #|Nivå #, i kø til #|# lygis, eilėje iki #
+Pożyczone skrzydła|Borrowed Wings|Lånte vinger|Pasiskolinti sparnai
+Pożyczysz ze dwa łososie?|Lend me a salmon or two?|Kan jeg låne en laks eller to?|Paskolinsi porą lašišų?
+Prawa|Right|Høyre|Dešinysis
+Prawa ścieżka|Right path|Høyre sti|Dešinysis takas
+Prawa ścieżka przy plaży|Right path by the beach|Høyre sti ved stranden|Dešinysis takas prie paplūdimio
+Prawe podejście do bramy|Right approach to the gate|Høyre vei mot porten|Dešinysis kelias prie vartų
+Prawie sokole oko|Almost Eagle Eye|Nesten falkeblikk|Beveik sakalo akis
+Prawo ►|Right ►|Høyre ►|Dešinėn ►
+◄ Lewo|◄ Left|◄ Venstre|◄ Kairėn
+Proca na wrony|Crow Slingshot|Kråkesprettert|Laidynė varnoms
+Produkcja na minutę ({a}): # → #|Production per minute ({a}): # → #|Produksjon per minutt ({a}): # → #|Gamyba per minutę ({a}): # → #
+Pozwala dalej rozbudowywać osadę|Lets you keep expanding the village|Lar deg bygge landsbyen videre|Leidžia toliau plėsti kaimą
+Przeciągnij kartę|Drag a card|Dra et kort|Nutempk kortą
+Przegoń niedźwiedzia|Chase the bear away|Jag bort bjørnen|Išvyk lokį
+Przepis babci|Granny's Recipe|Bestemors oppskrift|Močiutės receptas
+Przepłyń fiord w beczce|Cross the fjord in a barrel|Kryss fjorden i en tønne|Perplauk fjordą statinėje
+Przetop, # żelaza|Melt, # iron|Smelt om, # jern|Perlydyti, # geležies
+Przetop, #|Melt, #|Smelt om, #|Perlydyti, #
+Przez # sekund po wejściu #% obrażeń|#–second entrance: #% damage|# sekunder etter ankomst: #% skade|# sekundes po pasirodymo #% žalos
+Przy #% wytrzymałości wybiega Babcia Helga z wałkiem.|At #% durability Granny Helga runs out with her rolling pin.|Ved #% holdbarhet stormer Bestemor Helga ut med kjevlet.|Likus #% tvirtumo, išbėga močiutė Helga su kočėlu.
+Przy bramie|By the gate|Ved porten|Prie vartų
+Przy połowie wytrzymałości zamraża wszystkich w zasięgu na # sekundy.|At half durability it freezes everyone in range for # seconds.|Ved halv holdbarhet fryser det alle innen rekkevidde i # sekunder.|Likus pusei tvirtumo, sušaldo visus pasiekiamus # sekundėms.
+Przywrócono ustawienia|Settings restored|Innstillingene er tilbakestilt|Nustatymai atkurti
+Próba: twoja osada|Practice: your village|Øvelse: din landsby|Bandymas: tavo kaimas
+Ptasznik|Bird Hunter|Fuglejeger|Paukštininkas
+Punkty do rozdania: #|Points to spend: #|Poeng å fordele: #|Neišdalyti taškai: #
+Punkty obrony: # / #|Defence points: # / #|Forsvarspoeng: # / #|Gynybos taškai: # / #
+Punkty obrony: # → #, siła wież: #% → #%|Defence points: # → #, tower power: #% → #%|Forsvarspoeng: # → #, tårnstyrke: #% → #%|Gynybos taškai: # → #, bokštų galia: #% → #%
+Puste miejsce|Empty slot|Tom plass|Tuščia vieta
+Pusto. Przedmioty przynosisz z wypraw i z pierwszej wygranej z każdym jarlem.|Empty. Items come from quests and from your first win against each jarl.|Tomt. Utstyr får du fra ferder og fra første seier over hver jarl.|Tuščia. Daiktų parsineši iš žygių ir po pirmos pergalės prieš kiekvieną jarlą.
+Pusty Garnek|Empty-Pot|Tom Gryte|Tuščias Puodas
+Pułapka|Trap|Felle|Spąstai
+Pułapki:|Traps:|Feller:|Spąstai:
+Pułapek brak.|No traps.|Ingen feller.|Spąstų nėra.
+Płyniemy!|Set sail!|Vi seiler!|Plaukiam!
+Płynąłem na Grenlandię...|I was sailing to Greenland...|Jeg skulle egentlig til Grønland...|Plaukiau į Grenlandiją...
+Ragna od Kompotu|Ragna of the Compote|Ragna Saftmoster|Ragna Kompoto
+Reszta bandy|The rest of the gang|Resten av gjengen|Likusi gauja
+Rewanż|Rematch|Omkamp|Revanšas
+Rodzina: {a}|Family: {a}|Familie: {a}|Šeima: {a}
+Rosołku?|Some broth?|Litt suppe?|Sultinio?
+Rozbija budynki i ignoruje resztę.|Smashes buildings and ignores everything else.|Knuser bygninger og overser resten.|Griauna pastatus ir nepaiso viso kito.
+Rozbuduj chatę do poziomu #|Upgrade the hall to level #|Bygg ut hallen til nivå #|Patobulink trobą iki # lygio
+Rozbuduj chatę jarla do poziomu #|Upgrade the jarl's hall to level #|Bygg ut jarlens hall til nivå #|Patobulink jarlo trobą iki # lygio
+Rozbuduj do poziomu #|Upgrade to level #|Bygg ut til nivå #|Tobulinti iki # lygio
+Rozbuduj tartak do poziomu #|Upgrade the sawmill to level #|Bygg ut sagbruket til nivå #|Patobulink lentpjūvę iki # lygio
+Rozdzielczość|Resolution|Oppløsning|Raiška
+Rozegrane bitwy: #|Battles played: #|Spilte kamper: #|Sužaista mūšių: #
+Runy na gaciach|Runes on Your Undies|Runer på underbuksa|Runos ant apatinių
+Rybacy mówią o nim szeptem i z cebulką.|Fishermen speak of it in whispers and with onions.|Fiskerne snakker om den hviskende og med løk.|Žvejai apie ją kalba pašnibždomis ir su svogūnais.
+Rzadka|Rare|Sjelden|Reta
+Rzadki|Rare|Sjelden|Retas
+Rzadko, daleko i w całą grupę. Nie trafia latających.|Slow, long range, hits a whole group. Can't hit flyers.|Sjelden, langt og på hele gruppen. Treffer ikke flygende.|Retai, toli ir į visą grupę. Nepataiko į skraidančius.
+Równy rytm|Steady Rhythm|Jevn rytme|Tolygus ritmas
+Sandały ze skarpetą|Socks and Sandals|Sandaler med sokker|Sandalai su kojinėmis
+Siedzi w spiżarni i ocenia dżemy.|He's in the pantry, grading the jams.|Han sitter i spiskammeret og gir karakter til syltetøyet.|Sėdi sandėliuke ir vertina uogienes.
+Siekierka|Hatchet|Håndøks|Kirvukas
+Siwe wąsiska|Grey Whiskers|Grå barter|Žili ūsai
+Siła|Strength|Styrke|Jėga
+Siła #|Strength #|Styrke #|Jėga #
+Siłacze|Strongmen|Kraftkarer|Stipruoliai
+Siłacze silniejsi o #% (Berserk, Wychodek, Niedźwiedź)|Strongmen #% stronger (Berserker, Outhouse, Bear)|Kraftkarer #% sterkere (Berserk, Utedo, Bjørn)|Stipruoliai #% stipresni (Berserkas, Išvietė, Lokys)
+Skald|Skald|Skald|Skaldas
+Skald Fałszujący|Off-Key Skald|Skalden som synger surt|Netikriai dainuojantis skaldas
+Skald już pisze o tym balladę. Niestety.|The Skald is already writing a ballad about it. Sadly.|Skalden skriver allerede en ballade om det. Dessverre.|Skaldas jau rašo apie tai baladę. Deja.
+Skasuj|Delete|Slett|Ištrinti
+Skill|Skill|Ferdighet|Įgūdis
+Skill (raz na bitwę)|Skill (once per battle)|Ferdighet (én gang per kamp)|Įgūdis (kartą per mūšį)
+Skopiowane|Copied|Kopiert|Nukopijuota
+Skopiuj opinię i wyślij ją autorowi gry.|Copy your feedback and send it to the game's author.|Kopier tilbakemeldingen og send den til spillets skaper.|Nukopijuok atsiliepimą ir nusiųsk žaidimo autoriui.
+Skrzydła|Wings|Vinger|Sparnai
+Skrzydła silniejsze o #% (Kruki, Walkiria)|Wings #% stronger (Ravens, Valkyrie)|Vinger #% sterkere (Ravner, Valkyrie)|Sparnai #% stipresni (Varnos, Valkirija)
+Skręcamy w lewo!|Turning left!|Vi svinger til venstre!|Sukam kairėn!
+Skręcamy w prawo!|Turning right!|Vi svinger til høyre!|Sukam dešinėn!
+Skóra|Skin|Hud|Oda
+Skóra #|Skin #|Hud #|Oda #
+Sokole oko|Falcon Eye|Falkeblikk|Sakalo akis
+Spacerek|A Stroll|Spasertur|Pasivaikščiojimas
+Spichlerz|Granary|Kornlager|Klėtis
+Sprawdź, co wyje w jaskini|Find out what's howling in the cave|Finn ut hva som uler i hulen|Sužinok, kas kaukia oloje
+Sprawdź, czy sam byś się tu dostał.|See if you could get in yourself.|Se om du selv hadde kommet deg inn.|Patikrink, ar pats čia patektum.
+Spryt|Wits|Kløkt|Gudrumas
+Spryt #|Wits #|Kløkt #|Gudrumas #
+Spróbuj wylądować gdzie indziej albo skręć w drugą stronę.|Try landing somewhere else or turning the other way.|Prøv å gå i land et annet sted eller sving den andre veien.|Pabandyk išsilaipinti kitur arba pasuk į kitą pusę.
+Spróbuj zmienić talię albo ulepszyć karty.|Try changing your deck or upgrading your cards.|Prøv å bytte kortstokk eller oppgradere kortene.|Pabandyk pakeisti kaladę arba patobulinti kortas.
+Stado|Herd|Flokk|Banda
+Stado silniejsze o #% (Owce, Wilki)|Herd #% stronger (Sheep, Wolves)|Flokk #% sterkere (Sauer, Ulver)|Banda #% stipresnė (Avys, Vilkai)
+Stajnia|Stable|Stall|Arklidė
+Stara dolina|Old valley|Den gamle dalen|Senasis slėnis
+Stopy|Feet|Føtter|Pėdos
+Stracisz osadę, bohatera i karty. Tego nie da się cofnąć.|You will lose your village, hero and cards. This can't be undone.|Du mister landsbyen, helten og kortene. Dette kan ikke angres.|Prarasi kaimą, herojų ir kortas. To atšaukti nebus galima.
+Strategia „jakoś to będzie” nie zadziałała.|The “it'll be fine” strategy did not work.|Strategien «det går nok bra» virket ikke.|Strategija „kaip nors bus“ nesuveikė.
+Strażnica|Watchtower|Vakttårn|Sargybos bokštas
+Strażnica daje # za poziom|The watchtower gives # per level|Vakttårnet gir # per nivå|Sargybos bokštas duoda # už lygį
+Strażnik widzi stąd wszystko oprócz własnych butów. Daje punkty na wieże, perki i pułapki oraz wzmacnia całą obronę.|From here the guard sees everything except his own boots. Gives points for towers, perks and traps and strengthens your whole defence.|Herfra ser vakten alt unntatt sine egne støvler. Gir poeng til tårn, egenskaper og feller, og styrker hele forsvaret.|Iš čia sargybinis mato viską, išskyrus savo batus. Duoda taškų bokštams, savybėms ir spąstams bei stiprina visą gynybą.
+Strzały i pociski wież słabsze o #%|Arrows and tower shots hurt #% less|Piler og tårnskudd #% svakere|Strėlės ir bokštų šūviai #% silpnesni
+Strzelcy|Shooters|Skyttere|Šauliai
+Strzelcy silniejsi o #% (Łucznicy, Skald, Szaman, Ciotka)|Shooters #% stronger (Archers, Skald, Shaman, Aunt)|Skyttere #% sterkere (Bueskyttere, Skald, Sjaman, Tante)|Šauliai #% stipresni (Lankininkai, Skaldas, Šamanas, Teta)
+Strój|Outfit|Klær|Drabužiai
+Strój #|Outfit #|Klær #|Drabužiai #
+Super|Great|Supert|Puiku
+Sven Oddam Jutro|Sven Pay-You-Tomorrow|Sven Betaler I Morgen|Svenas Rytoj Grąžinsiu
+Szaman|Shaman|Sjaman|Šamanas
+Szaman od Rosołu|Broth Shaman|Suppesjaman|Sultinio šamanas
+Szarża|Charge|Stormløp|Ataka
+Szał|Frenzy|Raseri|Įsiūtis
+Szczęście|Luck|Flaks|Sėkmė
+Szef kuchni|Head Chef|Kjøkkensjef|Virtuvės šefas
+Szeroki gest|Grand Gesture|Stor gest|Platus mostas
+Szybki i groźny. Zapomniał o zbroi, i o reszcie.|Fast and dangerous. Forgot his armour, and everything else.|Rask og farlig. Glemte rustningen, og resten også.|Greitas ir pavojingas. Pamiršo šarvus ir visa kita.
+Szybki pojedynek przez dwa mosty. Obaj wysyłacie wojowników naraz, a miód sam się uzupełnia.|A quick duel across two bridges. You both send warriors at once and mead refills by itself.|En rask duell over to broer. Begge sender krigere samtidig, og mjøden fylles på av seg selv.|Greita dvikova per du tiltus. Abu siunčiate karius vienu metu, o midus pildosi pats.
+Szybkie strzały w jeden cel. Trafia też latających.|Fast shots at one target. Hits flyers too.|Raske skudd mot ett mål. Treffer også flygende.|Greiti šūviai į vieną taikinį. Pataiko ir į skraidančius.
+Szybkość jednostek: #% → #%|Unit speed: #% → #%|Enhetenes fart: #% → #%|Karių greitis: #% → #%
+SŁYSZĘ CIĘ AŻ TUTAJ!|I CAN HEAR YOU FROM HERE!|JEG HØRER DEG HELT HIT!|GIRDŽIU TAVE NET ČIA!
+Ta karta jest już zużyta|This card is used up|Dette kortet er brukt opp|Ši korta jau panaudota
+Talenty|Talents|Talenter|Talentai
+Talia|Deck|Kortstokk|Kaladė
+Tarcza|Shield|Skjold|Skydas
+Tarcze|Shields|Skjold|Skydai
+Tartak|Sawmill|Sagbruk|Lentpjūvė
+Tasak|Cleaver|Kjøttøks|Kapoklė
+Teraz jesteś jego współlokatorem.|Now you're his flatmate.|Nå er du samboeren hans.|Dabar tu jo kambariokas.
+Teraz moja nowa ballada!|And now, my new ballad!|Og nå, min nye ballade!|O dabar mano nauja baladė!
+Teraz nosisz:|You're wearing:|Du har på deg:|Dabar dėvi:
+Testujemy dwie wersje najazdów. Wybierz jedną, a potem spróbuj też drugiej. Zmienisz to w zakładce Najazd albo w ustawieniach.|We're testing two kinds of raids. Pick one, then try the other. You can switch in the Raid tab or in settings.|Vi tester to typer plyndring. Velg én, og prøv den andre etterpå. Du kan bytte i Plyndring-fanen eller i innstillingene.|Bandome dvi antpuolių versijas. Pasirink vieną, vėliau išbandyk ir kitą. Pakeisi Antpuolio skiltyje arba nustatymuose.
+Thora Kruszybroda|Thora Beardbreaker|Tora Skjeggknuser|Tora Barzdų Trupintoja
+To był Skald. Zapłacił za milczenie.|It was the Skald. He paid for your silence.|Det var skalden. Han betalte for at du skulle tie.|Tai buvo Skaldas. Sumokėjo už tylą.
+To był Skald. Śpiewał trzy godziny.|It was the Skald. He sang for three hours.|Det var skalden. Han sang i tre timer.|Tai buvo Skaldas. Dainavo tris valandas.
+To on złapał ciebie.|It caught you.|Det var den som fanget deg.|Tai ji pagavo tave.
+Topór|Axe|Øks|Kirvis
+Trawa i kwiaty|Grass and flowers|Gress og blomster|Žolė ir gėlės
+Troll|Troll|Troll|Trolis
+Troll na Diecie|Troll on a Diet|Troll på slankekur|Trolis, kuris laikosi dietos
+Troll pokazał drogę i zdjęcia wnuków.|The troll showed you the way and pictures of his grandkids.|Trollet viste veien og bilder av barnebarna.|Trolis parodė kelią ir anūkų nuotraukas.
+Troll też był nietutejszy.|The troll wasn't from around here either.|Trollet var heller ikke herfra.|Trolis irgi buvo ne vietinis.
+Trzech tarczowników. Strzały i pociski robią im o połowę mniej krzywdy.|Three shield-bearers. Arrows and shots do half the harm.|Tre skjoldbærere. Piler og skudd gjør halvparten så stor skade.|Trys skydininkai. Strėlės ir šūviai jiems kenkia perpus mažiau.
+Trzy kruki naraz, każdy na inny cel. Bardzo daleki zasięg.|Three ravens at once, each at a different target. Very long range.|Tre ravner samtidig, hver mot sitt mål. Svært lang rekkevidde.|Trys varnos vienu metu, kiekviena į kitą taikinį. Labai didelis nuotolis.
+Trzymasz? Ja nie trzymam.|Are you holding it? I'm not holding it.|Holder du? Jeg holder ikke.|Laikai? Nes aš nelaikau.
+Tu się nie zgadza!|This doesn't add up!|Dette stemmer ikke!|Čia nesutampa!
+Tu wojowie uczą się, którą stroną trzyma się topór. Dają twoim jednostkom więcej życia w bitwie.|Here warriors learn which end of the axe to hold. Gives your units more health in battle.|Her lærer krigerne hvilken ende av øksa de skal holde i. Gir enhetene dine mer helse i kamp.|Čia kariai mokosi, už kurio galo laikyti kirvį. Tavo kariai mūšyje turi daugiau gyvybių.
+Twarda jak jej pierniki. Wałkiem trafia kilku naraz.|Tough as her gingerbread. Her rolling pin hits several at once.|Hard som pepperkakene sine. Kjevlet treffer flere på en gang.|Kieta kaip jos meduoliai. Kočėlu pataiko keliems iškart.
+Twardy Piernik|Hard-Gingerbread|Hard Pepperkake|Kietas Meduolis
+Twardziele|Tough Ones|Tøffinger|Kietuoliai
+Twardziele silniejsi o #% (Helga, Tarcze)|Tough Ones #% stronger (Helga, Shields)|Tøffinger #% sterkere (Helga, Skjold)|Kietuoliai #% stipresni (Helga, Skydai)
+Twoi krócej leżą i marzną, o #%|Your units stay stunned and frozen #% shorter|Dine ligger og fryser #% kortere|Tavo kariai #% trumpiau guli ir šąla
+Twoja obrona padła|Your defence has fallen|Forsvaret ditt falt|Tavo gynyba krito
+Twoja opinia|Your feedback|Din tilbakemelding|Tavo atsiliepimas
+Twoja talia|Your deck|Din kortstokk|Tavo kaladė
+Twoja własna osada|Your own village|Din egen landsby|Tavo paties kaimas
+Twój dom i centrum dowodzenia. Inne budynki mogą ją wyprzedzić najwyżej o jeden poziom, a kolejne poziomy odblokowują nowe karty.|Your home and command centre. Other buildings can be at most one level ahead, and new levels unlock new cards.|Hjemmet ditt og kommandosentralen. Andre bygninger kan ligge høyst ett nivå foran, og nye nivåer låser opp nye kort.|Tavo namai ir vadavietė. Kiti pastatai gali ją lenkti ne daugiau kaip vienu lygiu, o nauji lygiai atrakina naujas kortas.
+Tym razem w nos|Not this time|Ikke denne gangen|Šįkart nepavyko
+Udaje cel. Wrogowie tracą na nią czas, a łupu nie ma.|Pretends to be a target. Enemies waste time on it and get no loot.|Later som den er et mål. Fiender kaster bort tid og får ikke noe bytte.|Apsimeta taikiniu. Priešai gaišta laiką, o grobio nėra.
+Udana wyprawa: {a}|Successful quest: {a}|Vellykket ferd: {a}|Pavykęs žygis: {a}
+Udało się!|Success!|Det gikk bra!|Pavyko!
+Ukryta beczułka|Hidden Keg|Gjemt tønne|Paslėpta statinaitė
+Ukryte pułapki|Hidden traps|Skjulte feller|Paslėpti spąstai
+Ukryty|Hidden|Skjult|Paslėptas
+Ulepsz|Upgrade|Oppgrader|Tobulinti
+Ulepsz dowolną kartę|Upgrade any card|Oppgrader et kort|Patobulink bet kurią kortą
+Ulf Wilk Kanapowy|Ulf the Couch Wolf|Ulf Sofaulv|Ulfas Sofos Vilkas
+Ulubiony wnuczek|Favourite Grandson|Yndlingsbarnebarnet|Mylimiausias anūkas
+Upuść na plaży|Drop on the beach|Slipp på stranden|Paleisk paplūdimyje
+Upuść na swojej połowie|Drop on your half|Slipp på din halvdel|Paleisk savo pusėje
+Upuść w dowolnym miejscu|Drop anywhere|Slipp hvor som helst|Paleisk bet kur
+Ustawienia|Settings|Innstillinger|Nustatymai
+W co chcesz grać?|What do you want to play?|Hva vil du spille?|Ką nori žaisti?
+W co lepiej się gra?|Which one plays better?|Hva er best å spille?|Ką žaisti smagiau?
+W kupie siła|Strength in Numbers|Sammen er vi sterke|Vienybėje jėga
+W plecaku|In the backpack|I sekken|Kuprinėje
+Walczymy dalej|Keep fighting|Vi kjemper videre|Kovojam toliau
+Walkiria|Valkyrie|Valkyrie|Valkirija
+Walkiria na Pół Etatu|Part-Time Valkyrie|Deltidsvalkyrie|Valkirija puse etato
+Warkocz brodowy|Beard Braid|Skjeggflette|Barzdos kasa
+Warkocze|Braids|Fletter|Kasos
+Wejście smoka|Grand Entrance|Dragens entré|Drakono pasirodymas
+Wersja|Version|Versjon|Versija
+Wersja najazdów|Raid version|Plyndringsversjon|Antpuolių versija
+Wezwanie Babci Helgi|Call Granny Helga|Tilkall Bestemor Helga|Močiutės Helgos kvietimas
+Wiatr w kaloszach|Wind in Your Wellies|Vind i gummistøvlene|Vėjas guminiuose batuose
+Widoczny|Visible|Synlig|Matomas
+Widok 3D niedostępny, pokazuję listę|3D view unavailable, showing a list|3D-visning er ikke tilgjengelig, viser liste|3D vaizdas neprieinamas, rodau sąrašą
+Wieczny Głód|Ever-Hungry|Evig Sulten|Amžinas Alkis
+Wieża: {a}|Tower: {a}|Tårn: {a}|Bokštas: {a}
+Wilczy dół|Wolf Pit|Ulvegrav|Vilkduobė
+Wilczy dół!|Wolf pit!|Ulvegrav!|Vilkduobė!
+Wilki|Wolves|Ulver|Vilkai
+Wilki na Diecie Pudełkowej|Wolves on Meal-Prep|Ulver med matboks|Vilkai su dietiniais pietumis
+Wioska|Village|Landsby|Kaimas
+Wojowników stawiasz na swojej połowie|Place warriors on your own half|Krigere settes på din halvdel|Kariai statomi tavo pusėje
+Wojsko|Army|Hær|Kariuomenė
+Wolne punkty:|Free points:|Ledige poeng:|Laisvi taškai:
+Wracacie do domu z łupem i cudzą kozą.|You return home with loot and somebody's goat.|Dere drar hjem med bytte og en fremmed geit.|Grįžtate namo su grobiu ir svetima ožka.
+Wraca za # s|Back in # s|Tilbake om # s|Grįš po # s
+Wraca za # min # s|Back in # min # s|Tilbake om # min # s|Grįš po # min # s
+Wróg uciekł i zostawił obiad.|The enemy fled and left dinner behind.|Fienden stakk og lot middagen stå.|Priešas pabėgo ir paliko pietus.
+Wróć|Back|Tilbake|Atgal
+Wybierz|Choose|Velg|Pasirinkti
+Wybierz kartę z talii, którą zastąpi {a}.|Choose a card from your deck to be replaced by {a}.|Velg kortet som skal byttes ut med {a}.|Pasirink kaladės kortą, kurią pakeis {a}.
+Wybierz talent|Choose a talent|Velg et talent|Pasirink talentą
+Wybierz wyprawę. Bohater wróci sam, zwykle w całości.|Choose a quest. The hero comes back on his own, usually in one piece.|Velg en ferd. Helten kommer tilbake selv, som regel hel.|Pasirink žygį. Herojus grįš pats, dažniausiai sveikas.
+Wybuchowy Łosoś|Exploding Salmon|Eksplosiv laks|Sprogstanti lašiša
+Wychodek|Outhouse|Utedo|Išvietė
+Wygraj konkurs na brodę|Win the beard contest|Vinn skjeggkonkurransen|Laimėk barzdų konkursą
+Wygraj pierwszy najazd|Win your first raid|Vinn din første plyndring|Laimėk pirmą antpuolį
+Wygrała Babcia Helga.|Granny Helga won.|Bestemor Helga vant.|Laimėjo močiutė Helga.
+Wymień|Trade|Bytt|Mainyti
+Wyprawy|Quests|Ferder|Žygiai
+Wyprawy krótsze o #%|Quests #% shorter|Ferder #% kortere|Žygiai #% trumpesni
+Wytrzymałość|Endurance|Utholdenhet|Ištvermė
+Wytrzymałość #|Endurance #|Utholdenhet #|Ištvermė #
+Wyłączony|Off|Av|Išjungtas
+Wyślij bohatera na wyprawę|Send your hero on a quest|Send helten på en ferd|Išsiųsk herojų į žygį
+Wyślij zwiad|Send scouts|Send speidere|Siųsti žvalgus
+Wyślij zwiad. Kamień pod ścieżką to nie zawsze kamień.|Send scouts. A stone by the path isn't always a stone.|Send speidere. En stein ved stien er ikke alltid en stein.|Siųsk žvalgus. Akmuo prie tako ne visada akmuo.
+Wyższy poziom to lepsze nagrody z wypraw i szybciej uzupełniany miód.|A higher level means better quest rewards and faster mead.|Høyere nivå gir bedre belønninger fra ferder og raskere mjød.|Aukštesnis lygis reiškia geresnį žygių atlygį ir greičiau pilamą midų.
+Wędzarnia|Smokehouse|Røykeri|Rūkykla
+Włosy|Hair|Hår|Plaukai
+Włosy #|Hair #|Hår #|Plaukai #
+Wściekłe Owce|Angry Sheep|Rasende sauer|Įsiutusios avys
+Z góry|From above|Ovenfra|Iš viršaus
+Za # dostajesz: # → #|For # you get: # → #|For # får du: # → #|Už # gauni: # → #
+Za duże obciążenie, wracam do Auto|Too heavy, switching back to Auto|For tungt, går tilbake til Auto|Per didelė apkrova, grįžtu prie Auto
+Za mało miodu|Not enough mead|For lite mjød|Per mažai midaus
+Za mało miodu. Uzupełnia się z czasem|Not enough mead. It refills over time|For lite mjød. Den fylles på over tid|Per mažai midaus. Laikui bėgant pasipildo
+Za mało miodu. Zburz coś!|Not enough mead. Smash something!|For lite mjød. Riv noe!|Per mažai midaus. Ką nors sugriauk!
+Za rozlany kompot się płaci.|Spilled compote must be paid for.|Sølt saft må betales.|Už išpiltą kompotą teks mokėti.
+Zaatakuj własną wioskę|Attack your own village|Angrip din egen landsby|Pulk savo kaimą
+Zabierzesz to, co już zdobyliście, i wracacie do łodzi.|You keep what you've taken and return to the ship.|Du tar med det dere har fått, og går tilbake til skipet.|Pasiimsi, ką jau laimėjote, ir grįšite į laivą.
+Zacznij od nowa|Start over|Start på nytt|Pradėti iš naujo
+Zacząć od nowa?|Start over?|Starte på nytt?|Pradėti iš naujo?
+Zajęte!|Occupied!|Opptatt!|Užimta!
+Zaklęcia|Spells|Trylleformler|Burtai
+Zaklęcia silniejsze o #%|Spells #% stronger|Trylleformler #% sterkere|Burtai #% stipresni
+Zaklęcie. Leczy twoich i na # sekund mocno ich przyspiesza.|A spell. Heals your units and speeds them up a lot for # seconds.|Trylleformel. Helbreder dine og gir dem mye fart i # sekunder.|Burtas. Gydo saviškius ir # sekundėms stipriai pagreitina.
+Zaklęcie. Trafia trzy najtwardsze cele w okolicy i na chwilę je ogłusza.|A spell. Hits the three toughest targets nearby and briefly stuns them.|Trylleformel. Treffer de tre tøffeste målene i området og lammer dem et øyeblikk.|Burtas. Pataiko į tris kiečiausius taikinius apylinkėje ir trumpam apsvaigina.
+Zaklęcie. Zamraża wrogów i wieże na # sekundy.|A spell. Freezes enemies and towers for # seconds.|Trylleformel. Fryser fiender og tårn i # sekunder.|Burtas. Sušaldo priešus ir bokštus # sekundėms.
+Zaklęcie. Śmierdzący ostrzał całej okolicy.|A spell. A smelly bombardment of the whole area.|Trylleformel. Stinkende bombardement av hele området.|Burtas. Dvokiantis visos apylinkės apšaudymas.
+Zakład z karczmy. Regulaminu brak.|A tavern bet. There are no rules.|Et veddemål fra vertshuset. Ingen regler.|Smuklės lažybos. Taisyklių nėra.
+Zamieć|Blizzard|Snøstorm|Pūga
+Zamieć z Kominka|Fireplace Blizzard|Snøstorm fra peisen|Pūga iš židinio
+Zamknij|Close|Lukk|Uždaryti
+Zamknij ustawienia|Close settings|Lukk innstillinger|Uždaryti nustatymus
+Zamrożenie|Deep Freeze|Dypfrys|Sušaldymas
+Zamrożenie i spowolnienie wrogów dłuższe o #%|Your freezes and slows last #% longer|Frysing og sinking av fiender varer #% lenger|Priešų šaldymas ir lėtinimas trunka #% ilgiau
+Zapas łososi: # → #|Salmon storage: # → #|Lakselager: # → #|Lašišų atsargos: # → #
+Zapytaj trolla o drogę|Ask the troll for directions|Spør trollet om veien|Paklausk trolio kelio
+Zasadzka w Wychodku|Outhouse Ambush|Bakhold på utedoen|Pasala išvietėje
+Zasięg strzelców większy o #%|Shooters' range #% longer|Skytternes rekkevidde #% lengre|Šaulių nuotolis #% didesnis
+Zatyczki od Skalda|Skald's Earplugs|Skaldens ørepropper|Skaldo ausų kamščiai
+Zaznaczyłem tekst, skopiuj go ręcznie|Text selected, copy it by hand|Teksten er markert, kopier den selv|Tekstas pažymėtas, nukopijuok pats
+Załoga biega i bije szybciej o #%|Crew runs and strikes #% faster|Mannskapet løper og slår #% raskere|Įgula bėga ir kerta #% greičiau
+Załoga bije szybciej o #%|Crew strikes #% faster|Mannskapet slår #% raskere|Įgula kerta #% greičiau
+Załoga leczy się o #% zadanych obrażeń|Crew heals for #% of damage dealt|Mannskapet helbredes for #% av skaden de gjør|Įgula pasigydo #% padarytos žalos
+Załoga ląduje dokładnie tam, gdzie puścisz palec, i rusza najbliższą ścieżką. Każdej karty użyjesz dwa razy.|The crew lands exactly where you lift your finger and takes the nearest path. You can use each card twice.|Mannskapet lander akkurat der du slipper og tar nærmeste sti. Hvert kort kan brukes to ganger.|Įgula išsilaipina ten, kur atitrauki pirštą, ir eina artimiausiu taku. Kiekvieną kortą panaudosi du kartus.
+Załogę wysadzasz na plaży|Land your crew on the beach|Mannskapet settes i land på stranden|Įgula išlaipinama paplūdimyje
+Załóż|Equip|Ta på|Užsidėti
+Załóż trzy części ekwipunku|Equip three items|Ta på tre deler utstyr|Užsidėk tris daiktus
+Zbadaj podejrzany kamień|Investigate a suspicious stone|Undersøk en mistenkelig stein|Ištirk įtartiną akmenį
+Zburz chatę wroga albo więcej wież niż on, zanim skończy się czas.|Destroy the enemy hall, or more towers than he does, before time runs out.|Ødelegg fiendens hall, eller flere tårn enn han, før tiden går ut.|Sugriauk priešo trobą arba daugiau bokštų nei jis, kol nesibaigė laikas.
+Zburzona wieża wybucha i rani wszystkich obok.|The destroyed tower explodes and hurts everyone nearby.|Tårnet eksploderer når det faller, og skader alle rundt.|Sugriautas bokštas sprogsta ir sužeidžia visus šalia.
+Zburzone: ty #, on #|Destroyed: you #, him #|Ødelagt: du #, han #|Sugriauta: tu #, jis #
+Zdejmij|Take off|Ta av|Nusiimti
+Zdobyta osada: {a}, łup #%|Village taken: {a}, loot #%|Landsby tatt: {a}, bytte #%|Užimtas kaimas: {a}, grobis #%
+Zdobyłeś własną chatę w # s. Czas coś zmienić w ustawieniu.|You took your own hall in # s. Time to change something.|Du tok din egen hall på # s. På tide å endre noe.|Užėmei savo trobą per # s. Laikas kažką pakeisti.
+Zdobyłeś własną chatę w # min # s. Czas coś zmienić w ustawieniu.|You took your own hall in # min # s. Time to change something.|Du tok din egen hall på # min # s. På tide å endre noe.|Užėmei savo trobą per # min # s. Laikas kažką pakeisti.
+Zgubiony But|Lost-Boot|Mistet Støvel|Pamestas Batas
+Zimny drań|Cold-Hearted|Iskald type|Šaltakraujis
+Zimą|In winter|Om vinteren|Žiemą
+Zmiana zadziała od następnej bitwy|The change applies from the next battle|Endringen gjelder fra neste kamp|Pakeitimas įsigalios kitame mūšyje
+Zmienia się od razu, bez ponownego uruchamiania.|Changes right away, no restart needed.|Endres med en gang, uten omstart.|Pasikeičia iškart, be paleidimo iš naujo.
+Zmierzch|Dusk|Skumring|Prieblanda
+Zmień|Change|Bytt|Keisti
+Zmień imię i wygląd|Change name and look|Endre navn og utseende|Keisti vardą ir išvaizdą
+Zmień obronę|Change defence|Endre forsvaret|Keisti gynybą
+Zna skróty|Knows Shortcuts|Kjenner snarveier|Žino trumpesnį kelią
+Znajdź zaginiony but jarla|Find the jarl's missing boot|Finn jarlens forsvunne støvel|Rask dingusį jarlo batą
+Znalazłeś prawy.|You found the right one.|Du fant den høyre.|Radai dešinį.
+Znalezisko!|A find!|Et funn!|Radinys!
+Zniszczenia:|Destruction:|Ødeleggelse:|Sugriovimas:
+Zniszczyłeś #% osady i na tym koniec. Znajomi się ucieszą. Albo i nie.|You destroyed #% of the village and that was it. Your friends will be happy. Or not.|Du ødela #% av landsbyen, og det var det. Vennene dine blir glade. Eller ikke.|Sugriovei #% kaimo ir viskas. Draugai apsidžiaugs. O gal ir ne.
+Zobacz znalezisko|See the find|Se funnet|Pažiūrėti radinį
+Zobacz łup|See the loot|Se byttet|Pažiūrėti grobį
+Zorza nad fiordem!|Northern lights over the fjord!|Nordlys over fjorden!|Pašvaistė virš fjordo!
+Zorza w fiordzie|Northern lights in the fjord|Nordlys i fjorden|Pašvaistė fjorde
+Zostaw|Keep|Behold|Palikti
+Zwiad pokaże perki, skille i pułapki.|Scouts reveal perks, skills and traps.|Speidere viser egenskaper, ferdigheter og feller.|Žvalgai parodys savybes, įgūdžius ir spąstus.
+Zwiększa zapas łososi. Myszy wliczone w cenę.|Increases salmon storage. Mice included in the price.|Øker lakselageret. Mus er inkludert i prisen.|Padidina lašišų atsargas. Pelės įskaičiuotos.
+Zwiń Babcię Helgę|Hide Granny Helga|Skjul Bestemor Helga|Suskleisti močiutę Helgą
+Zwrotów wojowników nie przyjmuję.|I don't accept returns on warriors.|Jeg tar ikke krigere i retur.|Karių grąžinimų nepriimu.
+Zwykłe|Simple|Enkle|Paprasti
+Zwykły|Ordinary|Vanlig|Paprastas
+Ząb trolla|Troll Tooth|Trolltann|Trolio dantis
+Złapany! Starczy na całą zimę.|Caught! Enough for the whole winter.|Fanget! Nok til hele vinteren.|Pagauta! Užteks visai žiemai.
+Złodziej miodu|Mead Thief|Mjødtyv|Midaus vagis
+Złów Łososia Zagłady|Catch the Salmon of Doom|Fang Undergangslaksen|Sugauk Pražūties lašišą
+bez dodatków|no extras|uten tillegg|be priedų
+budynkom #%|#% to buildings|bygninger #%|pastatams #%
+cel płonie przez # sekundy|target burns for # seconds|målet brenner i # sekunder|taikinys dega # sekundes
+cichego bąka|of the Silent Fart|med stille promp|tyliojo gadinimo
+co ósma zagrana karta jest za darmo|every eighth card you play is free|hvert åttende kort du spiller er gratis|kas aštunta sužaista korta nemokama
+czeka|waiting|venter|laukia
+dodatki: ?|extras: ?|tillegg: ?|priedai: ?
+drewno|wood|tømmer|mediena
+żelazo|iron|jern|geležis
+łososie|salmon|laks|lašišos
+{a} (magazyn pełny)|{a} (storage full)|{a} (lageret er fullt)|{a} (sandėlis pilnas)
+grupy (Owce, Łucznicy, Kruki, Tarcze, Wilki) silniejsze o #%|groups (Sheep, Archers, Ravens, Shields, Wolves) #% stronger|grupper (Sauer, Bueskyttere, Ravner, Skjold, Ulver) #% sterkere|grupės (Avys, Lankininkai, Varnos, Skydai, Vilkai) #% stipresnės
+każdy pokonany wróg kradnie atakującemu miód|every fallen enemy costs the attacker mead|hver falt fiende stjeler mjød fra angriperen|kiekvienas žuvęs priešas atima iš puolėjo midaus
+wytrzymałość #%|durability #%|holdbarhet #%|tvirtumas #%
+lekkiego smrodu|of Mild Stench|med svak stank|lengvo dvoko
+lewa ścieżka|left path|venstre sti|kairysis takas
+lewa ścieżka przy plaży|left path by the beach|venstre sti ved stranden|kairysis takas prie paplūdimio
+lewe podejście do bramy|left approach to the gate|venstre vei mot porten|kairysis kelias prie vartų
+mokrego łosia|of the Wet Moose|fra den våte elgen|šlapio briedžio
+na swoją połowę pola. Wojownicy sami pobiegną przez most.|onto your half of the field. Warriors cross the bridge on their own.|til din halvdel av banen. Krigerne løper over broen selv.|į savo lauko pusę. Kariai patys bėgs per tiltą.
+naziemnych rani o #% słabiej|#% less damage to ground units|#% mindre skade på bakkeenheter|#% mažiau žalos antžeminiams
+niedzielnego berserka|of the Sunday Berserker|fra søndagsberserken|sekmadieninio berserko
+niezapłaconych rachunków|of Unpaid Bills|med ubetalte regninger|neapmokėtų sąskaitų
+obrażenia obszarowe #%|area damage taken #%|områdeskade #%|plotinė žala #%
+obrażenia obszarowe i zaklęcia słabsze o #%|area damage and spells hurt #% less|områdeskade og trylleformler #% svakere|plotinė žala ir burtai #% silpnesni
+obrażenia załogi #%|crew damage #%|mannskapets skade #%|įgulos žala #%
+ostatniej szansy|of Last Chance|for siste sjanse|paskutinės progos
+plask!|splat!|plask!|pliaukšt!
+po szwagrze|from the Brother-in-Law|etter svogeren|po svainio
+podejrzanego wujka|of the Shady Uncle|fra den lugubre onkelen|įtartino dėdės
+pojedynczy wojownicy słabsi o #%|single warriors #% weaker|enkeltkrigere #% svakere|pavieniai kariai #% silpnesni
+poniżej #% życia #% obrażeń|below #% health: #% damage|under #% helse: #% skade|kai gyvybių mažiau nei #%: #% žalos
+powyżej #% #%|above #%: #%|over #%: #%|daugiau nei #%: #%
+poziom #|level #|nivå #|# lygis
+prawa ścieżka|right path|høyre sti|dešinysis takas
+prawa ścieżka przy plaży|right path by the beach|høyre sti ved stranden|dešinysis takas prie paplūdimio
+prawe podejście do bramy|right approach to the gate|høyre vei mot porten|dešinysis kelias prie vartų
+przeciągasz w dowolne miejsce na wyspie.|can be dragged anywhere on the island.|kan dras hvor som helst på øya.|gali nutempti bet kur saloje.
+przez # sekundy po wejściu o #% mniej obrażeń|for # seconds after entering #% less damage|i # sekunder etter ankomst #% mindre skade|# sekundes po pasirodymo #% mažiau žalos
+pudło|miss|bom|pro šalį
+pusto|empty|tomt|tuščia
+północnego przeciągu|of the Northern Draught|fra nordlig trekk|šiaurinio skersvėjo
+rani też wrogów obok celu|also hurts enemies next to the target|skader også fiender ved siden av målet|sužeidžia ir priešus šalia taikinio
+spod łóżka|from Under the Bed|fra under senga|iš po lovos
+strzały i pociski #%|arrows and shots #%|piler og skudd #%|strėlės ir šūviai #%
+strzały i pociski wież słabsze o #%|arrows and tower shots hurt #% less|piler og tårnskudd #% svakere|strėlės ir bokštų šūviai #% silpnesni
+strzela o #% wolniej|fires #% slower|skyter #% saktere|šaudo #% lėčiau
+tańsi słabsi o #%|cheaper ones #% weaker|billigere #% svakere|pigesni #% silpnesni
+trafia latających z siłą #%|hits flyers with #% power|treffer flygende med #% kraft|skraidantiems smogia #% stipriau
+trafienie słabsze o #%|hits #% weaker|treff #% svakere|smūgis #% silpnesnis
+trzeciego śniadania|of Third Breakfast|til tredje frokost|trečiųjų pusryčių
+uzupełnia się sam. Zagrana karta wraca na koniec talii.|refills by itself. A played card goes to the end of your deck.|fylles på av seg selv. Et spilt kort går bakerst i kortstokken.|pildosi pats. Sužaista korta grįžta į kaladės galą.
+wielkiego apetytu|of Great Appetite|med stor appetitt|didelio apetito
+wojownicy za # i więcej miodu silniejsi o #%|warriors costing # or more mead #% stronger|krigere som koster # mjød eller mer #% sterkere|kariai, kainuojantys # ar daugiau midaus, #% stipresni
+wojownikom #%|#% to warriors|krigere #%|kariams #%
+wolniejsze ciosy o #%|strikes #% slower|#% saktere slag|smūgiai #% lėtesni
+wybierz|choose|velg|pasirink
+wątpliwej jakości|of Dubious Quality|av tvilsom kvalitet|abejotinos kokybės
+z drugiej ręki|Second-Hand|fra bruktbutikken|iš antrų rankų
+za dobre chęci|for good intentions|for god innsats|už geras pastangas
+zaklęcia #%, szansa na wyprawach #%, miód na najazd: #|spells #%, quest chance #%, raid mead: #|trylleformler #%, sjanse på ferder #%, plyndringsmjød: #|burtai #%, žygių sėkmė #%, antpuolio midus: #
+zaklęcia silniejsze o #%|spells #% stronger|trylleformler #% sterkere|burtai #% stipresni
+zaklęcia tańsze o # miodu i silniejsze o #%|spells cost # mead less and are #% stronger|trylleformler koster # mjød mindre og er #% sterkere|burtai kainuoja # midaus mažiau ir yra #% stipresni
+zaklęcia słabsze o #%|spells #% weaker|trylleformler #% svakere|burtai #% silpnesni
+zasięg #%|range #%|rekkevidde #%|nuotolis #%
+zasięg mniejszy o #%|range #% shorter|rekkevidde #% kortere|nuotolis #% mažesnis
+załoga leczy się o #% zadanych obrażeń|crew heals for #% of damage dealt|mannskapet helbredes for #% av skaden de gjør|įgula pasigydo #% padarytos žalos
+załoga szybsza o #%, ciosy o #%|crew #% faster, strikes #% faster|mannskapet #% raskere, slag #% raskere|įgula #% greitesnė, smūgiai #% greitesni
+załoga wolniejsza o #%|crew #% slower|mannskapet #% saktere|įgula #% lėtesnė
+· # s · szansa #%|· # s · chance #%|· # s · sjanse #%|· # s · tikimybė #%
+· # min # s · szansa #%|· # min # s · chance #%|· # min # s · sjanse #%|· # min # s · tikimybė #%
+· # min · szansa #%|· # min · chance #%|· # min · sjanse #%|· # min · tikimybė #%
+ŁUBUDU!|KABOOM!|KRÆSJ!|BABACH!
+Ładna broda. Szkoda by było.|Nice beard. Would be a shame.|Fint skjegg. Det hadde vært synd.|Graži barzda. Būtų gaila.
+Łakomczuch|Glutton|Matvrak|Rajūnas
+Łososie|Salmon|Laks|Lašišos
+Łososie to jedzenie, waluta i perfumy w jednym.|Salmon is food, currency and perfume in one.|Laks er mat, valuta og parfyme i ett.|Lašišos yra maistas, valiuta ir kvepalai viename.
+Fjordkings · wersja # · #|Fjordkings · version # · #|Fjordkings · versjon # · #|Fjordkings · versija # · #
+Łowca|Hunter|Jeger|Medžiotojas
+Łucznicy|Archers|Bueskyttere|Lankininkai
+Łucznicy Prawie Trafili|Almost-Hit Archers|Bueskyttere som nesten traff|Lankininkai „Beveik pataikėm“
+Łucznicza|Archer Tower|Buetårn|Lankininkų bokštas
+Łup z najazdów większy o #%|#% more loot from raids|#% mer bytte fra plyndringer|#% daugiau grobio iš antpuolių
+Łup: #%|Loot: #%|Bytte: #%|Grobis: #%
+Ściana Tarcz|Shield Wall|Skjoldmur|Skydų siena
+Śliskie łososie|Slippery Salmon|Glatte lakser|Slidžios lašišos
+Ślisko!|Slippery!|Glatt!|Slidu!
+Śmierdzący Łosoś|Smelly-Salmon|Stinkende Laks|Dvokianti Lašiša
+Śnieg i zorza są takie same jak w fiordzie.|Snow and northern lights match the fjord.|Snø og nordlys er som i fjorden.|Sniegas ir pašvaistė tokie pat kaip fjorde.
+Śnieg w fiordzie|Snow in the fjord|Snø i fjorden|Sniegas fjorde
+Średni koszt miodu: #. Dotknij karty, żeby ją ulepszyć.|Average mead cost: #. Tap a card to upgrade it.|Gjennomsnittlig mjødkostnad: #. Trykk på et kort for å oppgradere det.|Vidutinė midaus kaina: #. Bakstelėk kortą, kad patobulintum.
+Średnia|Medium|Middels|Vidutinė
+Średnio|Medium|Middels|Vidutiniškai
+Środek przy plaży|Middle by the beach|Midten ved stranden|Vidurys prie paplūdimio
+Środkowa|Middle|Midten|Vidurinis
+Środkowe rozdroże|Middle crossroads|Midterste veikryss|Vidurinė kryžkelė
+Świt|Dawn|Daggry|Aušra
+środek przy plaży|middle by the beach|midten ved stranden|vidurys prie paplūdimio
+środkowe rozdroże|middle crossroads|midterste veikryss|vidurinė kryžkelė
+Żelazo leży głęboko. Kierownik kopalni też, i to od wtorku.|The iron lies deep. So does the mine manager, since Tuesday.|Jernet ligger dypt. Det gjør gruvesjefen også, siden tirsdag.|Geležis guli giliai. Kasyklos viršininkas irgi, nuo antradienio.
+Życie jednostek w najeździe: #% → #%, strażnicy u ciebie: # → #|Unit health in raids: #% → #%, your guards: # → #|Enhetenes helse i plyndring: #% → #%, dine vakter: # → #|Karių gyvybės antpuolyje: #% → #%, tavo sargybiniai: # → #
+Życie: # → #|Health: # → #|Helse: # → #|Gyvybės: # → #
+Liczba w grupie: #|Group size: #|Antall i gruppen: #|Grupės dydis: #
+życie załogi #%|crew health #%|mannskapets helse #%|įgulos gyvybės #%
+życie załogi i twoja obrona #%|crew health and your defence #%|mannskapets helse og forsvaret ditt #%|įgulos gyvybės ir tavo gynyba #%
+„Lewo” i „Prawo” mówią załodze, gdzie skręcać. Okrzyk raz na najazd leczy i rozpędza wszystkich.|“Left” and “Right” tell the crew where to turn. Once per raid, the war cry heals and speeds up everyone.|«Venstre» og «Høyre» sier hvor mannskapet skal svinge. Kampropet helbreder og gir alle fart én gang per plyndring.|„Kairėn“ ir „Dešinėn“ nurodo įgulai, kur sukti. Šūksnis kartą per antpuolį pagydo ir pagreitina visus.
+−miód|−mead|−mjød|−midus
+Awans! Poziom # i # punkty do rozdania|Level up! Level # and # points to spend|Nytt nivå! Nivå # og # poeng å fordele|Naujas lygis! # lygis ir # taškai
+Awans! Poziom # i # punktów do rozdania|Level up! Level # and # points to spend|Nytt nivå! Nivå # og # poeng å fordele|Naujas lygis! # lygis ir # taškų
+Fjordkings|Fjordkings|Fjordkings|Fjordkings
+Rozpalamy ogniska i budzimy kowala...|Lighting the fires and waking the blacksmith...|Vi tenner bål og vekker smeden...|Kuriame laužus ir žadiname kalvį...
+# klatek/s, #×#|# fps, #×#|# bilder/s, #×#|# kadr./s, #×#
+{a}; {b}|{a}; {b}|{a}; {b}|{a}; {b}
+„{a}”|“{a}”|«{a}»|„{a}“
+{a}: {b}|{a}: {b}|{a}: {b}|{a}: {b}
+{a} ({b})|{a} ({b})|{a} ({b})|{a} ({b})
+Test telefonu|Phone test|Telefontest|Telefono testas
+Ekran|Screen|Skjerm|Ekranas
+Ekran bez rysowania|Screen without drawing|Skjerm uten tegning|Ekranas be piešimo
+Ekran z rysowaniem|Screen with drawing|Skjerm med tegning|Ekranas su piešimu
+Wioska #|Village #|Landsby #|Kaimas #
+Bitwa # s|Battle # s|Slag # s|Mūšis # s
+Wioska i Bitwa: odświeżanie ekranu, klatki, czas kodu, czas całej klatki.|Village and Battle: screen refresh, frames, code time, full frame time.|Landsby og Slag: skjermoppdatering, bilder, kodetid, tid for hele bildet.|Kaimas ir Mūšis: ekrano atnaujinimas, kadrai, kodo laikas, viso kadro laikas.
+Sprawdza, co najbardziej obciąża twój telefon. Trwa kilkanaście sekund. Najpierw rozegraj bitwę, to pokaże też jej przebieg.|Checks what strains your phone the most. Takes a dozen or so seconds. Play a battle first and it will show how that went too.|Sjekker hva som belaster telefonen mest. Tar et titalls sekunder. Spill et slag først, så vises det også.|Patikrina, kas labiausiai apkrauna tavo telefoną. Trunka keliolika sekundžių. Pirma sužaisk mūšį, tada matysi ir jo eigą.
+Uruchom test|Run test|Kjør test|Paleisti testą
+Nie dotykaj ekranu.|Don't touch the screen.|Ikke rør skjermen.|Neliesk ekrano.
+Test się nie udał|The test failed|Testen mislyktes|Testas nepavyko
+Na 60 klatek cała klatka musi zmieścić się w 16 ms.|For 60 frames per second a whole frame must fit in 16 ms.|For 60 bilder i sekundet må hele bildet rekke på 16 ms.|Kad būtų 60 kadrų, visas kadras turi tilpti į 16 ms.
+Kopiuj wynik|Copy result|Kopier resultat|Kopijuoti rezultatą
+Skopiowano|Copied|Kopiert|Nukopijuota
+Zrób zrzut ekranu|Take a screenshot|Ta et skjermbilde|Padaryk ekrano nuotrauką
+Cała klatka|Whole frame|Hele bildet|Visas kadras
+Polecenia rysowania|Draw calls|Tegnekall|Piešimo komandos
+Trójkąty (tys.)|Triangles (thousands)|Trekanter (tusen)|Trikampiai (tūkst.)
+Połowa ostrości|Half sharpness|Halv skarphet|Pusė ryškumo
+Logika|Logic|Logikk|Logika
+Z odświeżeniem cieni|With shadow refresh|Med skyggeoppdatering|Su šešėlių atnaujinimu
+Logika gry|Game logic|Spillogikk|Žaidimo logika
+Budynki|Buildings|Bygninger|Pastatai
+Drzewa i trawa|Trees and grass|Trær og gress|Medžiai ir žolė
+Ludzie i ptaki|People and birds|Folk og fugler|Žmonės ir paukščiai
+Teren i woda|Terrain and water|Terreng og vann|Reljefas ir vanduo
+Cząstki i mgła|Particles and mist|Partikler og tåke|Dalelės ir rūkas
+Bez: Budynki|Without: buildings|Uten: bygninger|Be: pastatų
+Bez: Drzewa i trawa|Without: trees and grass|Uten: trær og gress|Be: medžių ir žolės
+Bez: Ludzie i ptaki|Without: people and birds|Uten: folk og fugler|Be: žmonių ir paukščių
+Bez: Teren i woda|Without: terrain and water|Uten: terreng og vann|Be: reljefo ir vandens
+Bez: Cząstki i mgła|Without: particles and mist|Uten: partikler og tåke|Be: dalelių ir rūko
+Historia klatek|Frame history|Bildehistorikk|Kadrų istorija
+Wykres z wioski i bitew. Otworzysz go też dotknięciem licznika.|A chart from the village and battles. You can also open it by tapping the counter.|Graf fra landsbyen og slagene. Du kan også åpne den ved å trykke på telleren.|Kaimo ir mūšių grafikas. Jį atversi ir palietęs skaitiklį.
+Pokaż wykres|Show chart|Vis graf|Rodyti grafiką
+Czas|Time|Tid|Laikas
+Najmniej|Lowest|Lavest|Mažiausiai
+Płynnie|Smooth|Jevnt|Sklandžiai
+Bitwa|Battle|Slag|Mūšis
+Zapisuje się samo, do # minut wstecz. Płynnie to część czasu z co najmniej # klatkami.|Recorded automatically, up to # minutes back. Smooth is the share of time with at least # frames.|Lagres av seg selv, opptil # minutter tilbake. Jevnt er andelen av tiden med minst # bilder.|Įrašoma automatiškai, iki # minučių atgal. Sklandžiai – laiko dalis, kai buvo bent # kadrai.
+Jeszcze pusto. Pograj chwilę i wróć tutaj.|Still empty. Play for a while and come back here.|Fortsatt tomt. Spill litt og kom tilbake hit.|Dar tuščia. Pažaisk truputį ir grįžk čia.
+Szukam zapisu na twoim koncie...|Looking for a save on your account...|Leter etter lagring på kontoen din...|Ieškau įrašo tavo paskyroje...
+Wczytano zapis z konta|Save loaded from your account|Lagring hentet fra kontoen|Įrašas įkeltas iš paskyros
+Postęp zapisuje się na twoim koncie.|Progress is saved to your account.|Fremgangen lagres på kontoen din.|Pažanga įrašoma tavo paskyroje.
+Łączę się z twoim kontem...|Connecting to your account...|Kobler til kontoen din...|Jungiuosi prie tavo paskyros...
+Zapis na koncie chwilowo nie działa. Postęp jest w telefonie.|Account saving is down for now. Progress is on this phone.|Lagring på kontoen virker ikke akkurat nå. Fremgangen er på telefonen.|Įrašymas paskyroje laikinai neveikia. Pažanga yra telefone.
+Postęp jest tylko w tym telefonie.|Progress is only on this phone.|Fremgangen er bare på denne telefonen.|Pažanga yra tik šiame telefone.
+Graj|Play|Spill|Žaisti
+Osiągnięcia|Achievements|Prestasjoner|Pasiekimai
+Osiągnięcia: # / # ★|Achievements: # / # ★|Prestasjoner: # / # ★|Pasiekimai: # / # ★
+Bitwy|Battles|Slag|Mūšiai
+Bohater i karty|Hero and cards|Helt og kort|Herojus ir kortos
+Punkty: #|Points: #|Poeng: #|Taškai: #
+Punkty: # / #|Points: # / #|Poeng: # / #|Taškai: # / #
+# pkt|# pts|# poeng|# tšk.
+Pupilek Helgi|Helga's pet|Helgas kjæledegge|Helgos numylėtinis
+Remont generalny|Major renovation|Totalrenovering|Kapitalinis remontas
+Gwiazdki: # z #|Stars: # of #|Stjerner: # av #|Žvaigždutės: # iš #
+Następny tytuł:|Next title:|Neste tittel:|Kitas titulas:
+Nowy tytuł:|New title:|Ny tittel:|Naujas titulas:
+Zaliczone na trzy gwiazdki|Completed with three stars|Fullført med tre stjerner|Įvykdyta trimis žvaigždutėmis
+Do osiągnięć liczą się walki z następnym jarlem i z pięcioma ostatnio pokonanymi.|Only battles against the next jarl and the last five you defeated count towards achievements.|Bare slag mot neste jarl og de fem siste du har slått, teller for prestasjoner.|Pasiekimams skaičiuojami tik mūšiai su kitu jarlu ir penkiais paskutiniais nugalėtais.
+Majtek od wioseł|Oar deckhand|Åregutt|Irklų junga
+Pomocnik kucharza|Cook's helper|Kokkens hjelper|Virėjo padėjėjas
+Wiking na okresie próbnym|Viking on probation|Viking på prøvetid|Vikingas bandomuoju laikotarpiu
+Znany w trzech wioskach|Known in three villages|Kjent i tre landsbyer|Žinomas trijuose kaimuose
+Pogromca jarlów|Jarl slayer|Jarlenes skrekk|Jarlų nugalėtojas
+Bohater ballad|Hero of ballads|Balladenes helt|Baladžių herojus
+Legenda fiordu|Legend of the fjord|Fjordens legende|Fjordo legenda
+Postrach fiordu|Terror of the fjord|Fjordens skrekk|Fjordo siaubas
+Wygrywaj bitwy z jarlami.|Win battles against jarls.|Vinn slag mot jarler.|Laimėk mūšius prieš jarlus.
+Morski gość|Guest from the sea|Gjest fra havet|Svečias iš jūros
+Wygrywaj Desanty.|Win Landings.|Vinn landganger.|Laimėk išsilaipinimus.
+Mistrz dwóch mostów|Master of two bridges|Mester av to broer|Dviejų tiltų meistras
+Wygrywaj Potyczki.|Win Skirmishes.|Vinn trefninger.|Laimėk susirėmimus.
+Kolekcjoner jarlów|Jarl collector|Jarlsamler|Jarlų kolekcininkas
+Pokonuj kolejnych jarlów.|Defeat jarl after jarl.|Slå jarl etter jarl.|Nugalėk vis naujus jarlus.
+Półka na trofea|Trophy shelf|Trofehylle|Trofėjų lentyna
+Miej jak najwięcej trofeów naraz.|Hold as many trophies at once as you can.|Ha så mange trofeer som mulig på én gang.|Turėk kuo daugiau trofėjų vienu metu.
+Zdążyć przed obiadem|Home before dinner|Hjemme til middag|Spėti iki pietų
+Wygrywaj w najwyżej # sekund.|Win in # seconds or less.|Vinn på høyst # sekunder.|Laimėk ne ilgiau kaip per # sekundes.
+Nie do zatrzymania|Unstoppable|Ustoppelig|Nesustabdomas
+Wygrywaj bitwy jedną po drugiej.|Win battles in a row.|Vinn flere slag på rad.|Laimėk mūšius iš eilės.
+Nic nie stłuczono|Nothing broken|Ingenting knust|Niekas nesudužo
+Wygrywaj Potyczki bez utraty wieży.|Win Skirmishes without losing a tower.|Vinn trefninger uten å miste et tårn.|Laimėk susirėmimus neprarasdamas bokšto.
+Ból gardła|Sore throat|Sår hals|Skauda gerklę
+Wygrywaj Desanty bez Okrzyku.|Win Landings without using the War Cry.|Vinn landganger uten kampropet.|Laimėk išsilaipinimus be kovos šūksnio.
+Żadnych sztuczek|No tricks|Ingen triks|Jokių triukų
+Wygrywaj bez zagrania zaklęcia.|Win without casting a spell.|Vinn uten å kaste en trylleformel.|Laimėk nepanaudojęs burto.
+Wikingowie z przeceny|Discount vikings|Vikinger på salg|Vikingai su nuolaida
+Wygrywaj talią, której karty kosztują średnio najwyżej # miodu.|Win with a deck whose cards cost # mead or less on average.|Vinn med en kortstokk som koster høyst # mjød i snitt.|Laimėk kalade, kurios kortos vidutiniškai kainuoja ne daugiau kaip # midaus.
+Każdy się przyda|Everyone is useful|Alle er nyttige|Visi pravers
+Wygrywaj z różnymi kartami w talii.|Win with different cards in your deck.|Vinn med ulike kort i kortstokken.|Laimėk su skirtingomis kortomis kaladėje.
+Burz wrogie wieże i budynki.|Tear down enemy towers and buildings.|Riv fiendens tårn og bygninger.|Griauk priešo bokštus ir pastatus.
+Tłok w Walhalli|Crowd in Valhalla|Trengsel i Valhall|Spūstis Valhaloje
+Pokonuj wojowników wroga. Najwięcej jest ich w Potyczce.|Defeat enemy warriors. Skirmishes have the most of them.|Slå fiendens krigere. Det er flest av dem i trefninger.|Nugalėk priešo karius. Daugiausia jų susirėmimuose.
+Przepisy babci|Granny's recipes|Bestemors oppskrifter|Močiutės receptai
+Rzucaj zaklęcia w bitwach.|Cast spells in battles.|Kast trylleformler i slag.|Naudok burtus mūšiuose.
+Nic się nie stało|No harm done|Det gikk fint|Nieko neatsitiko
+Przegrywaj z honorem, czyli po co najmniej minucie walki.|Lose with honour, after at least a minute of fighting.|Tap med ære, etter minst ett minutts kamp.|Pralaimėk garbingai, bent po minutės kovos.
+Dom z widokiem|House with a view|Hus med utsikt|Namas su vaizdu
+Rozbudowuj chatę jarla.|Upgrade the jarl's hall.|Bygg ut jarlens hall.|Plėsk jarlo namą.
+Wieczny plac budowy|Eternal building site|Evig byggeplass|Amžina statybvietė
+Zbieraj poziomy wszystkich budynków razem.|Add up the levels of all your buildings.|Samle nivåer på alle bygningene til sammen.|Rink visų pastatų lygius kartu.
+Szybkie palce|Quick fingers|Raske fingre|Vikrūs pirštai
+Zbieraj dymki z surowcami nad budynkami.|Collect the resource bubbles above buildings.|Samle ressursboblene over bygningene.|Rink išteklių burbulus virš pastatų.
+Handlarz na pół etatu|Part-time trader|Handelsmann på deltid|Prekeivis puse etato
+Wymieniaj surowce na placu targowym.|Trade resources at the market square.|Bytt ressurser på torget.|Mainyk išteklius turgaus aikštėje.
+Spełniaj prośby Babci Helgi.|Fulfil Granny Helga's requests.|Oppfyll bestemor Helgas ønsker.|Vykdyk močiutės Helgos prašymus.
+Stały bywalec|Regular|Stamgjest|Nuolatinis svečias
+Zaglądaj do osady w różne dni.|Visit the village on different days.|Besøk bosetningen på ulike dager.|Užsuk į gyvenvietę skirtingomis dienomis.
+Coraz mądrzejsza broda|A wiser and wiser beard|Stadig klokere skjegg|Vis išmintingesnė barzda
+Zdobywaj poziomy bohatera.|Level up your hero.|Øk heltens nivå.|Kelk herojaus lygį.
+Zawsze w drodze|Always on the road|Alltid på farten|Visada kelyje
+Kończ wyprawy sukcesem.|Complete expeditions successfully.|Fullfør ekspedisjoner med hell.|Sėkmingai užbaik žygius.
+Głupi, ale skuteczny|Stupid but effective|Dum, men effektiv|Kvaila, bet veikia
+Kończ sukcesem wyprawy „Głupi pomysł”.|Succeed on the hardest expeditions.|Lykkes med de vanskeligste ekspedisjonene.|Sėkmingai užbaik sunkiausius žygius.
+Nos do skarbów|A nose for treasure|Nese for skatter|Uoslė lobiams
+Znajduj legendarne przedmioty.|Find legendary items.|Finn legendariske gjenstander.|Rask legendinius daiktus.
+Od stóp do głów|From head to toe|Fra topp til tå|Nuo galvos iki kojų
+Noś legendarne przedmioty.|Wear legendary items.|Bær legendariske gjenstander.|Dėvėk legendinius daiktus.
+Złom, żelazo, garnki|Scrap, iron, pots|Skrap, jern og gryter|Laužas, geležis, puodai
+Przetapiaj niepotrzebne przedmioty.|Melt down items you don't need.|Smelt om gjenstander du ikke trenger.|Perlydyk nereikalingus daiktus.
+Oczko w głowie|Apple of your eye|Øyestenen|Numylėtinė
+Ulepszaj jedną wybraną kartę.|Upgrade one chosen card.|Oppgrader ett utvalgt kort.|Tobulink vieną pasirinktą kortą.
+Cała banda w formie|The whole gang in shape|Hele gjengen i form|Visa gauja formoje
+Ulepszaj wszystkie # kart do tego samego poziomu.|Upgrade all # cards to the same level.|Oppgrader alle # kortene til samme nivå.|Tobulink visas # kortų iki to paties lygio.
+`.trim().split('\n').map(l=>l.split('|'));
