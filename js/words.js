@@ -903,7 +903,6 @@ E-mail|Email|E-post|El. paštas
 Hasło|Password|Passord|Slaptažodis
 Pokaż|Show|Vis|Rodyti
 Ukryj|Hide|Skjul|Slėpti
-Imię twojego wikinga|Your viking's name|Navnet på vikingen din|Tavo vikingo vardas
 Hasło: co najmniej # znaków.|Password: at least # characters.|Passord: minst # tegn.|Slaptažodis: bent # simboliai.
 Mam już konto|I already have an account|Jeg har allerede konto|Jau turiu paskyrą
 Nie pamiętasz hasła?|Forgot your password?|Glemt passordet?|Pamiršai slaptažodį?
@@ -922,7 +921,6 @@ Nie mogę połączyć się z serwerem gry. Sprawdź internet.|Can't reach the ga
 Spróbuj ponownie|Try again|Prøv igjen|Bandyti dar kartą
 Wysłane. Daj poczcie chwilę.|Sent. Give it a moment.|Sendt. Gi det et øyeblikk.|Išsiųsta. Palauk akimirką.
 Wpisz poprawny adres e-mail.|Enter a valid email address.|Skriv inn en gyldig e-postadresse.|Įvesk teisingą el. pašto adresą.
-Wpisz imię swojego wikinga.|Enter your viking's name.|Skriv inn navnet på vikingen din.|Įvesk savo vikingo vardą.
 Wpisz hasło.|Enter your password.|Skriv inn passordet.|Įvesk slaptažodį.
 Hasło musi mieć co najmniej # znaków.|The password must have at least # characters.|Passordet må ha minst # tegn.|Slaptažodį turi sudaryti bent # simboliai.
 Zły e-mail albo hasło.|Wrong email or password.|Feil e-post eller passord.|Neteisingas el. paštas arba slaptažodis.
@@ -939,4 +937,54 @@ Ten link już wygasł. Wyślij nowy.|This link has expired. Send a new one.|Denn
 To konto jest zablokowane.|This account is blocked.|Denne kontoen er sperret.|Ši paskyra užblokuota.
 Brak połączenia. Sprawdź internet.|No connection. Check your internet.|Ingen forbindelse. Sjekk nettet.|Nėra ryšio. Patikrink internetą.
 Coś poszło nie tak. Spróbuj jeszcze raz.|Something went wrong. Try again.|Noe gikk galt. Prøv igjen.|Kažkas nepavyko. Bandyk dar kartą.
+Ranking|Ranking|Rangering|Reitingas
+Trofea i ranking|Trophies and ranking|Trofeer og rangering|Trofėjai ir reitingas
+Godzina|Time|Klokkeslett|Laikas
+Gracz|Player|Spiller|Žaidėjas
+Poziom|Level|Nivå|Lygis
+Jarlowie|Jarls|Jarler|Jarlai
+Trofea|Trophies|Trofeer|Trofėjai
+Twoje trofea:|Your trophies:|Dine trofeer:|Tavo trofėjai:
+Lista graczy pokaże się po zalogowaniu na fjordkings.com.|The player list appears after you sign in at fjordkings.com.|Spillerlisten vises når du logger inn på fjordkings.com.|Žaidėjų sąrašas atsiras prisijungus fjordkings.com.
+Wczytuję listę graczy...|Loading the player list...|Laster spillerlisten...|Įkeliamas žaidėjų sąrašas...
+Nie udało się wczytać rankingu. Spróbuj za chwilę.|Couldn't load the ranking. Try again in a moment.|Kunne ikke laste rangeringen. Prøv igjen om litt.|Nepavyko įkelti reitingo. Bandyk po akimirkos.
+O kolejności decydują trofea, a przy remisie pokonani jarlowie.|Trophies decide the order, then defeated jarls.|Trofeer avgjør rekkefølgen, deretter beseirede jarler.|Eiliškumą lemia trofėjai, o esant lygybei – nugalėti jarlai.
+Jak się nazywasz, wikingu?|What's your name, viking?|Hva heter du, viking?|Koks tavo vardas, vikinge?
+Tak nazwie się twój bohater i tak zobaczą cię inni gracze.|This is your hero's name and how other players will see you.|Dette blir heltens navn, og slik ser andre spillere deg.|Taip vadinsis tavo herojus ir taip tave matys kiti žaidėjai.
+Nazwa gracza|Player name|Spillernavn|Žaidėjo vardas
+Nazwa zapisana|Name saved|Navnet er lagret|Vardas išsaugotas
+Sprawdzam nazwę...|Checking the name...|Sjekker navnet...|Tikrinamas vardas...
+Nazwa musi mieć od # do # znaków.|The name must have # to # characters.|Navnet må ha # til # tegn.|Vardą turi sudaryti nuo # iki # simbolių.
+Użyj liter, cyfr, spacji albo kreski.|Use letters, digits, spaces or hyphens.|Bruk bokstaver, tall, mellomrom eller bindestrek.|Naudok raides, skaičius, tarpus arba brūkšnelį.
+Ta nazwa jest już zajęta. Wymyśl inną.|This name is already taken. Pick another.|Dette navnet er allerede tatt. Velg et annet.|Šis vardas jau užimtas. Sugalvok kitą.
+Zapisz|Save|Lagre|Išsaugoti
+Obróć w lewo|Rotate left|Roter til venstre|Sukti į kairę
+Obróć w prawo|Rotate right|Roter til høyre|Sukti į dešinę
+Bardziej z góry|More from above|Mer ovenfra|Labiau iš viršaus
+Niżej|Lower|Lavere|Žemiau
+# klatek/s|# fps|# fps|# k./s
+Zgłoszenia|Reports|Meldinger|Pranešimai
+Błędy, pomysły, spadki klatek|Bugs, ideas, frame drops|Feil, ideer, bildefall|Klaidos, idėjos, strigimai
+Błąd albo pomysł|Bug or idea|Feil eller idé|Klaida arba idėja
+Napisz, co nie działa albo co byś poprawił.|Tell us what's broken or what you'd improve.|Skriv hva som ikke virker, eller hva du ville forbedret.|Parašyk, kas neveikia arba ką pagerintum.
+Zgłoś błąd lub pomysł|Report a bug or idea|Meld feil eller idé|Pranešti klaidą ar idėją
+Gra się zacina?|Is the game stuttering?|Hakker spillet?|Žaidimas stringa?
+Wyślemy autorowi wykres klatek z ostatnich # minut, rozmiar ekranu i ustawienia grafiki.|We'll send the author your frame chart from the last # minutes, screen size and graphics settings.|Vi sender skaperen bildegrafen fra de siste # minuttene, skjermstørrelsen og grafikkinnstillingene.|Autoriui išsiųsime paskutinių # minučių kadrų grafiką, ekrano dydį ir grafikos nustatymus.
+Raportuj spadki klatek|Report frame drops|Meld bildefall|Pranešti apie strigimus
+Błąd|Bug|Feil|Klaida
+Pomysł|Idea|Idé|Idėja
+Spadki klatek|Frame drops|Bildefall|Strigimai
+Opis|Description|Beskrivelse|Aprašymas
+Co się stało i kiedy? Albo co poprawić?|What happened and when? Or what should we improve?|Hva skjedde og når? Eller hva bør forbedres?|Kas nutiko ir kada? Arba ką pagerinti?
+Wyślij|Send|Send|Siųsti
+Wysyłam...|Sending...|Sender...|Siunčiama...
+Wysłane. Dzięki!|Sent. Thanks!|Sendt. Takk!|Išsiųsta. Ačiū!
+Napisz choć jedno zdanie.|Write at least one sentence.|Skriv minst én setning.|Parašyk bent vieną sakinį.
+Pograj chwilę, żeby było co wysłać.|Play for a bit first so there's something to send.|Spill litt først, så det er noe å sende.|Pirma truputį pažaisk, kad būtų ką siųsti.
+Zgłoszenia działają po zalogowaniu na fjordkings.com.|Reports work after you sign in at fjordkings.com.|Meldinger fungerer når du logger inn på fjordkings.com.|Pranešimai veikia prisijungus fjordkings.com.
+Dużo tych zgłoszeń. Spróbuj jutro.|That's a lot of reports. Try again tomorrow.|Det var mange meldinger. Prøv igjen i morgen.|Labai daug pranešimų. Bandyk rytoj.
+Zgłoszenia graczy|Player reports|Meldinger fra spillere|Žaidėjų pranešimai
+Otwórz listę|Open the list|Åpne listen|Atidaryti sąrašą
+Wczytuję...|Loading...|Laster...|Įkeliama...
+Pusto. Albo nikt nie narzeka, albo nikt nie gra.|Empty. Either nobody complains or nobody plays.|Tomt. Enten klager ingen, eller så spiller ingen.|Tuščia. Arba niekas nesiskundžia, arba niekas nežaidžia.
 `.trim().split('\n').map(l=>l.split('|'));

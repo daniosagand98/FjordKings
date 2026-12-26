@@ -231,7 +231,7 @@ async function bench(on){const was=run;api.resume(false);const gl=R.getContext()
 const tv=new T.Vector3();
 const api={quality,meter,over:null,bench,lib:{batch,birdG,U,inst,parts,mkG,water,wn,puff,halo,oakG,pineG,pm,om,bark,grassG,blm,flw,fm,fgA,fgB,ship,small,pacer,suns,skipF,LOG,lg,fit:()=>fit(),beat,quality,QL,get pr(){return pr},set pr(v){pr=v;fit()}},cv,icons,B,setLevels,building,done,R,scene,
  resume(on){if(on===run)return;run=on;cancelAnimationFrame(raf);if(on){let n=0,t0=0;const probe=t=>{if(!run)return;if(!n)t0=t;if(n++<9){raf=requestAnimationFrame(probe);return}QL.base=(t-t0)/9;last=t;raf=requestAnimationFrame(loop)};raf=requestAnimationFrame(probe)}else setHov(null)},
- setMode(m){mode=m},get cam(){return{...tg}},get night(){return night},get time(){return time},zoom,
+ setMode(m){mode=m},/* obrót myszą: kąt w poziomie w granicach mapy, pochylenie jak przy dwóch palcach */orbit(da,dp){tg.a=cl(tg.a+da,ST.a-(F?.38:.9),ST.a+(F?.3:.9));tg.p=cl(tg.p+dp,TL.n,TL.w);intro=0},get cam(){return{...tg}},get night(){return night},get time(){return time},zoom,
  reset(){Object.assign(tg,ST);tg.d=home;tg.p=TL[tilt0];intro=0},
  focus(k,off=0,sp=0){api.foc0(k,off);if(sp){const s=sp*2*Math.tan(cam.fov*PI/360)*tg.d/cv.clientHeight;tg.x+=Math.cos(tg.a)*s;tg.z-=Math.sin(tg.a)*s}},
  foc0(k,off=0){const b=B[k],[x,z]=b.r?b.at:b.tag;const d=cl(b.r?b.r*7.5:36,26,46)*(cam.aspect<.8?1.25:1);if(F){tg.d=Math.min(tg.d,Math.max(d,34));tg.o=off?.2:0;tg.x=x;tg.z=z}else{tg.d=Math.min(tg.d,d);const s=off*d*.5;tg.x=x+Math.sin(tg.a)*s;tg.z=z+Math.cos(tg.a)*s}vx=vz=0;intro=0},

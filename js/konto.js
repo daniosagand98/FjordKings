@@ -21,7 +21,7 @@ const CSS=`#auth{position:fixed;inset:0;z-index:40;pointer-events:auto;overflow:
 const inp=(id,n,t,ac,x='')=>`<div><label for="${id}">${n}</label><div class="${t==='password'?'f':''}"><input id="${id}" name="${id}" type="${t}" autocomplete="${ac}" required ${x}>${t==='password'?'<button type="button" class="eye">Pokaż</button>':''}</div></div>`;
 const em=()=>inp('au-m','E-mail','email','email',`value="${esc(mail)}" autocapitalize="none" spellcheck="false" inputmode="email"`),PW='minlength="8" maxlength="72"';
 const V={log:()=>['Zaloguj się',`<div class="cols">${em()}${inp('au-p','Hasło','password','current-password')}</div>`,'Zaloguj się',[['reg','Załóż konto'],['zap','Nie pamiętam hasła']]],
- reg:()=>['Załóż konto',`<div class="cols">${inp('au-n','Imię twojego wikinga','text','nickname','maxlength="24"')}${em()}${inp('au-p','Hasło','password','new-password',PW)}</div><small>Hasło: co najmniej 8 znaków.</small>`,'Załóż konto',[['log','Mam już konto']]],
+ reg:()=>['Załóż konto',`<div class="cols">${em()}${inp('au-p','Hasło','password','new-password',PW)}</div><small>Hasło: co najmniej 8 znaków.</small>`,'Załóż konto',[['log','Mam już konto']]],
  zap:()=>['Nie pamiętasz hasła?',`<p>Podaj e-mail, a wyślemy ci link do ustawienia nowego.</p>${em()}`,'Wyślij link',[['log','Wróć do logowania']]],
  nowe:()=>['Ustaw nowe hasło',`${inp('au-p','Nowe hasło','password','new-password',PW)}<small>Hasło: co najmniej 8 znaków.</small>`,'Zapisz hasło',[]],
  mreg:()=>['Sprawdź pocztę',`<p>Wysłaliśmy link na adres:</p><p><b data-nt>${esc(mail)}</b></p><p>Kliknij go, żeby potwierdzić konto. Zajrzyj też do spamu.</p>`,null,[['wys','Wyślij jeszcze raz'],['log','Wróć do logowania']]],
@@ -34,10 +34,10 @@ function show(v,msg,ok){view=v;if(!el){el=document.createElement('div');el.id='a
  el.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{lang=b.dataset.l;LT.set(lang);el.querySelectorAll('[data-l]').forEach(x=>x.classList.toggle('on',x===b))});
  el.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{const m=$('#au-m');if(m)mail=m.value.trim();b.dataset.v==='wys'?again(b):show(b.dataset.v)});$('form').onsubmit=e=>{e.preventDefault();send()}}
 async function again(b){if(busy)return;busy=1;b.disabled=true;try{const{error}=view==='mreg'?await sb.auth.resend({type:'signup',email:mail,options:{emailRedirectTo:home()}}):await sb.auth.resetPasswordForEmail(mail,{redirectTo:home()});say(error?why(error):'Wysłane. Daj poczcie chwilę.',!error)}catch(e){say(why(e))}busy=0;setTimeout(()=>b.disabled=false,2e4)}
-async function send(){if(busy)return;if(view==='siec')return location.reload();const m=$('#au-m'),p=$('#au-p'),n=$('#au-n');if(m){mail=m.value.trim();if(!/^\S+@\S+\.\S+$/.test(mail)){m.focus();return say('Wpisz poprawny adres e-mail.')}}if(n&&!n.value.trim()){n.focus();return say('Wpisz imię swojego wikinga.')}if(p&&!p.value){p.focus();return say('Wpisz hasło.')}if(p&&view!=='log'&&p.value.length<8){p.focus();return say('Hasło musi mieć co najmniej 8 znaków.')}
+async function send(){if(busy)return;if(view==='siec')return location.reload();const m=$('#au-m'),p=$('#au-p');if(m){mail=m.value.trim();if(!/^\S+@\S+\.\S+$/.test(mail)){m.focus();return say('Wpisz poprawny adres e-mail.')}}if(p&&!p.value){p.focus();return say('Wpisz hasło.')}if(p&&view!=='log'&&p.value.length<8){p.focus();return say('Hasło musi mieć co najmniej 8 znaków.')}
  busy=1;say('');const g=$('.go');g.disabled=true;let after=null;try{
  if(view==='log'){const{data,error}=await sb.auth.signInWithPassword({email:mail,password:p.value});if(error)throw error;after=()=>enter(data.user)}
- else if(view==='reg'){const{data,error}=await sb.auth.signUp({email:mail,password:p.value,options:{emailRedirectTo:home(),data:{nick:n.value.trim().slice(0,24)}}});if(error)throw error;after=data.session?()=>enter(data.user):()=>show('mreg')}
+ else if(view==='reg'){const{data,error}=await sb.auth.signUp({email:mail,password:p.value,options:{emailRedirectTo:home()}});if(error)throw error;after=data.session?()=>enter(data.user):()=>show('mreg')}
  else if(view==='zap'){const{error}=await sb.auth.resetPasswordForEmail(mail,{redirectTo:home()});if(error)throw error;after=()=>show('mzap')}
  else if(view==='nowe'){const{data,error}=await sb.auth.updateUser({password:p.value});if(error)throw error;after=()=>enter(data.user)}}catch(e){console.warn('konto',e?.code||e?.name);say(why(e))}busy=0;g.disabled=false;after?.()}
 function enter(u){user=u;if(!done)return;const f=done;done=null;const x=el;el=null;if(x){document.activeElement?.blur?.();x.classList.add('off');setTimeout(()=>x.remove(),600)}f(u,lang)}
@@ -53,4 +53,5 @@ function ref(){let cb=null,known=-1,run=0;const snap=async full=>{if(run||!cb)re
  async set(d){const{data,error}=await sb.rpc('zapisz',{p_s:d.s,p_rev:d.rev,p_dev:d.dev});if(error)throw error;if(!data){setTimeout(()=>snap(1),50);throw Object.assign(Error('nowszy zapis'),{code:'conflict'})}known=Math.max(known,d.rev)}}}
 async function out(){leaving=1;try{await sb.auth.signOut({scope:'local'})}catch{}location.reload()}
 const pass=async p=>{const{error}=await sb.auth.updateUser({password:p});return error?why(error):null};
-return{on,start,ref,out,pass,get user(){return user},show}})();
+const rpc=async(f,a)=>{const{data,error}=await sb.rpc(f,a);if(error)throw error;return data};
+return{on,start,ref,out,pass,name:v=>rpc('ustaw_nazwe',{p_nazwa:v}),rank:()=>rpc('ranking'),me:()=>rpc('moja_nazwa'),report:(r,t,d)=>rpc('zglos',{p_rodzaj:r,p_tresc:t,p_dane:d}),inbox:()=>rpc('zgloszenia_graczy'),get admin(){return user?.app_metadata?.admin===true},get user(){return user},show}})();
