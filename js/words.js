@@ -258,7 +258,6 @@ Młotek na niedzielę|Sunday Hammer|Søndagshammer|Sekmadieninis plaktukas
 NAPRZÓD, ŁOSOSIE!|FORWARD, SALMON!|FRAM, LAKSER!|PIRMYN, LAŠIŠOS!
 Na każdym progu wybierasz jeden z trzech. Zmiana jest darmowa, więc próbuj.|Pick one of three at each step. Changing is free, so experiment.|Velg én av tre på hvert trinn. Det er gratis å bytte, så prøv deg fram.|Kiekvienoje pakopoje renkiesi vieną iš trijų. Keisti nemokama, tad bandyk.
 Na nich!|Get them!|Ta dem!|Pirmyn!
-Na razie rządzą tu jarlowie sterowani przez komputer. W kolejnym etapie zastąpią ich znajomi.|For now, computer jarls rule here. Your friends will replace them in the next stage.|Foreløpig styrer datamaskinens jarler her. Vennene dine tar over i neste etappe.|Kol kas čia valdo kompiuterio jarlai. Kitame etape juos pakeis draugai.
 Nagrody z wypraw: #% → #%|Quest rewards: #% → #%|Belønning fra ferder: #% → #%|Žygių atlygis: #% → #%
 Najazd|Raid|Plyndring|Antpuolis
 Najazd potrzebuje widoku 3D|Raids need the 3D view|Plyndring krever 3D-visning|Antpuoliui reikia 3D vaizdo
@@ -1069,4 +1068,77 @@ Wygrywaj bez Okrzyku.|Win without using the War Cry.|Vinn uten kampropet.|Laimė
 Pokonuj wojowników wroga.|Defeat enemy warriors.|Beseir fiendens krigere.|Nugalėk priešo karius.
 Poprzednia strona|Previous page|Forrige side|Ankstesnis puslapis
 Następna strona|Next page|Neste side|Kitas puslapis
+Znajomi|Friends|Venner|Draugai
+Znajomi działają po zalogowaniu na fjordkings.com.|Friends work after you sign in at fjordkings.com.|Venner virker når du er logget inn på fjordkings.com.|Draugai veikia prisijungus fjordkings.com.
+Tu rządzą jarlowie sterowani przez komputer. Znajomych najedziesz w zakładce obok.|Computer-controlled jarls rule here. Raid your friends in the next tab.|Her styrer datastyrte jarler. Vennene plyndrer du i fanen ved siden av.|Čia valdo kompiuterio jarlai. Draugus pulsi gretimame skirtuke.
+Dodaj znajomego po nazwie gracza. Musi przyjąć zaproszenie.|Add a friend by player name. They have to accept.|Legg til en venn med spillernavn. Vennen må godta.|Pridėk draugą pagal žaidėjo vardą. Jis turi priimti kvietimą.
+Zaproś|Invite|Inviter|Kviesti
+Wpisz nazwę gracza.|Type a player name.|Skriv et spillernavn.|Įrašyk žaidėjo vardą.
+Szukam...|Searching...|Søker...|Ieškau...
+Gotowe. Zaproszenie wysłane.|Done. Invitation sent.|Ferdig. Invitasjonen er sendt.|Baigta. Kvietimas išsiųstas.
+Nie ma gracza o takiej nazwie.|There is no player with that name.|Det finnes ingen spiller med det navnet.|Žaidėjo tokiu vardu nėra.
+To ty. Z samym sobą już się znasz.|That's you. You already know yourself.|Det er deg. Deg selv kjenner du allerede.|Tai tu. Save jau pažįsti.
+Już go zaprosiłeś albo jest na liście.|Already invited or already on your list.|Allerede invitert eller på listen din.|Jau pakviestas arba yra sąraše.
+Za dużo zaproszeń naraz. Poczekaj na odpowiedzi.|Too many invitations at once. Wait for replies.|For mange invitasjoner på en gang. Vent på svar.|Per daug kvietimų vienu metu. Palauk atsakymų.
+Chce cię dodać do znajomych.|Wants to be your friend.|Vil bli venn med deg.|Nori su tavimi draugauti.
+Odrzuć|Decline|Avslå|Atmesti
+Przyjmij|Accept|Godta|Priimti
+Jest teraz w grze|Playing now|Spiller nå|Dabar žaidžia
+Usuń ze znajomych|Remove friend|Fjern venn|Pašalinti iš draugų
+Wyścig|Race|Kappløp|Lenktynės
+Najazdy z nagrodą: jeszcze #|Raids with a reward left: #|Plyndringer med belønning igjen: #|Liko antpuolių su atlygiu: #
+Nagrody za najazdy wrócą w ciągu doby.|Raid rewards return within a day.|Belønningene er tilbake innen et døgn.|Atlygis už antpuolius grįš per parą.
+Pusto tu. Nawet koza sobie poszła.|It's empty here. Even the goat left.|Tomt her. Selv geita har gått.|Čia tuščia. Net ožka išėjo.
+Czeka na odpowiedź|Waiting for a reply|Venter på svar|Laukiama atsakymo
+Wycofaj|Withdraw|Trekk tilbake|Atšaukti
+Najazd: walczysz z prawdziwą obroną znajomego, a on nic nie traci. Wyścig: obaj na żywo atakujecie taką samą osadę, z własną talią i równymi siłami. Wygrywa szybszy.|Raid: you fight your friend's real defense and they lose nothing. Race: you both attack the same village live, with your own decks and equal strength. The faster one wins.|Plyndring: du møter vennens ekte forsvar, og vennen mister ingenting. Kappløp: dere angriper samme landsby samtidig, med egne kortstokker og lik styrke. Den raskeste vinner.|Antpuolis: kovoji su tikra draugo gynyba, o jis nieko nepraranda. Lenktynės: abu vienu metu puolate tokį patį kaimą savo kaladėmis ir lygiomis jėgomis. Laimi greitesnis.
+Wygrana ze znajomym daje # trofeów, najwyżej # razy dziennie. Dziś zostało: #|Beating a friend gives # trophies, up to # times a day. Left today: #|Seier mot en venn gir # trofeer, høyst # ganger om dagen. Igjen i dag: #|Pergalė prieš draugą duoda # trofėjų, daugiausia # kartus per dieną. Šiandien liko: #
+Usunąć ze znajomych?|Remove friend?|Fjerne venn?|Pašalinti iš draugų?
+Usuń|Remove|Fjern|Pašalinti
+Ten gracz nie ma jeszcze osady|This player has no village yet|Denne spilleren har ingen landsby ennå|Šis žaidėjas dar neturi kaimo
+Prawdziwa osada znajomego. Chata jarla ma poziom #.|Your friend's real village. The jarl's hall is level #.|Vennens ekte landsby. Jarlens hall er på nivå #.|Tikras draugo kaimas. Jarlo namo lygis: #.
+Dziś to już tylko trening, bez nagrody.|Today this is just practice, no reward.|I dag er dette bare trening, uten belønning.|Šiandien tai tik treniruotė, be atlygio.
+Liczę łup...|Counting the loot...|Teller byttet...|Skaičiuoju grobį...
+Najazd na znajomego: {a}, zniszczenia #%|Raid on a friend: {a}, destruction #%|Plyndring av en venn: {a}, ødeleggelse #%|Draugo antpuolis: {a}, sugriauta #%
+Najazd na ciebie: {a}, zniszczenia #%|Raid on you: {a}, destruction #%|Plyndring av deg: {a}, ødeleggelse #%|Tave užpuolė: {a}, sugriauta #%
+Brak połączenia, więc wynik się nie zapisał.|No connection, so the result was not saved.|Ingen forbindelse, så resultatet ble ikke lagret.|Nėra ryšio, todėl rezultatas neišsaugotas.
+To był trening. Nagrody wrócą w ciągu doby.|That was practice. Rewards return within a day.|Det var trening. Belønningene er tilbake innen et døgn.|Tai buvo treniruotė. Atlygis grįš per parą.
+Mieliście gości|You had visitors|Dere har hatt besøk|Turėjote svečių
+Znajomi próbowali zdobyć twoją osadę. Nic nie straciłeś.|Friends tried to take your village. You lost nothing.|Venner prøvde å ta landsbyen din. Du mistet ingenting.|Draugai bandė užimti tavo kaimą. Nieko nepraradai.
+Osada padła, zniszczenia: #%|The village fell, destruction: #%|Landsbyen falt, ødeleggelse: #%|Kaimas krito, sugriauta: #%
+Obrona wytrzymała, zniszczenia: #%|The defense held, destruction: #%|Forsvaret holdt, ødeleggelse: #%|Gynyba atlaikė, sugriauta: #%
+Za udaną obronę:|For a successful defense:|For vellykket forsvar:|Už sėkmingą gynybą:
+trofeów|trophies|trofeer|trofėjų
+{a} wyzywa cię na wyścig!|{a} challenges you to a race!|{a} utfordrer deg til kappløp!|{a} kviečia tave lenktyniauti!
+Czekam, aż przyjmie wyzwanie. Ma na to # minuty.|Waiting for them to accept. They have # minutes.|Venter på svar. Vennen har # minutter.|Laukiu, kol priims iššūkį. Tam yra # minutės.
+Nie tym razem. Może właśnie doi kozę.|Not this time. Maybe they're milking a goat.|Ikke denne gangen. Kanskje geita må melkes.|Ne šį kartą. Gal kaip tik melžia ožką.
+Trudno|Oh well|Synd|Gaila
+Wyzwanie na wyścig!|Race challenge!|Utfordring til kappløp!|Iššūkis lenktynėms!
+Obaj atakujecie taką samą osadę, z własną talią i równymi siłami. Kto pierwszy zburzy chatę, ten wygrywa.|You both attack the same village, with your own decks and equal strength. First to destroy the hall wins.|Dere angriper samme landsby, med egne kortstokker og lik styrke. Den som først river hallen, vinner.|Abu puolate tokį patį kaimą savo kaladėmis ir lygiomis jėgomis. Laimi tas, kas pirmas sugriauna namą.
+Nie teraz|Not now|Ikke nå|Ne dabar
+Przyjmuję!|I accept!|Jeg er med!|Priimu!
+To wyzwanie już wygasło|This challenge has expired|Utfordringen er utløpt|Šis iššūkis nebegalioja
+Przygotuj się!|Get ready!|Gjør deg klar!|Pasiruošk!
+Start!|Go!|Start!|Pirmyn!
+Zaraz start!|Starting soon!|Snart start!|Tuoj startas!
+{a} ma już chatę! Pośpiesz się!|{a} already has the hall! Hurry up!|{a} har tatt hallen! Skynd deg!|{a} jau užėmė namą! Paskubėk!
+Chata zdobyta!|Hall destroyed!|Hallen er tatt!|Namas užimtas!
+Koniec walki|Battle over|Kampen er over|Kova baigta
+Czekam, aż skończy|Waiting for|Venter på|Laukiu, kol baigs
+Zniszczenia rywala:|Rival's destruction:|Rivalens ødeleggelse:|Varžovo sugriauta:
+Wyścig, rywal {a}: wygrana|Race against {a}: won|Kappløp mot {a}: seier|Lenktynės su {a}: pergalė
+Wyścig, rywal {a}: przegrana|Race against {a}: lost|Kappløp mot {a}: tap|Lenktynės su {a}: pralaimėta
+Wyścig, rywal {a}: remis|Race against {a}: draw|Kappløp mot {a}: uavgjort|Lenktynės su {a}: lygiosios
+Ty|You|Du|Tu
+Chata zdobyta w # s|Hall destroyed in # s|Hallen tatt på # s|Namas užimtas per # s
+Zniszczenia: #%|Destruction: #%|Ødeleggelse: #%|Sugriauta: #%
+Wygrana!|Victory!|Seier!|Pergalė!
+Rywal był szybszy|Your rival was faster|Rivalen var raskere|Varžovas buvo greitesnis
+Remis!|Draw!|Uavgjort!|Lygiosios!
+Trofea:|Trophies:|Trofeer:|Trofėjai:
+Poddać wyścig?|Give up the race?|Gi opp kappløpet?|Pasiduoti?
+Bitwa trwa dalej, a rywal nie czeka.|The battle goes on and your rival won't wait.|Kampen fortsetter, og rivalen venter ikke.|Kova tęsiasi, o varžovas nelaukia.
+Walczę dalej|Keep fighting|Kjemp videre|Kovoju toliau
+Poddaję się|I give up|Jeg gir opp|Pasiduodu
+Znajomi: wyzwania i najazdy|Friends: challenges and raids|Venner: utfordringer og plyndringer|Draugai: iššūkiai ir antpuoliai
 `.trim().split('\n').map(l=>l.split('|'));
