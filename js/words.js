@@ -1275,4 +1275,40 @@ Gra jest w fazie alfa. Za darmo, na telefon i komputer. Potrzebujesz tylko konta
 Wyloguj|Log out|Logg ut|Atsijungti
 Adres e-mail potwierdzony. Został ostatni krok.|E-mail confirmed. One last step.|E-posten er bekreftet. Ett siste steg.|El. paštas patvirtintas. Liko paskutinis žingsnis.
 Zamknij przeglądarkę, otwórz grę z nowej ikony i zaloguj się tam jeszcze raz.|Close the browser, open the game from the new icon and log in there once more.|Lukk nettleseren, åpne spillet fra det nye ikonet og logg inn der én gang til.|Uždaryk naršyklę, atidaryk žaidimą iš naujos piktogramos ir ten prisijunk dar kartą.
+Kości Jarla|The Jarl's Dice|Jarlens terninger|Jarlo kauliukai
+Floki, pijany rzezimieszek, zaprasza do gry|Floki, a drunken scoundrel, invites you to play|Floki, en full kjeltring, inviterer til spill|Floki, girtas nenaudėlis, kviečia žaisti
+Siadaj, siadaj! Kości są uczciwe. W odróżnieniu ode mnie.|Sit, sit! The dice are honest. Unlike me.|Sitt, sitt! Terningene er ærlige. I motsetning til meg.|Sėsk, sėsk! Kauliukai sąžiningi. Kitaip nei aš.
+O, sakiewka z nogami! Zagramy?|Oh, a purse with legs! Shall we play?|Å, en pengepung med bein! Skal vi spille?|O, piniginė su kojomis! Žaidžiam?
+Turlaj się, malutka!|Roll, little one!|Trill, lille venn!|Riedėk, mažyte!
+Patrz na kości, nie na moje ręce!|Watch the dice, not my hands!|Se på terningene, ikke på hendene mine!|Žiūrėk į kauliukus, ne į mano rankas!
+Co?! Przecież je dmuchałem!|What?! But I blew on them!|Hva?! Men jeg blåste jo på dem!|Ką?! Juk aš į juos pūčiau!
+Bierz i idź. Zanim policzę palce.|Take it and go. Before I count my fingers.|Ta det og gå. Før jeg teller fingrene.|Imk ir eik. Kol nesuskaičiavau pirštų.
+Dobrze, że to nie moje surowce. Teraz.|Good thing those aren't my resources. Now.|Bra det ikke er mine ressurser. Nå lenger.|Gerai, kad tai ne mano ištekliai. Dabar.
+Hik! Dziękuję za wkład w moją emeryturę.|Hic! Thanks for contributing to my pension.|Hikk! Takk for bidraget til pensjonen min.|Hik! Ačiū už indėlį į mano pensiją.
+Nie płacz. Miód od tego kwaśnieje.|Don't cry. It sours the mead.|Ikke gråt. Mjøden blir sur av det.|Neverk. Nuo to midus rūgsta.
+Bogowie dali, Floki zabrał.|The gods gave, Floki took.|Gudene ga, Floki tok.|Dievai davė, Floki paėmė.
+Siódemka! Nikt nie wygrał, wszyscy piją.|Seven! Nobody won, everybody drinks.|Sju! Ingen vant, alle drikker.|Septyni! Niekas nelaimėjo, visi geria.
+Remis. Czyli stawiasz kolejkę.|A draw. So the round's on you.|Uavgjort. Da spanderer du runden.|Lygiosios. Vadinasi, vaišini tu.
+Trafisz: stawka razy #. Siódemka: remis, stawka wraca.|Win: stake times #. Seven: a draw, stake returned.|Treff: innsatsen ganger #. Sju: uavgjort, innsatsen tilbake.|Pataikei: statymas x#. Septyni: lygiosios, statymas grįžta.
+NISKIE|LOW|LAVT|MAŽAI
+WYSOKIE|HIGH|HØYT|DAUG
+na NISKIE|on LOW|på LAVT|už MAŽAI
+na WYSOKIE|on HIGH|på HØYT|už DAUG
+WYGRANA|WIN|SEIER|LAIMĖTA
+PRZEGRANA|LOSS|TAP|PRALAIMĖTA
+REMIS|DRAW|UAVGJORT|LYGIOSIOS
+RZUĆ KOŚĆMI|ROLL THE DICE|KAST TERNINGENE|MESK KAULIUKUS
+Stawka|Stake|Innsats|Statymas
+MAKS|MAX|MAKS|MAKS
+Najwyżej:|At most:|Høyst:|Daugiausia:
+Stawiasz:|You stake:|Du satser:|Statai:
+Wpisz stawkę|Enter a stake|Skriv innsats|Įrašyk statymą
+Wybierz surowiec|Choose a resource|Velg ressurs|Pasirink išteklių
+Wpisz stawkę: liczbę całkowitą od #|Enter a stake: a whole number from #|Skriv innsats: et helt tall fra #|Įrašyk statymą: sveiką skaičių nuo #
+Nie masz tyle|You don't have that much|Du har ikke så mye|Tiek neturi
+Wygrana nie zmieści się w magazynie ani na łodzi|The winnings won't fit in the storehouse or on the boat|Gevinsten får ikke plass i lageret eller på båten|Laimėjimas netilps nei sandėlyje, nei laive
+Wybierz: niskie czy wysokie|Choose: low or high|Velg: lavt eller høyt|Pasirink: mažai ar daug
+Część wygranej czeka na łodzi|Part of your winnings waits on the boat|En del av gevinsten venter på båten|Dalis laimėjimo laukia laive
+Jeszcze nikt nie rzucał.|Nobody has rolled yet.|Ingen har kastet ennå.|Dar niekas nemetė.
+Ostatnie rzuty|Recent rolls|Siste kast|Paskutiniai metimai
 `.trim().split('\n').map(l=>l.split('|'));

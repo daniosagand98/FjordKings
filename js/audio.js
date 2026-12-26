@@ -55,6 +55,7 @@ const FX={
  szal:[1,.55,.2,.3,()=>mk(1.2,a=>{for(let i=0;i<4;i++)voice(a,i*.02,.95,.5,x=>(105+i*19)*(1+.25*Math.min(1,x*2.4)),640,1080,AD(.12,2.6));drum(a,0,72,.8);drum(a,.2,72,.9)})],
  okrzyk:[1,.75,.5,.5,()=>mk(1.9,a=>{horn(a,0,.7,147,.55);for(let i=0;i<9;i++)voice(a,.28+rnd()*.07,1.3,.42,x=>(118+i*17)*(1+.22*Math.min(1,x*4)-.12*x),700+i*9,1150+i*14,AD(.07,2));[0,.28,.56].forEach(t=>drum(a,t,66,1))})],
  lecz:[2,.3,.3,.35,()=>mk(.9,a=>[523,659,784].forEach((f,i)=>ton(a,i*.07,.75,.4,f,AD(.03,6))))],
+ /* kości: turlanie po drewnie, coraz rzadsze stuki */kosci:[2,.6,.3,.12,()=>mk(1.85,a=>{let t=.02,d=.045;while(t<1.62){wood(a,t,430+rnd()*330,(.55+rnd()*.35)*(1-t*.28));noise(a,t,.03,.3,3200,1.4,D(120));t+=d+rnd()*.03;d*=1.12}wood(a,.36,250,1);wood(a,1.1,270,.8)})],
  bul:[3,.3,.1,.05,()=>mk(.2,a=>ton(a,0,.17,.8,x=>280+x*2600,AD(.015,20)))]};
 const prep=k=>{let L=BUF.get(k);if(L)return L;const[n,,,,f]=FX[k];L=[];for(let i=0;i<n;i++)L.push(toB(f()));BUF.set(k,L);return L};
 const toB=a=>{const b=C.createBuffer(1,a.length,sr);b.copyToChannel(a,0);return b};
