@@ -721,7 +721,7 @@ załoga wolniejsza o #%|crew #% slower|mannskapet #% saktere|įgula #% lėtesnė
 Łakomczuch|Glutton|Matvrak|Rajūnas
 Łososie|Salmon|Laks|Lašišos
 Łososie to jedzenie, waluta i perfumy w jednym.|Salmon is food, currency and perfume in one.|Laks er mat, valuta og parfyme i ett.|Lašišos yra maistas, valiuta ir kvepalai viename.
-Fjordkings · wersja # · #|Fjordkings · version # · #|Fjordkings · versjon # · #|Fjordkings · versija # · #
+FjordKings · wersja # · #|FjordKings · version # · #|FjordKings · versjon # · #|FjordKings · versija # · #
 Łowca|Hunter|Jeger|Medžiotojas
 Łucznicy|Archers|Bueskyttere|Lankininkai
 Łucznicy Prawie Trafili|Almost-Hit Archers|Bueskyttere som nesten traff|Lankininkai „Beveik pataikėm“
@@ -753,7 +753,7 @@ Liczba w grupie: #|Group size: #|Antall i gruppen: #|Grupės dydis: #
 −miód|−mead|−mjød|−midus
 Awans! Poziom # i # punkty do rozdania|Level up! Level # and # points to spend|Nytt nivå! Nivå # og # poeng å fordele|Naujas lygis! # lygis ir # taškai
 Awans! Poziom # i # punktów do rozdania|Level up! Level # and # points to spend|Nytt nivå! Nivå # og # poeng å fordele|Naujas lygis! # lygis ir # taškų
-Fjordkings|Fjordkings|Fjordkings|Fjordkings
+FjordKings|FjordKings|FjordKings|FjordKings
 Rozpalamy ogniska i budzimy kowala...|Lighting the fires and waking the blacksmith...|Vi tenner bål og vekker smeden...|Kuriame laužus ir žadiname kalvį...
 # klatek/s, #×#|# fps, #×#|# bilder/s, #×#|# kadr./s, #×#
 {a}; {b}|{a}; {b}|{a}; {b}|{a}; {b}

@@ -1,4 +1,4 @@
-# Fjordkings
+# FjordKings
 
 Śmieszna gra przeglądarkowa o wikingach: osada 3D nad fiordem, talia ośmiu kart i trzyminutowe najazdy. Języki: polski, angielski, norweski i litewski.
 
