@@ -36,6 +36,7 @@ const price=(m,k)=>Math.max(1,CARD[k].c-(CARD[k].spell?m.spc:0));
 const pow=(m,k)=>1+(m.c[k]||0)+(m.g[CARD[k]?.g]||0);
 
 /* ---- przedmioty ---- */
+/* broda z ekwipunku na postaci: kolory według rzadkości, długość, kształt */const BRODY=[[['#8a5a34','#c9702a','#e6e9ee','#f2b632'],.75],[['#6b4a30','#3a3030','#b0532a','#ffe9a8'],.6],[['#8a5a34','#c9702a','#d9dde2','#f2b632'],.42,{braidB:1}],[['#5a7a4a','#3f8a4a','#3a8a8a','#8ab83a'],.95,{point:1}],[['#c8ccd0','#dfe3e6','#f4f8ff','#ffe9a8'],.2,{curl:1}]];
 const SLOT={helm:['Hełm','Garnek','Kask po dziadku','Durszlak','Czapka z bobra'],broda:['Broda','Doczepiana broda','Warkocz brodowy','Broda z wodorostów','Siwe wąsiska'],topor:['Topór','Tasak','Siekierka','Mrożony łosoś','Kotwica po wuju'],tarcza:['Tarcza','Pokrywka','Drzwi od szopy','Deska do krojenia','Koło od wozu'],buty:['Buty','Kalosze','Kapcie','Narty','Sandały ze skarpetą'],amulet:['Amulet','Ząb trolla','Kapsel szczęścia','Dzwonek krowy','Królicza łapka']};
 const SUF=['z drugiej ręki','lekkiego smrodu','niedzielnego berserka','po szwagrze','wątpliwej jakości','wielkiego apetytu','mokrego łosia','północnego przeciągu','niezapłaconych rachunków','cichego bąka','spod łóżka','ostatniej szansy','podejrzanego wujka','trzeciego śniadania'];
 /* v: [rzadki, legendarny]; f(m,v) zmienia mnożniki; d(v) opis (v już w procentach, chyba że raw) */
@@ -93,5 +94,5 @@ const mods=h=>{const m=M0(),a=h.a||{},e=k=>Math.max(0,(a[k]||0)-5);m.dm+=.012*((
 
 /* ---- wspólne liczenie ciosu dla obu bitew ---- */
 const hitCalc=(u,t,d,kind,A,B)=>{if(u&&!u.tower){d*=t.st?A.bld:A.unit;if(t.fly)d*=A.air;if(!t.st&&t.hp<t.mx*.5)d*=A.exec;if(u.age<6)d*=A.open;if(u.hp<u.mx*.6&&!u.st)d*=A.low}if(!t.st){if(kind==='arrow')d*=B.arrow*(t.arm||1);else if(kind==='aoe')d*=B.aoe;if(t.age<4)d*=B.guard}return d};
-root.HB={CARD,SHORT,RARE,GR,WOJ,M0,SLOT,SUF,ABL,abV,abD,TAL,TK,AT,mods,pow,price,hitCalc};
+root.HB={CARD,SHORT,RARE,GR,WOJ,M0,BRODY,SLOT,SUF,ABL,abV,abD,TAL,TK,AT,mods,pow,price,hitCalc};
 })(typeof window==='undefined'?globalThis:window);

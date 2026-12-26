@@ -987,4 +987,54 @@ Zgłoszenia graczy|Player reports|Meldinger fra spillere|Žaidėjų pranešimai
 Otwórz listę|Open the list|Åpne listen|Atidaryti sąrašą
 Wczytuję...|Loading...|Laster...|Įkeliama...
 Pusto. Albo nikt nie narzeka, albo nikt nie gra.|Empty. Either nobody complains or nobody plays.|Tomt. Enten klager ingen, eller så spiller ingen.|Tuščia. Arba niekas nesiskundžia, arba niekas nežaidžia.
+Powiadomienia|Notifications|Varsler|Pranešimai
+Włącz powiadomienia|Turn on notifications|Slå på varsler|Įjungti pranešimus
+Wyślij próbne|Send a test|Send en test|Siųsti bandomąjį
+Wyłącz|Turn off|Slå av|Išjungti
+Koniec budowy|Building finished|Bygging ferdig|Statybos pabaiga
+Koniec wyprawy|Quest finished|Ferd ferdig|Žygio pabaiga
+Pełny miód|Mead is full|Full mjød|Pilnas midus
+Pełny spichlerz|Granary is full|Fullt kornlager|Pilna klėtis
+Pełny magazyn|Storehouse is full|Fullt lager|Pilnas sandėlis
+Powiadomienia działają po zalogowaniu na fjordkings.com.|Notifications work after you sign in at fjordkings.com.|Varsler virker når du er logget inn på fjordkings.com.|Pranešimai veikia prisijungus fjordkings.com.
+Na iPhonie dodaj najpierw grę do ekranu głównego: „Udostępnij”, potem „Do ekranu początkowego”. Otwórz ją stamtąd, zaloguj się i wróć tutaj.|On iPhone, first add the game to your Home Screen: “Share”, then “Add to Home Screen”. Open it from there, sign in and come back here.|På iPhone må du først legge spillet på Hjem-skjermen: «Del», så «Legg til på Hjem-skjerm». Åpne det derfra, logg inn og kom tilbake hit.|„iPhone“ pirmiausia pridėk žaidimą į pradžios ekraną: „Bendrinti“, tada „Įtraukti į pradžios ekraną“. Atidaryk jį iš ten, prisijunk ir grįžk čia.
+Ta przeglądarka nie obsługuje powiadomień.|This browser doesn't support notifications.|Denne nettleseren støtter ikke varsler.|Ši naršyklė nepalaiko pranešimų.
+Powiadomienia z gry są zablokowane. Odblokujesz je w ustawieniach telefonu albo przeglądarki.|Notifications from the game are blocked. You can unblock them in your phone or browser settings.|Varsler fra spillet er blokkert. Du kan tillate dem i innstillingene på telefonen eller i nettleseren.|Žaidimo pranešimai užblokuoti. Atblokuosi telefono arba naršyklės nustatymuose.
+Przyjdą, gdy gra jest zamknięta.|They arrive when the game is closed.|De kommer når spillet er lukket.|Jie ateina, kai žaidimas uždarytas.
+Włączone na tym urządzeniu. Przychodzą, gdy gra jest zamknięta.|On for this device. They arrive when the game is closed.|På for denne enheten. De kommer når spillet er lukket.|Įjungta šiame įrenginyje. Ateina, kai žaidimas uždarytas.
+Nie udało się. Sprawdź internet i spróbuj jeszcze raz.|That didn't work. Check your connection and try again.|Det gikk ikke. Sjekk nettet og prøv igjen.|Nepavyko. Patikrink internetą ir bandyk dar kartą.
+Wysłane. Przyjdzie w ciągu pół minuty.|Sent. It will arrive within half a minute.|Sendt. Det kommer innen et halvt minutt.|Išsiųsta. Ateis per pusę minutės.
+Próbne powiadomienie|Test notification|Testvarsel|Bandomasis pranešimas
+Działa. Wikingowie wiedzą już, gdzie mieszkasz.|It works. The Vikings now know where you live.|Det virker. Vikingene vet nå hvor du bor.|Veikia. Vikingai jau žino, kur gyveni.
+Budowa skończona|Building finished|Bygget er ferdig|Statyba baigta
+Bohater wrócił z wyprawy|Your hero is back from the quest|Helten er tilbake fra ferden|Herojus grįžo iš žygio
+Sprawdź, co przyniósł.|See what he brought.|Se hva han har med.|Pažiūrėk, ką parnešė.
+Dzbany z miodem są pełne|The mead jugs are full|Mjødkrukkene er fulle|Midaus ąsočiai pilni
+Pora wysłać bohatera na wyprawę.|Time to send your hero on a quest.|På tide å sende helten på ferd.|Laikas siųsti herojų į žygį.
+Spichlerz jest pełny|The granary is full|Kornlageret er fullt|Klėtis pilna
+Łososie już się nie mieszczą.|No more room for salmon.|Ikke plass til mer laks.|Lašišoms nebėra vietos.
+Magazyn jest pełny|The storehouse is full|Lageret er fullt|Sandėlis pilnas
+Nie ma już miejsca na drewno.|No more room for wood.|Ikke plass til mer tømmer.|Medienai nebėra vietos.
+Nie ma już miejsca na żelazo.|No more room for iron.|Ikke plass til mer jern.|Geležiai nebėra vietos.
+Dodaj grę do ekranu głównego|Add the game to your Home Screen|Legg spillet på Hjem-skjermen|Pridėk žaidimą į pradžios ekraną
+Na telefonie gra działa tylko z ikony na ekranie głównym.|On a phone the game only runs from its Home Screen icon.|På telefonen virker spillet bare fra ikonet på Hjem-skjermen.|Telefone žaidimas veikia tik iš piktogramos pradžios ekrane.
+Adres e-mail potwierdzony. Zaloguj się w grze otwartej z ikony.|E-mail confirmed. Sign in after opening the game from its icon.|E-posten er bekreftet. Logg inn når du har åpnet spillet fra ikonet.|El. paštas patvirtintas. Prisijunk atidaręs žaidimą iš piktogramos.
+Dotknij „Udostępnij”: kwadrat ze strzałką w górę. Gdy go nie widać, dotknij najpierw trzech kropek.|Tap “Share”: the square with an arrow pointing up. If you can't see it, tap the three dots first.|Trykk på «Del»: firkanten med pil opp. Ser du den ikke, trykk først på de tre prikkene.|Paliesk „Bendrinti“: kvadratą su rodykle aukštyn. Jei nematai, pirmiausia paliesk tris taškus.
+Wybierz „Do ekranu początkowego”, a potem „Dodaj”.|Choose “Add to Home Screen”, then “Add”.|Velg «Legg til på Hjem-skjerm», og så «Legg til».|Pasirink „Įtraukti į pradžios ekraną“, tada „Įtraukti“.
+Zamknij przeglądarkę i otwórz grę z nowej ikony.|Close the browser and open the game from the new icon.|Lukk nettleseren og åpne spillet fra det nye ikonet.|Uždaryk naršyklę ir atidaryk žaidimą iš naujos piktogramos.
+Dotknij „Zainstaluj grę” i potwierdź.|Tap “Install the game” and confirm.|Trykk på «Installer spillet» og bekreft.|Paliesk „Įdiegti žaidimą“ ir patvirtink.
+Zainstaluj grę|Install the game|Installer spillet|Įdiegti žaidimą
+Otwórz tę stronę w Chrome.|Open this page in Chrome.|Åpne denne siden i Chrome.|Atidaryk šį puslapį „Chrome“.
+Dotknij trzech kropek w prawym górnym rogu.|Tap the three dots in the top right corner.|Trykk på de tre prikkene øverst til høyre.|Paliesk tris taškus viršuje dešinėje.
+Wybierz „Dodaj do ekranu głównego”, a potem „Zainstaluj”.|Choose “Add to Home screen”, then “Install”.|Velg «Legg til på startsiden», og så «Installer».|Pasirink „Pridėti prie pagrindinio ekrano“, tada „Įdiegti“.
+Otwórz tę stronę w Safari. Tutaj nie da się dodać ikony.|Open this page in Safari. You can't add the icon from here.|Åpne denne siden i Safari. Du kan ikke legge til ikonet herfra.|Atidaryk šį puslapį „Safari“. Iš čia piktogramos pridėti negalima.
+Otwórz tę stronę w Chrome. Tutaj nie da się dodać ikony.|Open this page in Chrome. You can't add the icon from here.|Åpne denne siden i Chrome. Du kan ikke legge til ikonet herfra.|Atidaryk šį puslapį „Chrome“. Iš čia piktogramos pridėti negalima.
+Wpisz w pasku adres:|Type this address:|Skriv inn adressen:|Įvesk adresą:
+Masz już ikonę? Otwórz grę z niej.|Already have the icon? Open the game from it.|Har du ikonet allerede? Åpne spillet derfra.|Jau turi piktogramą? Atidaryk žaidimą iš jos.
+Gotowe. Zamknij przeglądarkę i otwórz grę z ekranu głównego.|Done. Close the browser and open the game from your Home Screen.|Ferdig. Lukk nettleseren og åpne spillet fra Hjem-skjermen.|Baigta. Uždaryk naršyklę ir atidaryk žaidimą iš pradžios ekrano.
+Teraz widać brodę z ekwipunku. Zdejmij ją, żeby zobaczyć własną.|You're seeing the beard from your gear. Take it off to see your own.|Du ser skjegget fra utstyret nå. Ta det av for å se ditt eget.|Dabar matosi barzda iš ekipuotės. Nusiimk ją, kad pamatytum savo.
+Magazyn jest pełny. Wydaj trochę surowców, żeby nagroda nie przepadła.|The storehouse is full. Spend some resources so the reward isn't wasted.|Lageret er fullt. Bruk litt ressurser så belønningen ikke går tapt.|Sandėlis pilnas. Išleisk šiek tiek išteklių, kad atlygis nepražūtų.
+Spichlerz jest pełny. Wydaj trochę łososi, żeby nagroda nie przepadła.|The granary is full. Spend some salmon so the reward isn't wasted.|Kornlageret er fullt. Bruk litt laks så belønningen ikke går tapt.|Klėtis pilna. Išleisk šiek tiek lašišų, kad atlygis nepražūtų.
+Magazyn jest za mały. Rozbuduj go, a odbierzesz nagrodę.|The storehouse is too small. Upgrade it to claim the reward.|Lageret er for lite. Bygg det ut for å hente belønningen.|Sandėlis per mažas. Išplėsk jį ir atsiimsi atlygį.
+Spichlerz jest za mały. Rozbuduj go, a odbierzesz nagrodę.|The granary is too small. Upgrade it to claim the reward.|Kornlageret er for lite. Bygg det ut for å hente belønningen.|Klėtis per maža. Išplėsk ją ir atsiimsi atlygį.
 `.trim().split('\n').map(l=>l.split('|'));

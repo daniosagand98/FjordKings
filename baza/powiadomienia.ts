@@ -1,4 +1,4 @@
-// FjordKings: funkcja „powiadomienia” (Supabase > Edge Functions, bez sprawdzania JWT).
+// FjordKings: funkcja „powiadomienia” (Supabase > Edge Functions).
 // Woła ją tylko zegar z bazy, z hasłem z tabeli push_klucze. Klucze do wysyłki tworzy sobie sama.
 const te = new TextEncoder(), S = crypto.subtle, EC = { name: 'ECDH', namedCurve: 'P-256' }, SG = { name: 'ECDSA', namedCurve: 'P-256' };
 export const b64 = (a: ArrayBuffer | Uint8Array) => btoa(String.fromCharCode(...new Uint8Array(a as ArrayBuffer))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');

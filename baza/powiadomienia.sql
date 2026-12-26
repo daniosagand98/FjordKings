@@ -107,7 +107,8 @@ begin
   if exists (select 1 from public.push_teraz()) then
     perform net.http_post(
       url := 'https://peyrwcjtibcjglvpkvpx.supabase.co/functions/v1/powiadomienia',
-      headers := jsonb_build_object('content-type', 'application/json', 'x-haslo', (select haslo from public.push_klucze where id = 1)),
+      -- klucz publiczny gry (ten sam co w js/konfig.js), a prawdziwym zabezpieczeniem jest x-haslo
+      headers := jsonb_build_object('content-type', 'application/json', 'apikey', 'sb_publishable_st2ad0yhrvqR-cOxu0Cezw_UqBRf5_y', 'authorization', 'Bearer sb_publishable_st2ad0yhrvqR-cOxu0Cezw_UqBRf5_y', 'x-haslo', (select haslo from public.push_klucze where id = 1)),
       body := '{}'::jsonb);
   end if;
 end $$;
