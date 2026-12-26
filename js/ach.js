@@ -30,9 +30,9 @@ const LIST=[
  {k:'lv',g:'boh',a:'nav:hero',n:'Coraz mądrzejsza broda',d:'Zdobywaj poziomy bohatera.',t:[10,35,80],v:s=>s.lv},
  {k:'q',g:'boh',a:'nav:wyprawy',n:'Zawsze w drodze',d:'Kończ wyprawy sukcesem.',t:[5,150,600],v:c('q')},
  {k:'hard',g:'boh',a:'it:buty:0:2',n:'Głupi, ale skuteczny',d:'Kończ sukcesem wyprawy „Głupi pomysł”.',t:[1,60,250],v:c('hard')},
- {k:'leg',g:'boh',a:'it:amulet:0:3',n:'Nos do skarbów',d:'Znajduj legendarne przedmioty.',t:[1,10,35],v:c('leg')},
+ {k:'leg',g:'boh',a:'it:amulet:0:3',n:'Nos do skarbów',d:'Znajduj legendarne przedmioty.',t:[1,5,15],v:c('leg')},
  {k:'eq',g:'boh',a:'it:topor:0:3',n:'Od stóp do głów',d:'Noś legendarne przedmioty.',t:[1,3,6],v:leg},
- {k:'melt',g:'boh',a:'it:tarcza:0:1',n:'Złom, żelazo, garnki',d:'Przetapiaj niepotrzebne przedmioty.',t:[10,100,300],v:c('melt')},
+ {k:'melt',g:'boh',a:'it:tarcza:0:1',n:'Złom, żelazo, garnki',d:'Przetapiaj niepotrzebne przedmioty.',t:[10,40,120],v:c('melt')},
  {k:'cmax',g:'boh',a:'kruki',n:'Oczko w głowie',d:'Ulepszaj jedną wybraną kartę.',t:[5,12,21],v:s=>Math.max(...K(s))},
  {k:'cmin',g:'boh',a:'nav:talia',n:'Cała banda w formie',d:'Ulepszaj wszystkie 20 kart do tego samego poziomu.',t:[3,10,20],v:s=>Math.min(...K(s))}];
 /* punkty za kolejne gwiazdki, tytuły i nagrody (część pojemności magazynów) */

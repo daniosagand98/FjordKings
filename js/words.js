@@ -749,8 +749,7 @@ Liczba w grupie: #|Group size: #|Antall i gruppen: #|Grupės dydis: #
 życie załogi i twoja obrona #%|crew health and your defence #%|mannskapets helse og forsvaret ditt #%|įgulos gyvybės ir tavo gynyba #%
 „Lewo” i „Prawo” mówią załodze, gdzie skręcać. Okrzyk raz na najazd leczy i rozpędza wszystkich.|“Left” and “Right” tell the crew where to turn. Once per raid, the war cry heals and speeds up everyone.|«Venstre» og «Høyre» sier hvor mannskapet skal svinge. Kampropet helbreder og gir alle fart én gang per plyndring.|„Kairėn“ ir „Dešinėn“ nurodo įgulai, kur sukti. Šūksnis kartą per antpuolį pagydo ir pagreitina visus.
 −miód|−mead|−mjød|−midus
-Awans! Poziom # i # punkty do rozdania|Level up! Level # and # points to spend|Nytt nivå! Nivå # og # poeng å fordele|Naujas lygis! # lygis ir # taškai
-Awans! Poziom # i # punktów do rozdania|Level up! Level # and # points to spend|Nytt nivå! Nivå # og # poeng å fordele|Naujas lygis! # lygis ir # taškų
+Awans! Poziom # i # punktów do rozdania|Level up! Level # and # points to spend|Nytt nivå! Nivå # og # poeng å fordele|Naujas lygis! # lygis ir # taškų paskirstyti
 FjordKings|FjordKings|FjordKings|FjordKings
 Rozpalamy ogniska i budzimy kowala...|Lighting the fires and waking the blacksmith...|Vi tenner bål og vekker smeden...|Kuriame laužus ir žadiname kalvį...
 # klatek/s, #×#|# fps, #×#|# bilder/s, #×#|# kadr./s, #×#
@@ -1153,4 +1152,19 @@ Magazyn jest pełny. Wydaj trochę surowców.|The storehouse is full. Spend some
 Miejsce na każdy surowiec: # → #|Space for each resource: # → #|Plass til hver ressurs: # → #|Vieta kiekvienam ištekliui: # → #
 Ulepsz łódź|Upgrade boat|Oppgrader båten|Tobulinti laivą
 Większa łódź nie zmieści się przy pomoście.|A bigger boat won't fit at the pier.|En større båt får ikke plass ved bryggen.|Didesnis laivas netilps prie prieplaukos.
+Szansa na przedmiot: #%|Item chance: #%|Sjanse for gjenstand: #%|Daikto tikimybė: #%
+Wymagany poziom: #|Required level: #|Krever nivå: #|Reikalingas lygis: #
+Od poziomu #|From level #|Fra nivå #|Nuo # lygio
+Potrzebny poziom #. Masz #.|You need level #. You are level #.|Du trenger nivå #. Du er på nivå #.|Reikia # lygio. Tavo lygis: #.
+Magazyn i łódź są pełne, część żelaza przepadła|Storehouse and boat are full, some iron was lost|Lageret og båten er fulle, noe jern gikk tapt|Sandėlis ir laivas pilni, dalis geležies prarasta
+Plecak|Backpack|Ryggsekk|Kuprinė
+Plecak: # / #|Backpack: # / #|Ryggsekk: # / #|Kuprinė: # / #
+Plecak: # / #.|Backpack: # / #.|Ryggsekk: # / #.|Kuprinė: # / #.
+Nie ma miejsca.|No room.|Ingen plass.|Nėra vietos.
+Zajrzyj do plecaka|Open backpack|Se i ryggsekken|Atidaryti kuprinę
+Załóż, stary przetop|Wear, melt the old one|Ta på, smelt den gamle|Užsidėti, seną perlydyti
+Czeka znalezisko: #|Find waiting: #|Funn venter: #|Laukia radinys: #
+poz. #|lvl #|nivå #|lyg. #
+Plecak jest przeładowany. Przetop coś, żeby zmieścić nowe rzeczy.|Your backpack is overloaded. Melt something to fit new items.|Ryggsekken er overfylt. Smelt noe for å få plass til nye ting.|Kuprinė perkrauta. Ką nors perlydyk, kad tilptų nauji daiktai.
+Wyższy poziom bohatera to więcej miejsca.|A higher hero level means more room.|Høyere heltenivå gir mer plass.|Aukštesnis herojaus lygis – daugiau vietos.
 `.trim().split('\n').map(l=>l.split('|'));

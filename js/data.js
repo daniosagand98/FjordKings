@@ -88,11 +88,19 @@ const TAL=[
   {k:'dyrygent',n:'Dyrygent',p:'co ósma zagrana karta jest za darmo',m:'obrażenia załogi −3%',f:m=>{m.free=8;m.dm-=.03}}]}];
 const TK={};TAL.forEach((T,i)=>T.t.forEach(t=>TK[t.k]={...t,i}));
 /* cechy: punkt siły = obrażenia, wytrzymałości = życie, sprytu = zaklęcia i miód */
-const AT={sila:.0050,wytrz:.0050,spryt:.0080,sprytM:12};
+const AT={sila:.0035,wytrz:.0035,spryt:.0055,sprytM:17};
+/* PRZEDMIOTY: l = wymagany poziom bohatera, r = klasa. Wartość rośnie z poziomem i klasą, x = drobny los 0..1.
+   IDR: szanse na klasę i zakres poziomu względem bohatera; 0-2 wyprawy od łatwej, 3 = pierwsza wygrana z jarlem */
+const itV=(l,r,x=.5)=>Math.max(1,Math.round((4+1.6*l)*[1,1.45,1.95,2.5][r]*(.9+.2*x))),IDR=[{p:[.72,.24,.04,0],o:[-3,0]},{p:[.56,.32,.10,.02],o:[-3,1]},{p:[.42,.35,.18,.05],o:[-3,2]},{p:[.34,.38,.22,.06],o:[-3,3]}];
+const itRoll=(q,lv,R=Math.random)=>{const D=IDR[q];let x=R(),r=0;while(r<3&&(x-=D.p[r])>=0)r++;while(!D.p[r])r--;return{r,l:Math.max(1,lv+D.o[0]+Math.floor(R()*(D.o[1]-D.o[0]+1))+Math.max(0,r-1))}};
+/* miejsca w plecaku: 3 na początku, 8 od 25 poziomu */
+const BGL=[1,1,1,5,10,15,20,25],bagN=lv=>BGL.filter(l=>lv>=l).length;
+/* wyprawy: szansa podstawowa i premia za spryt, która maleje, im więcej go masz; na wyższym poziomie potrzeba go więcej */
+const DIFF=[{n:'Spacerek',t:60,m:8,k:.8,x:.9,ch:82,mx:94,it:.08},{n:'Porządna wyprawa',t:180,m:14,k:1.8,x:2.1,ch:60,mx:84,it:.16},{n:'Głupi pomysł',t:480,m:22,k:3.6,x:4.4,ch:38,mx:68,it:.28}],qCh=(d,sp,lv)=>Math.min(DIFF[d].mx,Math.round(DIFF[d].ch+30*sp/(sp+12+4*lv)));
 /* h: {lv, a:{sila,wytrz,spryt} razem z przedmiotami, eq:[przedmioty], tal:[klucze]} */
 const mods=h=>{const m=M0(),a=h.a||{},e=k=>Math.max(0,(a[k]||0)-5);m.dm+=.012*((h.lv||1)-1)+AT.sila*e('sila');m.hm+=.012*((h.lv||1)-1)+AT.wytrz*e('wytrz');m.sp+=.012*((h.lv||1)-1)+AT.spryt*e('spryt');m.start+=e('spryt')/AT.sprytM;for(const t of h.tal||[])TK[t]?.f(m);for(const i of h.eq||[]){const v=abV(i);if(v)ABL[i.a].f(m,v)}return m};
 
 /* ---- wspólne liczenie ciosu dla obu bitew ---- */
 const hitCalc=(u,t,d,kind,A,B)=>{if(u&&!u.tower){d*=t.st?A.bld:A.unit;if(t.fly)d*=A.air;if(!t.st&&t.hp<t.mx*.5)d*=A.exec;if(u.age<6)d*=A.open;if(u.hp<u.mx*.6&&!u.st)d*=A.low}if(!t.st){if(kind==='arrow')d*=B.arrow*(t.arm||1);else if(kind==='aoe')d*=B.aoe;if(t.age<4)d*=B.guard}return d};
-root.HB={CARD,SHORT,RARE,GR,WOJ,M0,BRODY,SLOT,SUF,ABL,abV,abD,TAL,TK,AT,mods,pow,price,hitCalc};
+root.HB={itV,IDR,itRoll,BGL,bagN,DIFF,qCh,CARD,SHORT,RARE,GR,WOJ,M0,BRODY,SLOT,SUF,ABL,abV,abD,TAL,TK,AT,mods,pow,price,hitCalc};
 })(typeof window==='undefined'?globalThis:window);
