@@ -7,7 +7,7 @@
 <link rel="icon" href="favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="32x32" href="img/karta-32.png"><link rel="icon" type="image/png" sizes="96x96" href="img/karta-96.png">
 <link rel="apple-touch-icon" sizes="180x180" href="img/ikona-180.png"><link rel="manifest" href="manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="FjordKings"><meta name="theme-color" content="#21150c">
-<meta property="og:title" content="FjordKings"><meta property="og:image" content="https://fjordkings.com/img/ikona-512.png"><meta property="og:url" content="https://fjordkings.com/">
+<meta property="og:title" content="FjordKings"><meta property="og:description" content="Buduj. Najeżdżaj. Rządź fiordami. Strategia o wikingach, którzy nie biorą się zbyt poważnie."><meta property="og:type" content="website"><meta property="og:image" content="https://fjordkings.com/img/link.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta property="og:url" content="https://fjordkings.com/">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@500;700;800&family=Grenze:wght@600;700&display=swap">
 <style>
 :root{color-scheme:dark;--ink:#14110d;--paper:#211c16;--glass:rgba(24,20,15,.8);--bone:#f0e6d0;--dim:#c0b296;--brz:#a67c42;--gold:#e0b060;--red:#9c3022;--ok:#8fbf6a;--sea:#17130f;--soft:#2c251c;--line:1px solid #6d5432;--glow:inset 0 1px 0 #ffe2a81f,0 8px 26px #0009}
@@ -110,7 +110,7 @@ nav button{border:0;border-radius:0;box-shadow:none;background:none;padding:6px 
 nav button.on{background:linear-gradient(#5a4322,#33260f);color:#ffe4ae;box-shadow:inset 0 2px 0 var(--gold)}nav button:active{transform:none}nav .dot::after{content:"";position:absolute;right:22%;top:5px;width:12px;height:12px;border-radius:50%;background:var(--red);border:2px solid #ffd9a0}
 footer{position:relative;z-index:2;background:var(--ink);color:var(--dim);text-align:center;font-size:13px;padding:2px}</style>
 <nav id="nav"></nav>
-<footer>FjordKings · wersja 0.33.1 · 26.12.2026</footer>
+<footer>FjordKings · wersja 0.34.0 · 26.12.2026</footer>
 <style>#fight{position:absolute;inset:0;z-index:5;background:#2c7a4b;display:none;flex-direction:column}#fight.on{display:flex}
 #fh{display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--ink);color:#fff;padding:6px 10px}#fh button{min-height:40px;padding:2px 10px;font-size:14px;box-shadow:none}
 #clock{font:800 23px 'Alegreya Sans',sans-serif}#clock.hot{color:var(--gold)}
@@ -253,8 +253,8 @@ window.LDR=(()=>{const T={pl:['Wczytuję grę','Słaby internet. Jeszcze chwila.
   if('serviceWorker'in navigator&&!window.claude?.use&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(()=>navigator.serviceWorker.ready).then(r=>setTimeout(()=>r.active?.postMessage('zapas'),5e3)).catch(()=>{})}}})();
 </script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
-<script src="js/audio.js?v=0.33.1"></script><script src="js/konfig.js?v=0.33.1"></script><script src="js/konto.js?v=0.33.1"></script><script src="js/kit.js?v=0.33.1"></script><script src="js/buildings.js?v=0.33.1"></script><script src="js/fjord.js?v=0.33.1"></script>
-<script src="js/words.js?v=0.33.1"></script><script src="js/lang.js?v=0.33.1"></script><script src="js/data.js?v=0.33.1"></script><script src="js/world.js?v=0.33.1"></script><script src="js/ach.js?v=0.33.1"></script><script src="js/raidsim.js?v=0.33.1"></script><script src="js/raid.js?v=0.33.1"></script><script src="js/cards.js?v=0.33.1"></script>
+<script src="js/audio.js?v=0.34.0"></script><script src="js/konfig.js?v=0.34.0"></script><script src="js/konto.js?v=0.34.0"></script><script src="js/kit.js?v=0.34.0"></script><script src="js/buildings.js?v=0.34.0"></script><script src="js/fjord.js?v=0.34.0"></script>
+<script src="js/words.js?v=0.34.0"></script><script src="js/lang.js?v=0.34.0"></script><script src="js/data.js?v=0.34.0"></script><script src="js/world.js?v=0.34.0"></script><script src="js/ach.js?v=0.34.0"></script><script src="js/raidsim.js?v=0.34.0"></script><script src="js/raid.js?v=0.34.0"></script><script src="js/cards.js?v=0.34.0"></script>
 <script>LDR.done();
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],R=Math.random,pick=a=>a[R()*a.length|0],cl=(v,a,b)=>Math.max(a,Math.min(b,v)),now=()=>Date.now();

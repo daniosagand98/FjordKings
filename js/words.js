@@ -1259,4 +1259,20 @@ Nie udało się usunąć|Couldn't delete|Kunne ikke slette|Nepavyko ištrinti
 # min temu|# min ago|for # min siden|prieš # min.
 przed chwilą|just now|akkurat nå|ką tik
 Ostatnio w grze:|Last in game:|Sist i spillet:|Paskutinį kartą žaidė:
+Buduj. Najeżdżaj. Rządź fiordami.|Build. Raid. Rule the Fjords.|Bygg. Plyndre. Hersk over fjordene.|Statyk. Pulk. Valdyk fjordus.
+Strategia o wikingach, którzy nie biorą się zbyt poważnie.|A strategy game about Vikings who don't take themselves too seriously.|Et strategispill om vikinger som ikke tar seg selv så høytidelig.|Strategija apie vikingus, kurie nežiūri į save per rimtai.
+Zobacz więcej|See more|Se mer|Daugiau
+Zbuduj osadę|Build a village|Bygg en landsby|Pastatyk kaimą
+Tartak, kuźnia, karczma i chata jarla nad fiordem. Dachy ze złota dla cierpliwych.|A sawmill, forge, tavern and jarl's hall by the fjord. Golden roofs for the patient.|Sagbruk, smie, vertshus og jarlens hall ved fjorden. Gulltak for de tålmodige.|Lentpjūvė, kalvė, smuklė ir jarlo namai prie fjordo. Auksiniai stogai kantriesiems.
+Najeżdżaj jarlów|Raid the jarls|Plyndre jarlene|Pulk jarlus
+Przeciągasz karty na plażę, a babcia Helga i wściekłe owce robią resztę.|Drag cards onto the beach, and Granny Helga and the furious sheep do the rest.|Dra kort til stranden, så gjør bestemor Helga og de rasende sauene resten.|Tempi kortas į paplūdimį, o močiutė Helga ir įsiutusios avys padaro visa kita.
+Rozwijaj bohatera|Grow your hero|Utvikle helten|Tobulink herojų
+Drzewko talentów, wyprawy i przedmioty, które ulepszysz w kuźni.|A talent tree, quests and items you can upgrade in the forge.|Talenttre, oppdrag og gjenstander du oppgraderer i smia.|Talentų medis, žygiai ir daiktai, kuriuos tobulinsi kalvėje.
+Graj ze znajomymi|Play with friends|Spill med venner|Žaisk su draugais
+Najazdy na ich osady i wyścigi na żywo. Przegrany stawia miód.|Raids on their villages and live races. The loser buys the mead.|Angrip landsbyene deres og kappløp direkte. Taperen spanderer mjøden.|Antpuoliai į jų kaimus ir lenktynės gyvai. Pralaimėjęs stato midų.
+Gra jest w fazie alfa. Za darmo, na telefon i komputer. Potrzebujesz tylko konta.|The game is in alpha. Free, on phone and computer. All you need is an account.|Spillet er i alfa. Gratis, på telefon og PC. Du trenger bare en konto.|Žaidimas alfa stadijoje. Nemokamai, telefone ir kompiuteryje. Reikia tik paskyros.
+‹ Strona główna|‹ Home page|‹ Hjemmeside|‹ Pradžia
+Wyloguj|Log out|Logg ut|Atsijungti
+Adres e-mail potwierdzony. Został ostatni krok.|E-mail confirmed. One last step.|E-posten er bekreftet. Ett siste steg.|El. paštas patvirtintas. Liko paskutinis žingsnis.
+Zamknij przeglądarkę, otwórz grę z nowej ikony i zaloguj się tam jeszcze raz.|Close the browser, open the game from the new icon and log in there once more.|Lukk nettleseren, åpne spillet fra det nye ikonet og logg inn der én gang til.|Uždaryk naršyklę, atidaryk žaidimą iš naujos piktogramos ir ten prisijunk dar kartą.
 `.trim().split('\n').map(l=>l.split('|'));
