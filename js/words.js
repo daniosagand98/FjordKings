@@ -1313,4 +1313,62 @@ Jeszcze nikt nie rzucał.|Nobody has rolled yet.|Ingen har kastet ennå.|Dar nie
 Ostatnie rzuty|Recent rolls|Siste kast|Paskutiniai metimai
 Pokaż kolejkę budowy|Show the build queue|Vis byggekøen|Rodyti statybų eilę
 Zwiń kolejkę budowy|Hide the build queue|Skjul byggekøen|Suskleisti statybų eilę
+Cios co|Strikes every|Slår hvert|Smūgis kas
+Do poziomu #:|To level #:|Til nivå #:|Iki # lygio:
+Dostępna od początku|Available from the start|Tilgjengelig fra start|Prieinama nuo pradžios
+Karty|Cards|Kort|Kortos
+Każda rodzina|Every family|Alle familier|Visos šeimos
+Każdy przedmiot może wypaść w czterech klasach. Im wyższa klasa i poziom, tym większa premia do siły, wytrzymałości albo sprytu.|Every item can drop in four classes. The higher the class and level, the bigger the bonus to strength, stamina or cunning.|Hver gjenstand kan falle i fire klasser. Jo høyere klasse og nivå, desto større bonus til styrke, utholdenhet eller list.|Kiekvienas daiktas gali iškristi keturių klasių. Kuo aukštesnė klasė ir lygis, tuo didesnis jėgos, ištvermės ar gudrumo priedas.
+Koszt|Cost|Kostnad|Kaina
+Lata|Flies|Flyr|Skraido
+Leczenie|Healing|Leging|Gydymas
+Liczba w grupie|Group size|Antall i gruppen|Būrio dydis
+Liczba w złotym polu to koszt w punktach obrony.|The number in the gold field is the cost in defence points.|Tallet i gullfeltet er kostnaden i forsvarspoeng.|Skaičius auksiniame lauke – kaina gynybos taškais.
+Mają je tylko rzadkie i legendarne przedmioty, zawsze jedną.|Only rare and legendary items have them, always one.|Bare sjeldne og legendariske gjenstander har dem, alltid én.|Jas turi tik reti ir legendiniai daiktai, visada po vieną.
+Miejsce na łodzi|Room on the boat|Plass på båten|Vieta laive
+Na poziomie #:|At level #:|På nivå #:|# lygyje:
+Nagrody z wypraw|Quest rewards|Belønning fra oppdrag|Žygių atlygis
+Najwyższy poziom kart|Highest card level|Høyeste kortnivå|Aukščiausias kortų lygis
+Obrażenia|Damage|Skade|Žala
+Obrażenia na sekundę|Damage per second|Skade per sekund|Žala per sekundę
+Od # punktów|From # points|Fra # poeng|Nuo # taškų
+Od chaty jarla na poziomie #|From jarl's hall level #|Fra jarlens hall nivå #|Nuo # lygio jarlo namų
+Perki wież|Tower perks|Tårnfordeler|Bokštų privalumai
+Pierwsza wygrana z jarlem|First win against a jarl|Første seier mot en jarl|Pirma pergalė prieš jarlą
+Pojemność|Capacity|Kapasitet|Talpa
+Poluje na strzelców|Hunts shooters|Jakter på skyttere|Medžioja šaulius
+Poziom karty|Card level|Kortnivå|Kortos lygis
+Premia przedmiotu:|Item bonus:|Gjenstandsbonus:|Daikto priedas:
+Produkcja na godzinę|Production per hour|Produksjon per time|Gamyba per valandą
+Przedmioty|Items|Gjenstander|Daiktai
+Punkt dostajesz za każdy poziom bohatera od drugiego. Kolejne rzędy otwierają się po wydaniu punktów na tej samej drodze.|You get a point for each hero level from the second. Further rows open after spending points on the same path.|Du får et poeng for hvert heltenivå fra det andre. Nye rader åpnes når du bruker poeng på samme vei.|Tašką gauni už kiekvieną herojaus lygį nuo antro. Kitos eilės atsiveria išleidus taškų tame pačiame kelyje.
+Punkty obrony|Defence points|Forsvarspoeng|Gynybos taškai
+Pułapki|Traps|Feller|Spąstai
+Rani grupę|Hits groups|Treffer grupper|Žeidžia būrį
+Strzał co|Shoots every|Skyter hvert|Šūvis kas
+Szansa na drop|Drop chance|Sjanse for drop|Iškritimo tikimybė
+Przedmiot|Item|Gjenstand|Daiktas
+Duża liczba: klasa, gdy przedmiot już wypadnie. Mała: szansa na jedną udaną wyprawę, razem z tym, czy cokolwiek wypadnie. Część ekwipunku losuje się po równo, każda z sześciu ma tyle samo szans.|Big number: the class once an item drops. Small: the chance per successful quest, including whether anything drops at all. The equipment slot is random, all six are equally likely.|Stort tall: klassen når en gjenstand først faller. Lite: sjansen per vellykket oppdrag, medregnet om noe faller i det hele tatt. Utstyrsplassen er tilfeldig, alle seks er like sannsynlige.|Didelis skaičius: klasė, kai daiktas jau iškrito. Mažas: tikimybė per vieną sėkmingą žygį, įskaitant ar išvis kas nors iškris. Įrangos dalis atsitiktinė, visos šešios vienodai tikėtinos.
+Szybkość wojowników|Warriors' speed|Krigernes fart|Karių greitis
+Tempo|Pace|Tempo|Tempas
+Trafia latających|Hits flyers|Treffer flygende|Pataiko į skraidančius
+Tylko budynki|Buildings only|Bare bygninger|Tik pastatai
+Tytuły|Titles|Titler|Titulai
+Umiejętności wież|Tower skills|Tårnferdigheter|Bokštų gebėjimai
+W Kuźni włożysz do # przedmiotów jednej klasy. Każdy to #% szans na jeden lepszej klasy.|In the Forge you can put in up to # items of one class. Each adds #% chance of one of a better class.|I smia kan du legge inn opptil # gjenstander av samme klasse. Hver gir #% sjanse for én av bedre klasse.|Kalvėje gali įdėti iki # vienos klasės daiktų. Kiekvienas prideda #% tikimybės gauti vieną geresnės klasės.
+Walczy|Fights|Kjemper|Kovoja
+Wieże|Towers|Tårn|Bokštai
+Wszystkie|All|Alle|Visos
+Wymagany poziom bohatera|Required hero level|Nødvendig heltenivå|Reikiamas herojaus lygis
+Zasięg|Range|Rekkevidde|Nuotolis
+Zdolności|Abilities|Evner|Gebėjimai
+bardzo szybki|very fast|veldig rask|labai greitas
+szybki|fast|rask|greitas
+średni|medium|middels|vidutinis
+wolny|slow|treg|lėtas
+z bliska|up close|på nært hold|iš arti
+z daleka|from afar|på avstand|iš toli
+Życie|Health|Helse|Gyvybės
+Życie wojowników|Warriors' health|Krigernes helse|Karių gyvybės
+Rozpalamy ogniska...|Lighting the fires...|Vi tenner bål...|Kūrename laužus...
 `.trim().split('\n').map(l=>l.split('|'));
