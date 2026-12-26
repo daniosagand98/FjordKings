@@ -37,7 +37,7 @@ const QL={base:16.700,res:'auto',sh:2,gr:1,fps:60},LONG={hd:1280,fhd:1920,'2k':2
  if(a>lim){good=0;if((++bad>1||a>lim*1.350)&&!lock&&i<TI.length-1){prev=a;bad=0;to(i+1)}}else{bad=0;if(++good>16&&i>0&&ups<2&&a<QL.base*1.080){ups++;good=0;to(i-1)}}};const m0=own?mem():0;f.start=TI.includes(m0)?m0:TI[0];f.top=TI[0];return f};
 function create({canvas:cv,levels,onPick,onHover,onFrame,clip}){
 const R=new T.WebGLRenderer({canvas:cv,antialias:true,powerPreference:'high-performance',alpha:false});
-const touch=matchMedia('(pointer:coarse)').matches,small=touch||Math.min(innerWidth,innerHeight)<700,scene=new T.Scene(),cam=new T.PerspectiveCamera(F?50:30,1,1,F?900:320),U={t:{value:0},w:{value:1}};
+const touch=matchMedia('(pointer:coarse)').matches,small=touch||Math.min(innerWidth,innerHeight)<700,scene=new T.Scene(),cam=new T.PerspectiveCamera(F?50:30,1,1,F?900:320),U={t:{value:0},w:{value:1}};VK.GT.u=U.t;
 R.toneMapping=T.ACESFilmicToneMapping;R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;R.shadowMap.autoUpdate=false;scene.fog=new T.Fog(0x888888,60,200);scene.background=new T.Color();
 /* ikony surowców: prawdziwe modele sfotografowane tym samym rendererem */
 const icons={};{const s=new T.Scene(),c=new T.PerspectiveCamera(20.5,1,.1,20);c.position.set(2.3,2.5,3.6);c.lookAt(0,.42,0);s.add(new T.HemisphereLight(0xdfe8ff,0x8b7256,3.6));const l=new T.DirectionalLight(0xffe2b0,4.6);l.position.set(-2,4,3);s.add(l);R.setPixelRatio(1);R.setSize(168,168,false);R.setClearColor(0,0);
