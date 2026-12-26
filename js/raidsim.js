@@ -1,9 +1,21 @@
 /* DESANT: zasady bitwy bez grafiki. Tu zmieniasz mapę, wieże, perki, skille, pułapki i balans. */
 (root=>{
-/* mapa: plaże na dole (z>0), chata jarla na górze; rozwidlenia mają wybór [lewo, prawo] */
-const N={L:[-6.800,12.600],C:[0,13],R:[6.800,12.600],n1:[-6.200,8.200],n2:[.2,8.800],n3:[6.200,8.200],m1:[-7,1.700],m2:[-.4,2.900],m3:[6.900,1.600],u1:[-4.300,-4.300],u2:[4.300,-4.300],g:[0,-7.900],H:[0,-13]};
-const NEXT={L:['n1'],C:['n2'],R:['n3'],n1:['m1','m2'],n2:['m2','m3'],n3:['m2','m3'],m1:['u1'],m2:['u1','u2'],m3:['u2'],u1:['g'],u2:['g'],g:['H']};
-const SLOTS=[[-3.500,5],[3.800,4.900],[0,-1.300],[4.200,-8]],STORE=[[-7.900,-3.200],[7.900,-3.400]],GATE=[0,-9.100],HALL=[0,-14],SPOTS=['n1','n2','n3','m1','m2','m3','u1','u2'],BEACH={x:8.400,z0:10.600,z1:14.200};
+/* MAPY NAJAZDU. Plaże są na dole (z>0), chata jarla na górze; brama i chata stoją zawsze tak samo.
+   N: punkty drogi [x,z], NEXT: dokąd dalej (przy rozwidleniu [lewo, prawo]), slots: miejsca na wieże (lewa, prawa, środkowa, przy bramie),
+   store: magazyn i wędzarnia, f: przeszkody ['woda'|'skala', x, z, promień], mul: wyrównanie trudności, look: wygląd (js/raid.js).
+   Punkty mają na każdej mapie te same nazwy, dlatego pułapki działają wszędzie. */
+const BASE={L:[-6.800,12.600],C:[0,13],R:[6.800,12.600],g:[0,-7.900],H:[0,-13]},EN={L:['n1'],C:['n2'],R:['n3'],g:['H']};
+const MAPS=[
+ {n:'Rozstaje',d:'Trzy ścieżki, które ciągle się krzyżują.',mul:1,look:'laka',N:{n1:[-6.200,8.200],n2:[.2,8.800],n3:[6.200,8.200],m1:[-7,1.700],m2:[-.4,2.900],m3:[6.900,1.600],u1:[-4.300,-4.300],u2:[4.300,-4.300]},NEXT:{n1:['m1','m2'],n2:['m2','m3'],n3:['m2','m3'],m1:['u1'],m2:['u1','u2'],m3:['u2'],u1:['g'],u2:['g']},slots:[[-3.500,5],[3.800,4.900],[0,-1.300],[4.200,-8]],store:[[-7.900,-3.200],[7.900,-3.400]]},
+ {n:'Serpentyna',d:'Długa droga zakosami albo skrót pod samymi wieżami.',mul:1.28,look:'wrzos',N:{n1:[-6.400,6.600],n2:[-.4,8.600],n3:[6.600,8.400],m1:[-6.800,1.400],m2:[.2,1.200],m3:[6.800,.4],u1:[-3.800,-4.600],u2:[5.600,-4.600]},NEXT:{n1:['m1'],n2:['n1','m2'],n3:['n2'],m1:['m2'],m2:['u1','m3'],m3:['u2'],u1:['g'],u2:['g']},slots:[[-2.800,4.600],[3.600,4.600],[.4,-2.200],[4.200,-8]],store:[[-8,-3.600],[2.200,-4.300]]},
+ {n:'Jezioro',d:'Woda dzieli wyspę na pół. Wybierz brzeg i trzymaj się go.',mul:.95,look:'jezioro',f:[['woda',0,2.200,3.100]],N:{n1:[-6.400,8.400],n2:[0,9],n3:[6.400,8.400],m1:[-7.200,2],m2:[0,-4.200],m3:[7.200,2],u1:[-5.800,-5],u2:[5.800,-5]},NEXT:{n1:['m1'],n2:['m1','m3'],n3:['m3'],m1:['u1','m2'],m2:['g'],m3:['m2','u2'],u1:['g'],u2:['g']},slots:[[-4.400,-2.600],[4.400,-2.600],[0,-2],[3.800,-7.900]],store:[[-8.300,-2],[8.300,-2]]},
+ {n:'Kleszcze',d:'Wszyscy wchodzą jedną drogą, a potem okrążają skałę.',mul:1.17,look:'las',f:[['skala',0,1.200,1.700]],N:{n1:[-4.600,8.800],n2:[0,8.400],n3:[4.600,8.800],m1:[-7,1],m2:[0,5.200],m3:[7,1],u1:[-6,-4.600],u2:[6,-4.600]},NEXT:{n1:['m2'],n2:['m2'],n3:['m2'],m1:['u1'],m2:['m1','m3'],m3:['u2'],u1:['g'],u2:['g']},slots:[[-4.600,5.400],[4.600,5.400],[0,-3.400],[4.200,-8]],store:[[-3.600,-1],[3.600,-1]]},
+ {n:'Grzbiet',d:'Główna droga biegnie na ukos przez całą wyspę.',mul:1.12,look:'skaly',f:[['skala',-3.200,4.600,1.400]],N:{n1:[-6.600,8.200],n2:[-.6,7.600],n3:[6.600,8.600],m1:[-7,.8],m2:[1.800,3],m3:[7,2.400],u1:[-5,-4.800],u2:[4.400,-3.400]},NEXT:{n1:['m1','n2'],n2:['m2'],n3:['m2','m3'],m1:['u1'],m2:['m1','u2'],m3:['u2'],u1:['g'],u2:['g']},slots:[[-4,-1.500],[4.500,5.400],[.8,-.6],[-4.400,-8]],store:[[-8.300,-4],[7.900,-2.800]]},
+ {n:'Wąwóz',d:'Prosto przez środek jest szybko i ciasno. Bokiem dalej, ale spokojniej.',mul:.93,look:'jesien',f:[['skala',-4,5,1.500],['skala',4,5,1.500]],N:{n1:[-7,8.400],n2:[0,8.800],n3:[7,8.400],m1:[-7.600,.6],m2:[0,2.400],m3:[7.600,.6],u1:[-5.600,-5.200],u2:[5.600,-5.200]},NEXT:{n1:['m1','n2'],n2:['m2'],n3:['n2','m3'],m1:['u1'],m2:['g'],m3:['u2'],u1:['g'],u2:['g']},slots:[[-3,1],[3,1],[-2.400,-3.400],[4.200,-8]],store:[[4.400,-3],[-8.300,-3]]}];
+for(const m of MAPS){m.N={...BASE,...m.N};m.NEXT={...EN,...m.NEXT};m.f??=[]}
+/* starsze miejsca w kodzie i edytor obrony używają pierwszej mapy */
+const{N,NEXT,slots:SLOTS,store:STORE}=MAPS[0];
+const GATE=[0,-9.100],HALL=[0,-14],SPOTS=['n1','n2','n3','m1','m2','m3','u1','u2'],BEACH={x:8.400,z0:10.600,z1:14.200};
 const land=(x,z)=>[Math.max(-BEACH.x,Math.min(BEACH.x,x)),Math.max(BEACH.z0,Math.min(BEACH.z1,z))],first=x=>x<-3.200?'n1':x>3.200?'n3':'n2';
 const TOWER={
  luk:{n:'Łucznicza',c:2,d:'Szybkie strzały w jeden cel. Trafia też latających.',hp:1250,dmg:64,as:.85,r:5.900,air:1},
@@ -29,11 +41,11 @@ const cost=d=>(d.tw||[]).reduce((s,w)=>s+(w?TOWER[w.t].c+(w.p?PERK[w.p].c:0)+(w.
 const FALL=.55;
 const K=1/17,SP=1/31,DH=1.9,DD=1.75,hyp=Math.hypot;
 class Raid{
- constructor({cards,woj,att,def,rnd}){this.R=rnd||Math.random;this.C=cards;this.W=woj;this.a=att;this.d=def;this.m=[att.m||HB.M0(),def.m||HB.M0()];this.pl=0;this.e=[];this.p=[];this.ev=[];this.t=180;this.id=0;this.honey=(att.honey||24)+Math.round(this.m[0].start);this.horn=0;this.left={};for(const k of att.deck)this.left[k]=2;this.cry=1;this.loot=0;this.over=null;this.boat=0;this.used=0;this.z=[];
-  const m=def.mul||1,b=(k,[x,z],hp,r,o)=>this.add({k,s:1,st:1,x,z,hp:hp*m*DH*(def.bhp||1),rad:r,...o});
-  b('hala',HALL,3400,2.500,{r:6.200,dmg:62*m*DD,as:1.100,air:1,loot:.35});b('brama',GATE,1700,1.300,{loot:.05});STORE.forEach((p,i)=>b('sklad',p,950,1.450,{i,loot:.2}));
-  (def.tw||[]).forEach((w,i)=>{if(!w)return;const T=TOWER[w.t],q=w.p,o={i,t:w.t,pk:q,sk:w.s,tower:1,r:T.r,dmg:T.dmg*m*DD,as:T.as,air:T.air,spl:T.spl||0,frz:T.frz,slw:T.slow,n3:T.n3,loot:.05,ga:1,aa:1};let hp=T.hp;if(q==='zasieg'){o.r*=1.300;o.as*=1.250}if(q==='ogien'){o.burn=1;o.dmg*=.85}if(q==='odlamki'){o.spl=Math.max(o.spl+.7,1.800);o.dmg*=.75}if(q==='mur'){hp*=1.600;o.r*=.93}if(q==='niebo'){o.air=1;o.aa=1.600;o.ga=.85}if(q==='zlodziej'){o.steal=1;hp*=.8}b('wieza',SLOTS[i],hp,1.150,o)});
-  this.tr=(def.tr||[]).filter(Boolean).map(q=>({...q,x:N[q.n][0],z:N[q.n][1],on:1}));for(const q of this.tr)if(q.t==='chata')b('atrapa',[q.x+(q.x>0?1.300:-1.300),q.z-.5],1100,1.500,{loot:0,tq:q});
+ constructor({cards,woj,att,def,rnd,map=0}){this.map=map;const MP=this.M=MAPS[map]||MAPS[0];this.R=rnd||Math.random;this.C=cards;this.W=woj;this.a=att;this.d=def;this.m=[att.m||HB.M0(),def.m||HB.M0()];this.pl=0;this.e=[];this.p=[];this.ev=[];this.t=180;this.id=0;this.honey=(att.honey||24)+Math.round(this.m[0].start);this.horn=0;this.left={};for(const k of att.deck)this.left[k]=2;this.cry=1;this.loot=0;this.over=null;this.boat=0;this.used=0;this.z=[];
+  const m=(def.mul||1)*MP.mul,b=(k,[x,z],hp,r,o)=>this.add({k,s:1,st:1,x,z,hp:hp*m*DH*(def.bhp||1),rad:r,...o});
+  b('hala',HALL,3400,2.500,{r:6.200,dmg:62*m*DD,as:1.100,air:1,loot:.35});b('brama',GATE,1700,1.300,{loot:.05});MP.store.forEach((p,i)=>b('sklad',p,950,1.450,{i,loot:.2}));
+  (def.tw||[]).forEach((w,i)=>{if(!w)return;const T=TOWER[w.t],q=w.p,o={i,t:w.t,pk:q,sk:w.s,tower:1,r:T.r,dmg:T.dmg*m*DD,as:T.as,air:T.air,spl:T.spl||0,frz:T.frz,slw:T.slow,n3:T.n3,loot:.05,ga:1,aa:1};let hp=T.hp;if(q==='zasieg'){o.r*=1.300;o.as*=1.250}if(q==='ogien'){o.burn=1;o.dmg*=.85}if(q==='odlamki'){o.spl=Math.max(o.spl+.7,1.800);o.dmg*=.75}if(q==='mur'){hp*=1.600;o.r*=.93}if(q==='niebo'){o.air=1;o.aa=1.600;o.ga=.85}if(q==='zlodziej'){o.steal=1;hp*=.8}b('wieza',MP.slots[i],hp,1.150,o)});
+  this.tr=(def.tr||[]).filter(Boolean).map(q=>({...q,x:MP.N[q.n][0],z:MP.N[q.n][1],on:1}));for(const q of this.tr)if(q.t==='chata')b('atrapa',[q.x+(q.x>0?1.300:-1.300),q.z-.5],1100,1.500,{loot:0,tq:q});
   for(let i=0;i<(def.guards||0);i++)this.unit(1,'woj',woj,(i%2?1:-1)*(1.500+(i>>1)*1.200),-6.700+(i%3)*.6,m*1.100)}
  add(o){Object.assign(o,{id:++this.id,mx:o.hp,cd:.4+this.R()*.5,ph:this.R()*6,at:0,slow:0,frzT:0,burnT:0,rage:0,stun:0,age:0,dir:o.s?0:Math.PI});this.e.push(o);return o}
  unit(s,k,c,x,z,m,o={}){const A=this.m[s],w=HB.CARD[k]?HB.pow(A,k):1+(A.g.sil||0),B=(s?1:this.a.hm||1)*(c.k>1?1.100:1);return this.add({k,s,x,z,hp:c.hp*m*w*A.hm*B,dmg:(c.dmg||0)*m*w*A.dm,as:c.as/A.rof,r:c.r>50?c.r*K*1.050*A.rng:c.r*K+.25,far:c.r>50?1:0,sp:(c.sp||0)*SP*A.sm*(s?1:this.a.sm||1),arm:c.arm,boom:c.boom,ramp:c.ramp,hunt:c.hunt,frz:c.frz||0,heal:(c.heal||0)*m*w*.45,hr:(c.hr||0)*K,hc:.8,air:c.air,fly:c.fly,bld:c.bld,spl:(c.spl||0)*K*A.spl,miss:c.miss,slw:c.slow?1.500:0,rad:{troll:1.100,taran:1,niedzwiedz:.9,owce:.58,kruki:.58,wilki:.6,tarcze:.6}[k]||.64,m,...o})}
@@ -65,7 +77,7 @@ class Raid{
    let tx,tz;if(T){const d=hyp(T.x-u.x,T.z-u.z)-T.rad-u.rad*.5;if(d<=u.r){u.dir=Math.atan2(T.x-u.x,T.z-u.z);/* zamach przed ciosem, tylko do rysowania */if(!u.far)u.w=Math.max(0,1-u.cd/.3);if(u.cd<=0){u.w=0}if(u.cd<=0){u.cd=u.as;u.at=1;if(u.far)this.p.push({u,T,k:{skald:'nuta',ciotka:'lod',szaman:'hon'}[u.k]||'strz',x:u.x,z:u.z,y:1,t:0,l:.12+d/16});else this.strike(u,T)}continue}tx=T.x;tz=T.z}
    else if(u.s){if(u.hx==null){u.hx=u.x;u.hz=u.z}if(hyp(u.hx-u.x,u.hz-u.z)<.3)continue;tx=u.hx;tz=u.hz}
    else if(u.fly){tx=HALL[0];tz=HALL[1];let m=1e9;for(const e of E)if(e.tower){const d=hyp(e.x-u.x,e.z-u.z);if(d<m){m=d;tx=e.x;tz=e.z}}}
-   else{let n=N[u.to];if(hyp(n[0]+(u.ox??=(this.R()-.5)*1.100)-u.x,n[1]-u.z)<.7){const o=NEXT[u.to];if(o&&!(u.to==='g'&&brama)){u.to=o[o.length>1?(this.horn>0?1:0):0];n=N[u.to]}}tx=n[0]+u.ox;tz=n[1]}
+   else{let n=this.M.N[u.to];if(hyp(n[0]+(u.ox??=(this.R()-.5)*1.100)-u.x,n[1]-u.z)<.7){const o=this.M.NEXT[u.to];if(o&&!(u.to==='g'&&brama)){u.to=o[o.length>1?(this.horn>0?1:0):0];n=this.M.N[u.to]}}tx=n[0]+u.ox;tz=n[1]}
    const dx=tx-u.x,dz=tz-u.z,d=hyp(dx,dz)||1,v=Math.min(d,u.sp*f*dt);u.x+=dx/d*v;u.z+=dz/d*v;u.ph+=v*3.400;u.mv=1;u.dir=Math.atan2(dx,dz)}
   for(let i=0;i<E.length;i++)for(let j=i+1;j<E.length;j++){const a=E[i],b=E[j];if(a.st&&b.st||!!a.fly!==!!b.fly)continue;if((a.st&&a.life)||(b.st&&b.life))continue;const dx=b.x-a.x,dz=b.z-a.z,d=hyp(dx,dz)||.05,m=(a.rad+b.rad)*.85;if(d<m){const q=(m-d)/d*.5;if(!a.st){a.x-=dx*q;a.z-=dz*q}if(!b.st){b.x+=dx*q;b.z+=dz*q}}}
   for(const q of this.tr){if(!q.on||q.t==='chata')continue;const L=E.filter(e=>!e.s&&!e.fly&&!e.st&&e.hp>0&&hyp(e.x-q.x,e.z-q.z)<1.600);if(!L.length)continue;q.on=0;this.ev.push({k:'trap',t:q.t,x:q.x,z:q.z});if(q.t==='los')for(const e of E)if(!e.s&&!e.fly&&!e.st&&hyp(e.x-q.x,e.z-q.z)<2.500)e.stun=3;if(q.t==='dol')for(const e of L.sort((a,b)=>b.hp-a.hp).slice(0,3))this.hit(e,760*(this.d.mul||1))}
@@ -74,5 +86,5 @@ class Raid{
 }
 /* losowa, ale zawsze ta sama obrona przeciwnika numer i */
 const foeDef=(i,name)=>{let s=(i===6?36:i)*7919+13;const r=()=>(s=s*16807%2147483647)/2147483647,pk=o=>Object.keys(o)[r()*Object.keys(o).length|0],n=Math.min(4,2+(i>0)+(i>2)),tw=[null,null,null,null],ord=[2,0,1,3];for(let j=0;j<n;j++)tw[ord[j]]={t:i<1?'luk':pk(TOWER),p:i>1&&r()<.2+i*.07?pk(PERK):null,s:i>2&&r()<.05+i*.065?pk(SKILL):null};const tr=[];if(i>1)tr.push({t:pk(TRAP),n:SPOTS[r()*8|0]});if(i>6)tr.push({t:'dol',n:['u1','u2'][r()*2|0]});return{tw,tr,mul:.74*1.125**i*([1.05,1,1,1,1,.97,.89,1.02,1.03,1][i]||1),guards:Math.min(5,i/2.500|0)}};
-root.RS={BEACH,land,N,NEXT,SLOTS,STORE,GATE,HALL,SPOTS,TOWER,PERK,SKILL,TRAP,cost,Raid,foeDef};
+root.RS={MAPS,BEACH,land,N,NEXT,SLOTS,STORE,GATE,HALL,SPOTS,TOWER,PERK,SKILL,TRAP,cost,Raid,foeDef};
 })(typeof window==='undefined'?globalThis:window);

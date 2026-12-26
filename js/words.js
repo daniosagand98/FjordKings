@@ -1037,4 +1037,17 @@ Magazyn jest pełny. Wydaj trochę surowców, żeby nagroda nie przepadła.|The 
 Spichlerz jest pełny. Wydaj trochę łososi, żeby nagroda nie przepadła.|The granary is full. Spend some salmon so the reward isn't wasted.|Kornlageret er fullt. Bruk litt laks så belønningen ikke går tapt.|Klėtis pilna. Išleisk šiek tiek lašišų, kad atlygis nepražūtų.
 Magazyn jest za mały. Rozbuduj go, a odbierzesz nagrodę.|The storehouse is too small. Upgrade it to claim the reward.|Lageret er for lite. Bygg det ut for å hente belønningen.|Sandėlis per mažas. Išplėsk jį ir atsiimsi atlygį.
 Spichlerz jest za mały. Rozbuduj go, a odbierzesz nagrodę.|The granary is too small. Upgrade it to claim the reward.|Kornlageret er for lite. Bygg det ut for å hente belønningen.|Klėtis per maža. Išplėsk ją ir atsiimsi atlygį.
+Mapa najazdu|Raid map|Kart over raidet|Antpuolio žemėlapis
+Rozstaje|Crossroads|Veiskillet|Kryžkelė
+Trzy ścieżki, które ciągle się krzyżują.|Three paths that keep crossing.|Tre stier som stadig krysser hverandre.|Trys takai, kurie vis susikerta.
+Serpentyna|Switchback|Slyngveien|Serpantinas
+Długa droga zakosami albo skrót pod samymi wieżami.|A long winding road, or a shortcut right under the towers.|En lang, svingete vei eller en snarvei rett under tårnene.|Ilgas vingiuotas kelias arba trumpesnis po pat bokštais.
+Jezioro|The Lake|Innsjøen|Ežeras
+Woda dzieli wyspę na pół. Wybierz brzeg i trzymaj się go.|Water splits the island in two. Pick a shore and stick to it.|Vannet deler øya i to. Velg en bredd og hold deg til den.|Vanduo dalija salą pusiau. Pasirink krantą ir jo laikykis.
+Kleszcze|The Pincers|Knipetangen|Replės
+Wszyscy wchodzą jedną drogą, a potem okrążają skałę.|Everyone enters by one road, then goes around the rock.|Alle går inn samme vei og så rundt berget.|Visi įeina vienu keliu, o tada apeina uolą.
+Grzbiet|The Ridge|Åsryggen|Ketera
+Główna droga biegnie na ukos przez całą wyspę.|The main road runs diagonally across the whole island.|Hovedveien går på skrå over hele øya.|Pagrindinis kelias eina įstrižai per visą salą.
+Wąwóz|The Gorge|Juvet|Tarpeklis
+Prosto przez środek jest szybko i ciasno. Bokiem dalej, ale spokojniej.|Straight through the middle is fast and narrow. The sides are longer but calmer.|Rett gjennom midten er raskt og trangt. Langs sidene er det lengre, men roligere.|Tiesiai per vidurį greita ir ankšta. Šonais ilgiau, bet ramiau.
 `.trim().split('\n').map(l=>l.split('|'));
