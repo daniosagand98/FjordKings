@@ -58,7 +58,7 @@ async function again(b){if(busy)return;busy=1;b.disabled=true;try{const{error}=v
 async function send(){if(busy)return;if(view==='inst'){const p=ip;if(!p)return;ip=null;await p.prompt().catch(()=>{});return show('inst')}if(view==='siec')return location.reload();const m=$('#au-m'),p=$('#au-p');if(m){mail=m.value.trim();if(!/^\S+@\S+\.\S+$/.test(mail)){m.focus();return say('Wpisz poprawny adres e-mail.')}}if(p&&!p.value){p.focus();return say('Wpisz hasło.')}if(p&&view!=='log'&&p.value.length<8){p.focus();return say('Hasło musi mieć co najmniej 8 znaków.')}
  busy=1;say('');const g=$('.go');g.disabled=true;let after=null;try{
  if(view==='log'){const{data,error}=await sb.auth.signInWithPassword({email:mail,password:p.value});if(error)throw error;after=()=>enter(data.user)}
- else if(view==='reg'){const{data,error}=await sb.auth.signUp({email:mail,password:p.value,options:{emailRedirectTo:home()}});if(error)throw error;after=data.session?()=>enter(data.user):()=>show('mreg')}
+ else if(view==='reg'){const{data,error}=await sb.auth.signUp({email:mail,password:p.value,options:{emailRedirectTo:home(),data:{lang:LT.cur}}});if(error)throw error;after=data.session?()=>enter(data.user):()=>show('mreg')}
  else if(view==='zap'){const{error}=await sb.auth.resetPasswordForEmail(mail,{redirectTo:home()});if(error)throw error;after=()=>show('mzap')}
  else if(view==='nowe'){const{data,error}=await sb.auth.updateUser({password:p.value});if(error)throw error;after=()=>enter(data.user)}}catch(e){console.warn('konto',e?.code||e?.name);say(why(e))}busy=0;g.disabled=false;after?.()}
 function enter(u){user=u;if(!done)return;if(phone()&&!app())return show('inst');const f=done;done=null;const x=el;el=null;if(x){document.activeElement?.blur?.();x.classList.add('off');setTimeout(()=>x.remove(),600)}f(u,lang)}
@@ -72,6 +72,8 @@ async function start(f){done=f;const q=new URLSearchParams(location.hash.slice(1
 function ref(){let cb=null,known=-1,run=0;const snap=async full=>{if(run||!cb)return;run=1;try{if(!full){const{data,error}=await sb.from('zapisy').select('rev').maybeSingle();if(error)throw error;if(!data||data.rev<=known){run=0;return}}const{data,error}=await sb.from('zapisy').select('s,rev,dev').maybeSingle();if(error)throw error;known=data?.rev??0;cb({metadata:{},exists:!!data,data:()=>data})}catch(e){if(known<0)setTimeout(()=>snap(1),8e3)}run=0};
  return{onSnapshot(f){cb=f;snap(1);setInterval(()=>!document.hidden&&snap(known<0),6e4);document.addEventListener('visibilitychange',()=>!document.hidden&&snap(known<0))},
  async set(d){const{data,error}=await sb.rpc('zapisz',{p_s:d.s,p_rev:d.rev,p_dev:d.dev});if(error)throw error;if(!data){setTimeout(()=>snap(1),50);throw Object.assign(Error('nowszy zapis'),{code:'conflict'})}known=Math.max(known,d.rev)}}}
+/* język e-maili: szablony w Supabase (baza/maile.json) czytają go z danych konta */
+const mlang=l=>{if(user&&user.user_metadata?.lang!==l)sb.auth.updateUser({data:{lang:l}}).then(({data})=>{if(data?.user)user=data.user}).catch(()=>{})};
 async function out(){leaving=1;try{await sb.auth.signOut({scope:'local'})}catch{}location.reload()}
 const pass=async p=>{const{error}=await sb.auth.updateUser({password:p});return error?why(error):null};
 const rpc=async(f,a)=>{const{data,error}=await sb.rpc(f,a);if(error)throw error;return data};
@@ -85,4 +87,4 @@ const push=(()=>{const has=()=>'serviceWorker'in navigator&&'PushManager'in wind
   s??=await r.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:key});await put(s);return'on'},
  async disable(){if(!has())return state();const s=await sub();if(s){await rpc('push_usun',{p_adres:s.endpoint}).catch(()=>{});await s.unsubscribe()}return state()},
  async boot(){if(!has()||Notification.permission!=='granted')return 0;const s=await sub();if(!s)return 0;await put(s);return 1},plan:(e,g)=>rpc('push_ustaw',{p_ev:e,p_gra:g}),test:(t,b)=>rpc('push_proba',{p_t:t,p_b:b})}})();
-return{on,push,z:(f,a)=>rpc(f,a),start,ref,out,pass,name:v=>rpc('ustaw_nazwe',{p_nazwa:v}),rank:()=>rpc('ranking'),me:()=>rpc('moja_nazwa'),report:(r,t,d)=>rpc('zglos',{p_rodzaj:r,p_tresc:t,p_dane:d}),inbox:()=>rpc('zgloszenia_graczy'),del:id=>rpc('usun_zgloszenie',{p_id:id}),get admin(){return user?.app_metadata?.admin===true},get test(){return user?.app_metadata?.test===true},get user(){return user},show}})();
+return{on,push,z:(f,a)=>rpc(f,a),start,ref,out,pass,mlang,name:v=>rpc('ustaw_nazwe',{p_nazwa:v}),rank:()=>rpc('ranking'),me:()=>rpc('moja_nazwa'),report:(r,t,d)=>rpc('zglos',{p_rodzaj:r,p_tresc:t,p_dane:d}),inbox:()=>rpc('zgloszenia_graczy'),del:id=>rpc('usun_zgloszenie',{p_id:id}),get admin(){return user?.app_metadata?.admin===true},get test(){return user?.app_metadata?.test===true},get user(){return user},show}})();

@@ -110,7 +110,7 @@ nav button{border:0;border-radius:0;box-shadow:none;background:none;padding:6px 
 nav button.on{background:linear-gradient(#5a4322,#33260f);color:#ffe4ae;box-shadow:inset 0 2px 0 var(--gold)}nav button:active{transform:none}nav .dot::after{content:"";position:absolute;right:22%;top:5px;width:12px;height:12px;border-radius:50%;background:var(--red);border:2px solid #ffd9a0}
 footer{position:relative;z-index:2;background:var(--ink);color:var(--dim);text-align:center;font-size:13px;padding:2px}</style>
 <nav id="nav"></nav>
-<footer>FjordKings · wersja 0.35.0 · 26.12.2026</footer>
+<footer>FjordKings · wersja 0.35.1 · 26.12.2026</footer>
 <style>#fight{position:absolute;inset:0;z-index:5;background:#2c7a4b;display:none;flex-direction:column}#fight.on{display:flex}
 #fh{display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--ink);color:#fff;padding:6px 10px}#fh button{min-height:40px;padding:2px 10px;font-size:14px;box-shadow:none}
 #clock{font:800 23px 'Alegreya Sans',sans-serif}#clock.hot{color:var(--gold)}
@@ -266,9 +266,9 @@ window.LDR=(()=>{const T={pl:['Wczytuję grę','Słaby internet. Jeszcze chwila.
   if('serviceWorker'in navigator&&!window.claude?.use&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(()=>navigator.serviceWorker.ready).then(r=>setTimeout(()=>r.active?.postMessage('zapas'),5e3)).catch(()=>{})}}})();
 </script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
-<script src="js/audio.js?v=0.35.0"></script><script src="js/konfig.js?v=0.35.0"></script><script src="js/konto.js?v=0.35.0"></script><script src="js/kit.js?v=0.35.0"></script><script src="js/buildings.js?v=0.35.0"></script><script src="js/fjord.js?v=0.35.0"></script>
-<script src="js/words.js?v=0.35.0"></script><script src="js/lang.js?v=0.35.0"></script><script src="js/data.js?v=0.35.0"></script><script src="js/world.js?v=0.35.0"></script><script src="js/ach.js?v=0.35.0"></script><script src="js/raidsim.js?v=0.35.0"></script><script src="js/raid.js?v=0.35.0"></script><script src="js/cards.js?v=0.35.0"></script>
-<script src="js/kosci.js?v=0.35.0"></script>
+<script src="js/audio.js?v=0.35.1"></script><script src="js/konfig.js?v=0.35.1"></script><script src="js/konto.js?v=0.35.1"></script><script src="js/kit.js?v=0.35.1"></script><script src="js/buildings.js?v=0.35.1"></script><script src="js/fjord.js?v=0.35.1"></script>
+<script src="js/words.js?v=0.35.1"></script><script src="js/lang.js?v=0.35.1"></script><script src="js/data.js?v=0.35.1"></script><script src="js/world.js?v=0.35.1"></script><script src="js/ach.js?v=0.35.1"></script><script src="js/raidsim.js?v=0.35.1"></script><script src="js/raid.js?v=0.35.1"></script><script src="js/cards.js?v=0.35.1"></script>
+<script src="js/kosci.js?v=0.35.1"></script>
 <script>LDR.done();
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],R=Math.random,pick=a=>a[R()*a.length|0],cl=(v,a,b)=>Math.max(a,Math.min(b,v)),now=()=>Date.now();
@@ -811,7 +811,7 @@ setInterval(()=>cPush(),1e4);addEventListener('pagehide',()=>cPush(1));document.
 /* własna strona: najpierw logowanie, potem gra. Każde konto ma w telefonie osobną kopię zapisu.
    Kto grał wcześniej bez konta, przenosi ten postęp na pierwsze nowe konto. */
 let nmW=0;function kBoot(u,l){KONTO.push.boot().then(v=>{nOn=v}).catch(()=>{});const guest=loc(),GK=KEY;KEY='fjordkings-'+u.id;const p=$('#load p');cloud.ref=KONTO.ref();cloud.wait=null;
- const go_=(o,known)=>{if(!o&&!loc()&&known&&guest){o=guest;delete o.crev;try{localStorage.removeItem(GK)}catch{}}nmW=1;boot(o?{S:o}:null);if(l&&S.cfg.lang!==l){S.cfg.lang=l;LT.set(l);draw()}save();const e_=()=>{nmW=0};KONTO.me().then(n=>{if(n){S.name=n;S.named=1;if(tab==='hero')draw()}else S.named=0;e_()},e_)};
+ const go_=(o,known)=>{if(!o&&!loc()&&known&&guest){o=guest;delete o.crev;try{localStorage.removeItem(GK)}catch{}}nmW=1;boot(o?{S:o}:null);if(l&&S.cfg.lang!==l){S.cfg.lang=l;LT.set(l);draw()}save();KONTO.mlang(S.cfg.lang);const e_=()=>{nmW=0};KONTO.me().then(n=>{if(n){S.name=n;S.named=1;if(tab==='hero')draw()}else S.named=0;e_()},e_)};
  if(loc()){go_(null);cloud.ref.onSnapshot(cSnap);return}
  if(p)p.textContent='Szukam zapisu na twoim koncie...';let done=0;const f=(o,k)=>{if(done)return;done=1;cloud.wait=null;if(p)p.textContent='Rozpalamy ogniska i budzimy kowala...';go_(o,k)};cloud.wait=o=>f(o,1);cloud.ref.onSnapshot(cSnap);setTimeout(()=>f(null,0),1e4)}
 function boot0(d){if(window.KONTO?.on()){LT.set(CFG0.lang);return KONTO.start(kBoot)}if(window.claude?.use)cStart();else cloud.st='off';if(d?.S||loc()||cloud.st==='off')return boot(d);const p=$('#load p');if(p)p.textContent='Szukam zapisu na twoim koncie...';let done=0;const go_=o=>{if(done)return;done=1;cloud.wait=null;if(p)p.textContent='Rozpalamy ogniska i budzimy kowala...';boot(o?{S:o}:null)};cloud.wait=go_;setTimeout(()=>go_(null),1e4)}
