@@ -1184,4 +1184,74 @@ Zaproszenie wysłane|Invitation sent|Invitasjon sendt|Kvietimas išsiųstas
 Przyjmij zaproszenie|Accept invitation|Godta invitasjonen|Priimti kvietimą
 Zaproś do znajomych|Add friend|Legg til venn|Pakviesti draugauti
 O kolejności decydują trofea, a przy remisie pokonani jarlowie. Dotknij gracza, żeby zobaczyć jego profil.|Trophies decide the order, and defeated jarls break ties. Tap a player to see their profile.|Trofeer avgjør rekkefølgen, og ved likhet beseirede jarler. Trykk på en spiller for å se profilen.|Eilę lemia trofėjai, o lygiu atveju nugalėti jarlai. Paliesk žaidėją, kad pamatytum jo profilį.
+Drzewko talentów|Talent Tree|Talenttre|Talentų medis
+Droga Topora|Path of the Axe|Øksens vei|Kirvio kelias
+Droga Tarczy|Path of the Shield|Skjoldets vei|Skydo kelias
+Droga Rogu|Path of the Horn|Hornets vei|Rago kelias
+Punkty do wydania: #|Points to spend: #|Poeng å bruke: #|Neišleisti taškai: #
+Każdy poziom bohatera daje jeden punkt.|Each hero level gives one point.|Hvert heltenivå gir ett poeng.|Kiekvienas herojaus lygis duoda vieną tašką.
+od # pkt|from # pts|fra # p.|nuo # tšk.
+Ulepszony do końca|Fully upgraded|Helt oppgradert|Visiškai patobulinta
+Wydaj # pkt w niższych rzędach|Spend # pts in lower rows|Bruk # p. i lavere rader|Išleisk # tšk. žemesnėse eilėse
+Najpierw talent, od którego prowadzi ścieżka|First the talent the path leads from|Først talentet stien kommer fra|Pirma talentas, nuo kurio eina takas
+Brak punktów|No points left|Ingen poeng igjen|Nebėra taškų
+Dodaj punkt|Add a point|Legg til poeng|Pridėti tašką
+Cofnij punkt|Take a point back|Ta tilbake et poeng|Atsiimti tašką
+Od nowa|Start over|På nytt|Iš naujo
+Na pewno?|Sure?|Sikker?|Tikrai?
+Następny poziom:|Next level:|Neste nivå:|Kitas lygis:
+Ciężka łapa|Heavy Paw|Tung labb|Sunki letena
+grupy wojowników silniejsze o #%|warrior groups #% stronger|krigergrupper #% sterkere|karių būriai #% stipresni
+Bębniarz na gapę|Stowaway Drummer|Blindpassasjer med tromme|Būgnininkas zuikis
+załoga bije szybciej o #%|crew strikes #% faster|mannskapet slår #% raskere|įgula smogia #% greičiau
+załoga biega szybciej o #%|crew runs #% faster|mannskapet løper #% raskere|įgula bėga #% greičiau
+ranni wojownicy zadają o #% więcej obrażeń|wounded warriors deal #% more damage|sårede krigere gjør #% mer skade|sužeisti kariai daro #% daugiau žalos
+Głos jak dzwon|Voice Like a Bell|Røst som en klokke|Balsas kaip varpas
+okrzyk dowódcy silniejszy o #%|war cry #% stronger|kampropet #% sterkere|vado šūksnis #% stipresnis
+Ragnarok w gaciach|Ragnarok in Underpants|Ragnarok i underbuksa|Ragnarokas su apatiniais
+obrażenia załogi #%, ciosy szybsze o #%|crew damage #%, strikes #% faster|mannskapets skade #%, slag #% raskere|įgulos žala #%, smūgiai #% greitesni
+Geny po babci|Granny's Genes|Bestemors gener|Močiutės genai
+Siłacze i Twardziele silniejsi o #%|Strongmen and Tough Ones #% stronger|Sterke og Seige #% sterkere|Stipruoliai ir Kietuoliai #% stipresni
+Zimny prysznic|Cold Shower|Kald dusj|Šaltas dušas
+twoi krócej leżą i marzną, o #%|your crew is stunned and frozen #% shorter|dine er lammet og frosset #% kortere|tavieji apsvaigę ir sušalę #% trumpiau
+Jeż w kieszeni|Hedgehog in the Pocket|Pinnsvin i lomma|Ežys kišenėje
+kto uderzy twoich z bliska, sam obrywa #%|melee attackers take #% back|nærangripere får #% tilbake|smogęs iš arti pats gauna #%
+Testament|Last Will|Testamente|Testamentas
+pokonany wojownik wybucha za #% swojego życia|a fallen warrior explodes for #% of its health|en falt kriger eksploderer for #% av livet sitt|kritęs karys sprogsta už #% savo gyvybių
+Rosół na drogę|Broth for the Road|Suppe på veien|Sultinys kelionei
+Wieże po dziadku|Grandpa's Towers|Bestefars tårn|Senelio bokštai
+obrona twojej osady #%|your village defence #%|forsvaret av landsbyen din #%|tavo kaimo gynyba #%
+Niezniszczalny wujek|Indestructible Uncle|Uslåelig onkel|Nesunaikinamas dėdė
+życie załogi #%, leczenie #% zadanych obrażeń|crew health #%, healing #% of damage dealt|mannskapets helse #%, leging #% av skaden|įgulos gyvybės #%, gydymas #% padarytos žalos
+Żyłka do interesów|Head for Business|Teft for handel|Verslo gyslelė
+produkcja surowców #%|resource production #%|ressursproduksjon #%|išteklių gamyba #%
+Szwagier pomaga|Brother-in-Law Helps|Svogeren hjelper til|Svainis padeda
+budowa krótsza o #%|building #% shorter|bygging #% kortere|statyba #% trumpesnė
+Głębokie kieszenie|Deep Pockets|Dype lommer|Gilios kišenės
+łup z najazdów większy o #%|raid loot #% bigger|bytte fra plyndringer #% større|antpuolių grobis #% didesnis
+Zimna krew|Cold Blood|Kaldt blod|Šaltas kraujas
+zamrożenie i spowolnienie wrogów dłuższe o #%|enemies frozen and slowed #% longer|fiender frosset og bremset #% lenger|priešai sušaldyti ir sulėtinti #% ilgiau
+Znajomy przewoźnik|A Friend with a Ferry|Kjent fergemann|Pažįstamas keltininkas
+wyprawy krótsze o #%|quests #% shorter|oppdrag #% kortere|žygiai #% trumpesni
+Stały klient|Regular Customer|Stamkunde|Nuolatinis klientas
+miód na wyprawy wraca szybciej o #%|quest mead refills #% faster|mjød til oppdrag fylles #% raskere|žygių midus atsinaujina #% greičiau
+Pilny uczeń|Eager Student|Flittig elev|Stropus mokinys
+doświadczenie #%|experience #%|erfaring #%|patirtis #%
+Ładowność na oko|Eyeballed Cargo|Last på øyemål|Talpa iš akies
+miejsce na łodzi #%|room on the boat #%|plass på båten #%|vieta laive #%
+szansa na przedmiot z wyprawy większa o #%|chance of a quest item #% higher|sjanse for gjenstand fra oppdrag #% høyere|žygio daikto tikimybė #% didesnė
+Oko Odyna|Odin's Eye|Odins øye|Odino akis
+zaklęcia tańsze o # miodu, co dziesiąta zagrana karta jest za darmo|spells cost # less mead, every tenth card played is free|trylleformler koster # mjød mindre, hvert tiende kort er gratis|burtai # midumi pigesni, kas dešimta korta nemokama
+Ulepszaj przedmioty|Upgrade items|Oppgrader gjenstander|Tobulinti daiktus
+Ulepszanie przedmiotów|Item upgrading|Oppgradering av gjenstander|Daiktų tobulinimas
+Udało się! Nowy przedmiot jest w plecaku.|Success! The new item is in your backpack.|Det gikk! Den nye gjenstanden er i ryggsekken.|Pavyko! Naujas daiktas kuprinėje.
+Nie wyszło. Został złom.|No luck. Only scrap is left.|Det gikk ikke. Bare skrap igjen.|Nepavyko. Liko metalo laužas.
+Szansa na przedmiot klasy:|Chance of an item of class:|Sjanse for gjenstand av klasse:|Tikimybė gauti klasės daiktą:
+Włóż do # przedmiotów tej samej klasy. Każdy to #% szans na jeden lepszej klasy. Gdy się nie uda, zostaje z nich żelazo.|Put in up to # items of the same class. Each adds #% chance of one item of a better class. If it fails, you get iron from them.|Legg inn opptil # gjenstander av samme klasse. Hver gir #% sjanse for én av bedre klasse. Mislykkes det, får du jern.|Įdėk iki # tos pačios klasės daiktų. Kiekvienas prideda #% tikimybės gauti vieną geresnės klasės. Nepavykus lieka geležis.
+Do ognia!|Into the fire!|I ilden!|Į ugnį!
+Legendarnego nie da się już ulepszyć|A legendary item can't be upgraded further|Legendarisk kan ikke oppgraderes mer|Legendinio daikto nebegalima tobulinti
+Wszystkie muszą być tej samej klasy|They must all be the same class|Alle må være av samme klasse|Visi turi būti tos pačios klasės
+Miejsca są zajęte|All slots are taken|Alle plassene er opptatt|Visos vietos užimtos
+Okrzyk dowódcy silniejszy o #%|War cry #% stronger|Kampropet #% sterkere|Vado šūksnis #% stipresnis
+Obrona|Defence|Forsvar|Gynyba
 `.trim().split('\n').map(l=>l.split('|'));

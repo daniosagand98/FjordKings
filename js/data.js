@@ -66,41 +66,78 @@ const ABL={
  mlot:{n:'Młotek na niedzielę',s:['topor','tarcza'],v:[.13,.22],d:v=>`+${v}% obrażeń budynkom`,f:(m,v)=>m.bld+=v},
  lupy:{n:'Lepkie palce',s:['amulet','tarcza'],v:[.15,.3],eco:1,d:v=>`Łup z najazdów większy o ${v}%`,f:(m,v)=>m.loot+=v},
  skrot:{n:'Zna skróty',s:['helm','buty'],v:[.2,.35],eco:1,d:v=>`Wyprawy krótsze o ${v}%`,f:(m,v)=>m.quest+=v},
- gardlo:{n:'Donośne gardło',s:['broda','helm'],v:[.6,1],d:v=>`Okrzyk dowódcy silniejszy o ${v}%, w Potyczce +2 miodu na start`,f:(m,v)=>m.cry+=v}};
+ gardlo:{n:'Donośne gardło',s:['broda','helm'],v:[.6,1],d:v=>`Okrzyk dowódcy silniejszy o ${v}%`,f:(m,v)=>m.cry+=v}};
 const abV=i=>i&&i.r>1&&ABL[i.a]?ABL[i.a].v[i.r-2]:0,abD=i=>{const A=ABL[i.a],v=abV(i);return A.d(A.raw?v:Math.round(v*100))};
 
-/* ---- talenty: na poziomach 2, 4, 6, 8 i 10 wybierasz jeden z trzech; każdy coś daje i coś zabiera ---- */
-const TAL=[
- {lv:2,t:[{k:'szarza',n:'Szarża',p:'załoga szybsza o 12%, ciosy o 6%',m:'życie załogi −4%',f:m=>{m.sm+=.12;m.rof+=.06;m.hm-=.04}},
-  {k:'skorupa',n:'Gruba skóra',p:'życie załogi +8%',m:'załoga wolniejsza o 6%',f:m=>{m.hm+=.08;m.sm-=.06}},
-  {k:'zapasy',n:'Łakomczuch',p:'+3 miodu na początku bitwy',m:'obrażenia załogi −6%',f:m=>{m.start+=3;m.dm-=.06}}]},
- {lv:4,t:[{k:'tlum',n:'W kupie siła',p:'grupy (Owce, Łucznicy, Kruki, Tarcze, Wilki) silniejsze o 12%',m:'pojedynczy wojownicy słabsi o 3%',f:m=>{for(const k in CARD)if(!CARD[k].spell)C(m,k,CARD[k].k?.12:-.03)}},
-  {k:'olbrzym',n:'Duży może więcej',p:'wojownicy za 4 i więcej miodu silniejsi o 12%',m:'tańsi słabsi o 6%',f:m=>{for(const k in CARD)if(!CARD[k].spell)C(m,k,CARD[k].c>3?.12:-.06)}},
-  {k:'magia',n:'Przepis babci',p:'zaklęcia tańsze o 1 miodu i silniejsze o 10%',m:'życie załogi −5%',f:m=>{m.sp+=.1;m.spc=1;m.hm-=.05}}]},
- {lv:6,t:[{k:'krew',n:'Drugie śniadanie',p:'załoga leczy się o 8% zadanych obrażeń',m:'zaklęcia słabsze o 10%',f:m=>{m.ls+=.08;m.sp-=.1}},
-  {k:'kolczuga',n:'Kolczuga z puszek',p:'strzały i pociski wież słabsze o 16%',m:'obrażenia obszarowe +6%',f:m=>{m.arrow*=.84;m.aoe*=1.06}},
-  {k:'runy',n:'Runy na gaciach',p:'obrażenia obszarowe i zaklęcia słabsze o 18%',m:'strzały i pociski +6%',f:m=>{m.aoe*=.82;m.arrow*=1.06}}]},
- {lv:8,t:[{k:'mlot',n:'Młot',p:'+15% obrażeń budynkom',m:'wojownikom −3%',f:m=>{m.bld+=.15;m.unit-=.03}},
-  {k:'lowca',n:'Łowca',p:'+7% obrażeń wojownikom',m:'budynkom −6%',f:m=>{m.unit+=.07;m.bld-=.06}},
-  {k:'ptasznik',n:'Ptasznik',p:'+50% obrażeń latającym, zasięg strzelców +10%',m:'wolniejsze ciosy o 3%',f:m=>{m.air+=.5;m.rng+=.1;m.rof-=.03}}]},
- {lv:10,t:[{k:'szal',n:'Szał',p:'poniżej 60% życia +55% obrażeń',m:'powyżej 60% −3%',f:m=>{m.low+=.55;m.dm-=.03}},
-  {k:'mur',n:'Mur na wejściu',p:'przez 4 sekundy po wejściu o 40% mniej obrażeń',m:'załoga wolniejsza o 3%',f:m=>{m.guard*=.6;m.sm-=.03}},
-  {k:'dyrygent',n:'Dyrygent',p:'co ósma zagrana karta jest za darmo',m:'obrażenia załogi −3%',f:m=>{m.free=8;m.dm-=.03}}]}];
-const TK={};TAL.forEach((T,i)=>T.t.forEach(t=>TK[t.k]={...t,i}));
+/* ---- DRZEWKO TALENTÓW: trzy drogi po 12 talentów. Punkt za każdy poziom bohatera od drugiego.
+   r = rząd (0-5), c = kolumna (0-2), x = ile razy można ulepszyć, o = od których talentów prowadzi ścieżka (wystarczy jeden),
+   v = wartość jednego ulepszenia, f(m,v) = wpływ na bitwę, e = klucz premii dla osady (HB.eco), raw = v nie jest procentem.
+   Rząd otwiera się po wydaniu TRR[r] punktów na tej samej drodze. */
+const TRR=[0,3,7,12,18,25],TREE={
+ w:{n:'Droga Topora',k:'Atak',t:{
+  lapa:{n:'Ciężka łapa',r:0,c:1,x:5,a:'berserk',v:.01,d:v=>`obrażenia załogi +${v}%`,f:(m,v)=>m.dm+=v},
+  tlum:{n:'W kupie siła',r:1,c:0,x:3,o:['lapa'],a:'owce',v:.02,d:v=>`grupy wojowników silniejsze o ${v}%`,f:(m,v)=>{for(const k in CARD)if(CARD[k].k)C(m,k,v)}},
+  beben:{n:'Bębniarz na gapę',r:1,c:1,x:3,o:['lapa'],a:'skald',v:.01,d:v=>`załoga bije szybciej o ${v}%`,f:(m,v)=>m.rof+=v},
+  olbrzym:{n:'Duży może więcej',r:1,c:2,x:3,o:['lapa'],a:'troll',v:.02,d:v=>`wojownicy za 4 i więcej miodu silniejsi o ${v}%`,f:(m,v)=>{for(const k in CARD)if(!CARD[k].spell&&CARD[k].c>3)C(m,k,v)}},
+  szarza:{n:'Szarża',r:2,c:0,x:3,o:['tlum'],a:'wilki',v:.02,d:v=>`załoga biega szybciej o ${v}%`,f:(m,v)=>m.sm+=v},
+  lowca:{n:'Łowca',r:2,c:1,x:3,o:['beben'],a:'olaf',v:.02,d:v=>`+${v}% obrażeń wojownikom`,f:(m,v)=>m.unit+=v},
+  mlot:{n:'Młot',r:2,c:2,x:3,o:['olbrzym'],a:'taran',v:.03,d:v=>`+${v}% obrażeń budynkom`,f:(m,v)=>m.bld+=v},
+  ptasznik:{n:'Ptasznik',r:3,c:0,x:3,o:['szarza','lowca'],a:'kruki',v:.12,d:v=>`+${v}% obrażeń latającym`,f:(m,v)=>m.air+=v},
+  ostatnie:{n:'Ostatnie słowo',r:3,c:2,x:3,o:['lowca','mlot'],a:'bomba',v:.07,d:v=>`+${v}% obrażeń celom poniżej połowy życia`,f:(m,v)=>m.exec+=v},
+  szal:{n:'Szał',r:4,c:0,x:3,o:['ptasznik'],a:'it:topor:0:2',v:.1,d:v=>`ranni wojownicy zadają o ${v}% więcej obrażeń`,f:(m,v)=>m.low+=v},
+  dzwon:{n:'Głos jak dzwon',r:4,c:2,x:3,o:['ostatnie'],a:'piorun',v:.15,d:v=>`okrzyk dowódcy silniejszy o ${v}%`,f:(m,v)=>m.cry+=v},
+  ragnarok:{n:'Ragnarok w gaciach',r:5,c:1,x:1,top:1,o:['szal','dzwon'],a:'it:topor:0:3',v:1,d:()=>'obrażenia załogi +8%, ciosy szybsze o 5%',m:'życie załogi −4%',f:m=>{m.dm+=.08;m.rof+=.05;m.hm-=.04}}}},
+ t:{n:'Droga Tarczy',k:'Obrona',t:{
+  skorupa:{n:'Gruba skóra',r:0,c:1,x:5,a:'helga',v:.01,d:v=>`życie załogi +${v}%`,f:(m,v)=>m.hm+=v},
+  krew:{n:'Drugie śniadanie',r:1,c:0,x:3,o:['skorupa'],a:'szaman',v:.01,d:v=>`załoga leczy się o ${v}% zadanych obrażeń`,f:(m,v)=>m.ls+=v},
+  geny:{n:'Geny po babci',r:1,c:1,x:3,o:['skorupa'],a:'niedzwiedz',v:.02,d:v=>`Siłacze i Twardziele silniejsi o ${v}%`,f:(m,v)=>{G(m,'sil',v);G(m,'twa',v)}},
+  kolczuga:{n:'Kolczuga z puszek',r:1,c:2,x:3,o:['skorupa'],a:'tarcze',v:.03,d:v=>`strzały i pociski wież słabsze o ${v}%`,f:(m,v)=>m.arrow*=1-v},
+  mur:{n:'Mur na wejściu',r:2,c:0,x:3,o:['krew'],a:'it:tarcza:0:1',v:.07,d:v=>`przez 4 sekundy po wejściu o ${v}% mniej obrażeń`,f:(m,v)=>m.guard*=1-v},
+  prysznic:{n:'Zimny prysznic',r:2,c:1,x:3,o:['geny'],a:'ciotka',v:.12,d:v=>`twoi krócej leżą i marzną, o ${v}%`,f:(m,v)=>m.tough*=1-v},
+  runy:{n:'Runy na gaciach',r:2,c:2,x:3,o:['kolczuga'],a:'it:amulet:0:2',v:.04,d:v=>`obrażenia obszarowe i zaklęcia słabsze o ${v}%`,f:(m,v)=>m.aoe*=1-v},
+  jez:{n:'Jeż w kieszeni',r:3,c:0,x:3,o:['mur','prysznic'],a:'it:tarcza:0:2',v:.02,d:v=>`kto uderzy twoich z bliska, sam obrywa ${v}%`,f:(m,v)=>m.thorn+=v},
+  testament:{n:'Testament',r:3,c:2,x:3,o:['prysznic','runy'],a:'sledzie',v:.01,d:v=>`pokonany wojownik wybucha za ${v}% swojego życia`,f:(m,v)=>m.last+=v},
+  rosol:{n:'Rosół na drogę',r:4,c:0,x:3,o:['jez'],a:'miod',v:.02,d:v=>`życie załogi +${v}%`,f:(m,v)=>m.hm+=v},
+  wieze:{n:'Wieże po dziadku',r:4,c:2,x:3,o:['testament'],a:'nav:osada',v:.04,e:'wie',d:v=>`obrona twojej osady +${v}%`},
+  wujek:{n:'Niezniszczalny wujek',r:5,c:1,x:1,top:1,o:['rosol','wieze'],a:'it:tarcza:0:3',v:1,d:()=>'życie załogi +10%, leczenie +2% zadanych obrażeń',m:'załoga wolniejsza o 4%',f:m=>{m.hm+=.1;m.ls+=.02;m.sm-=.04}}}},
+ s:{n:'Droga Rogu',k:'Spryt',t:{
+  zyla:{n:'Żyłka do interesów',r:0,c:1,x:5,a:'nav:talia',v:.02,e:'pro',d:v=>`produkcja surowców +${v}%`},
+  lakomczuch:{n:'Łakomczuch',r:1,c:0,x:3,o:['zyla'],a:'miod',v:1,raw:1,d:v=>`+${v} miodu na początku bitwy`,f:(m,v)=>m.start+=v},
+  przepis:{n:'Przepis babci',r:1,c:1,x:3,o:['zyla'],a:'helga',v:.03,d:v=>`zaklęcia silniejsze o ${v}%`,f:(m,v)=>m.sp+=v},
+  szwagier:{n:'Szwagier pomaga',r:1,c:2,x:3,o:['zyla'],a:'taran',v:.03,e:'bud',d:v=>`budowa krótsza o ${v}%`},
+  kieszenie:{n:'Głębokie kieszenie',r:2,c:0,x:3,o:['lakomczuch'],a:'it:amulet:0:3',v:.04,e:'lup',d:v=>`łup z najazdów większy o ${v}%`},
+  mroz:{n:'Zimna krew',r:2,c:1,x:3,o:['przepis'],a:'ciotka',v:.12,d:v=>`zamrożenie i spowolnienie wrogów dłuższe o ${v}%`,f:(m,v)=>m.ctrl+=v},
+  przewoznik:{n:'Znajomy przewoźnik',r:2,c:2,x:3,o:['szwagier'],a:'nav:wyprawy',v:.04,e:'dro',d:v=>`wyprawy krótsze o ${v}%`},
+  klient:{n:'Stały klient',r:3,c:0,x:3,o:['kieszenie','mroz'],a:'niedzwiedz',v:.05,e:'mio',d:v=>`miód na wyprawy wraca szybciej o ${v}%`},
+  uczen:{n:'Pilny uczeń',r:3,c:2,x:3,o:['mroz','przewoznik'],a:'nav:hero',v:.03,e:'xp',d:v=>`doświadczenie +${v}%`},
+  ladownosc:{n:'Ładowność na oko',r:4,c:0,x:3,o:['klient'],a:'sledzie',v:.1,e:'lod',d:v=>`miejsce na łodzi +${v}%`},
+  nos:{n:'Nos do skarbów',r:4,c:2,x:3,o:['uczen'],a:'kruki',v:.08,e:'nos',d:v=>`szansa na przedmiot z wyprawy większa o ${v}%`},
+  odyn:{n:'Oko Odyna',r:5,c:1,x:1,top:1,o:['ladownosc','nos'],a:'it:amulet:0:0',v:1,d:()=>'zaklęcia tańsze o 1 miodu, co dziesiąta zagrana karta jest za darmo',m:'obrażenia załogi −6%',f:m=>{m.spc=1;m.free=10;m.dm-=.06}}}}};
+const TN={};for(const g in TREE)for(const k in TREE[g].t)TN[k]={...TREE[g].t[k],g,k};
+const trSum=(T,g)=>Object.keys(TREE[g].t).reduce((s,k)=>s+(T[k]||0),0),trAll=T=>Object.keys(TREE).reduce((s,g)=>s+trSum(T,g),0);
+/* czy talent jest otwarty: dość punktów wydanych na tej drodze w niższych rzędach i ścieżka od jednego z poprzedników */
+const trOpen=(T,k)=>{const n=TN[k],low=Object.keys(TREE[n.g].t).reduce((s,j)=>s+(TN[j].r<n.r?T[j]||0:0),0);return low>=TRR[n.r]&&(!n.o||n.o.some(j=>T[j]>0))};
+const trOk=T=>Object.keys(T).every(k=>TN[k]&&(!T[k]||trOpen(T,k)));
+/* z niepewnego zapisu zostaje tylko to, co da się kupić za tyle punktów */
+const trFix=(T,pts)=>{const o={};if(!T||typeof T!=='object'||Array.isArray(T))return o;for(const k in TN){const v=Math.min(TN[k].x,Math.max(0,T[k]|0));if(v)o[k]=v}return trAll(o)<=pts&&trOk(o)?o:{}};
+const eco=T=>{const o={};for(const k in T)if(TN[k]?.e)o[TN[k].e]=TN[k].v*T[k];return o};
+const trD=(k,l)=>{const n=TN[k],v=n.v*Math.max(1,l);return n.d(n.raw?v:Math.round(v*100))};
 /* cechy: punkt siły = obrażenia, wytrzymałości = życie, sprytu = zaklęcia i miód */
 const AT={sila:.0035,wytrz:.0035,spryt:.0055,sprytM:17};
 /* PRZEDMIOTY: l = wymagany poziom bohatera, r = klasa. Wartość rośnie z poziomem i klasą, x = drobny los 0..1.
    IDR: szanse na klasę i zakres poziomu względem bohatera; 0-2 wyprawy od łatwej, 3 = pierwsza wygrana z jarlem */
 const itV=(l,r,x=.5)=>Math.max(1,Math.round((4+1.6*l)*[1,1.45,1.95,2.5][r]*(.9+.2*x))),IDR=[{p:[.72,.24,.04,0],o:[-3,0]},{p:[.56,.32,.10,.02],o:[-3,1]},{p:[.42,.35,.18,.05],o:[-3,2]},{p:[.34,.38,.22,.06],o:[-3,3]}];
 const itRoll=(q,lv,R=Math.random)=>{const D=IDR[q];let x=R(),r=0;while(r<3&&(x-=D.p[r])>=0)r++;while(!D.p[r])r--;return{r,l:Math.max(1,lv+D.o[0]+Math.floor(R()*(D.o[1]-D.o[0]+1))+Math.max(0,r-1))}};
+/* ulepszanie w kuźni: do 5 przedmiotów jednej klasy, każdy dodaje szansę na jeden lepszej klasy */
+const FG={n:5,p:.15};
 /* miejsca w plecaku: 3 na początku, 8 od 25 poziomu */
 const BGL=[1,1,1,5,10,15,20,25],bagN=lv=>BGL.filter(l=>lv>=l).length;
 /* wyprawy: szansa podstawowa i premia za spryt, która maleje, im więcej go masz; na wyższym poziomie potrzeba go więcej */
 const DIFF=[{n:'Spacerek',t:60,m:8,k:.8,x:.9,ch:82,mx:94,it:.08},{n:'Porządna wyprawa',t:180,m:14,k:1.8,x:2.1,ch:60,mx:84,it:.16},{n:'Głupi pomysł',t:480,m:22,k:3.6,x:4.4,ch:38,mx:68,it:.28}],qCh=(d,sp,lv)=>Math.min(DIFF[d].mx,Math.round(DIFF[d].ch+30*sp/(sp+12+4*lv)));
-/* h: {lv, a:{sila,wytrz,spryt} razem z przedmiotami, eq:[przedmioty], tal:[klucze]} */
-const mods=h=>{const m=M0(),a=h.a||{},e=k=>Math.max(0,(a[k]||0)-5);m.dm+=.012*((h.lv||1)-1)+AT.sila*e('sila');m.hm+=.012*((h.lv||1)-1)+AT.wytrz*e('wytrz');m.sp+=.012*((h.lv||1)-1)+AT.spryt*e('spryt');m.start+=e('spryt')/AT.sprytM;for(const t of h.tal||[])TK[t]?.f(m);for(const i of h.eq||[]){const v=abV(i);if(v)ABL[i.a].f(m,v)}return m};
+/* h: {lv, a:{sila,wytrz,spryt} razem z przedmiotami, eq:[przedmioty], tal:{klucz:poziom}} */
+const mods=h=>{const m=M0(),a=h.a||{},e=k=>Math.max(0,(a[k]||0)-5);m.dm+=.012*((h.lv||1)-1)+AT.sila*e('sila');m.hm+=.012*((h.lv||1)-1)+AT.wytrz*e('wytrz');m.sp+=.012*((h.lv||1)-1)+AT.spryt*e('spryt');m.start+=e('spryt')/AT.sprytM;for(const t in h.tal||{}){const n=TN[t];if(n?.f&&h.tal[t])n.f(m,n.v*h.tal[t])}for(const i of h.eq||[]){const v=abV(i);if(v)ABL[i.a].f(m,v)}return m};
 
 /* ---- wspólne liczenie ciosu dla obu bitew ---- */
 const hitCalc=(u,t,d,kind,A,B)=>{if(u&&!u.tower){d*=t.st?A.bld:A.unit;if(t.fly)d*=A.air;if(!t.st&&t.hp<t.mx*.5)d*=A.exec;if(u.age<6)d*=A.open;if(u.hp<u.mx*.6&&!u.st)d*=A.low}if(!t.st){if(kind==='arrow')d*=B.arrow*(t.arm||1);else if(kind==='aoe')d*=B.aoe;if(t.age<4)d*=B.guard}return d};
-root.HB={itV,IDR,itRoll,BGL,bagN,DIFF,qCh,CARD,SHORT,RARE,GR,WOJ,M0,BRODY,SLOT,SUF,ABL,abV,abD,TAL,TK,AT,mods,pow,price,hitCalc};
+root.HB={itV,IDR,itRoll,BGL,bagN,DIFF,qCh,CARD,SHORT,RARE,GR,WOJ,M0,BRODY,SLOT,SUF,ABL,abV,abD,TREE,TN,TRR,trSum,trAll,trOpen,trOk,trFix,trD,eco,AT,mods,pow,price,hitCalc,FG};
 })(typeof window==='undefined'?globalThis:window);
