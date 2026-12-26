@@ -1311,4 +1311,6 @@ Wybierz: niskie czy wysokie|Choose: low or high|Velg: lavt eller høyt|Pasirink:
 Część wygranej czeka na łodzi|Part of your winnings waits on the boat|En del av gevinsten venter på båten|Dalis laimėjimo laukia laive
 Jeszcze nikt nie rzucał.|Nobody has rolled yet.|Ingen har kastet ennå.|Dar niekas nemetė.
 Ostatnie rzuty|Recent rolls|Siste kast|Paskutiniai metimai
+Pokaż kolejkę budowy|Show the build queue|Vis byggekøen|Rodyti statybų eilę
+Zwiń kolejkę budowy|Hide the build queue|Skjul byggekøen|Suskleisti statybų eilę
 `.trim().split('\n').map(l=>l.split('|'));
