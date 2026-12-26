@@ -1053,4 +1053,20 @@ Wąwóz|The Gorge|Juvet|Tarpeklis
 Prosto przez środek jest szybko i ciasno. Bokiem dalej, ale spokojniej.|Straight through the middle is fast and narrow. The sides are longer but calmer.|Rett gjennom midten er raskt og trangt. Langs sidene er det lengre, men roligere.|Tiesiai per vidurį greita ir ankšta. Šonais ilgiau, bet ramiau.
 To najwyższy poziom. Wyżej jest już tylko Odyn.|This is the top level. Only Odin is higher.|Dette er høyeste nivå. Bare Odin er høyere.|Tai aukščiausias lygis. Aukščiau – tik Odinas.
 Najwyższy poziom|Top level|Høyeste nivå|Aukščiausias lygis
+Usuń z kolejki|Remove from queue|Fjern fra køen|Pašalinti iš eilės
+Usunięto z kolejki. Surowce wróciły.|Removed from the queue. Resources returned.|Fjernet fra køen. Ressursene er tilbake.|Pašalinta iš eilės. Ištekliai grąžinti.
+Przerwać budowę?|Stop building?|Avbryte byggingen?|Nutraukti statybą?
+{a}. Surowce wrócą w całości, ale czas budowy przepadnie.|{a}. You get all resources back, but the building time is lost.|{a}. Du får alle ressursene tilbake, men byggetiden går tapt.|{a}. Visi ištekliai grįš, bet statybos laikas prapuls.
+Buduj dalej|Keep building|Bygg videre|Statyti toliau
+Przerwij|Stop|Avbryt|Nutraukti
+· Trofea:|· Trophies:|· Trofeer:|· Trofėjai:
+Wygrany rewanż daje # trofeów, najwyżej # razy dziennie. Dziś zostało: #|A won rematch gives # trophies, up to # times a day. Left today: #|En vunnet omkamp gir # trofeer, høyst # ganger om dagen. Igjen i dag: #|Laimėtas revanšas duoda # trofėjus, daugiausia # kartus per dieną. Šiandien liko: #
+Gość bez zapowiedzi|Unannounced guest|Uanmeldt gjest|Nelauktas svečias
+Wygrywaj bez wysyłania zwiadu.|Win without sending a scout.|Vinn uten å sende speider.|Laimėk nesiųsdamas žvalgo.
+Kamień na kamieniu|Not one stone left|Ikke én stein igjen|Akmens ant akmens
+Wygrywaj, burząc wszystkie wrogie budynki.|Win by destroying every enemy building.|Vinn ved å rive alle fiendens bygninger.|Laimėk sugriaudamas visus priešo pastatus.
+Zostało na toast|Enough left for a toast|Nok igjen til en skål|Liko tostui
+Wygrywaj, gdy zostanie ci co najmniej # miodu.|Win with at least # mead left.|Vinn med minst # mjød igjen.|Laimėk, kai lieka bent # midaus.
+Wygrywaj bez Okrzyku.|Win without using the War Cry.|Vinn uten kampropet.|Laimėk be kovos šūksnio.
+Pokonuj wojowników wroga.|Defeat enemy warriors.|Beseir fiendens krigere.|Nugalėk priešo karius.
 `.trim().split('\n').map(l=>l.split('|'));
