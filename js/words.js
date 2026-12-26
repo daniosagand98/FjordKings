@@ -578,8 +578,6 @@ Za mało miodu. Zburz coś!|Not enough mead. Smash something!|For lite mjød. Ri
 Za rozlany kompot się płaci.|Spilled compote must be paid for.|Sølt saft må betales.|Už išpiltą kompotą teks mokėti.
 Zaatakuj własną wioskę|Attack your own village|Angrip din egen landsby|Pulk savo kaimą
 Zabierzesz to, co już zdobyliście, i wracacie do łodzi.|You keep what you've taken and return to the ship.|Du tar med det dere har fått, og går tilbake til skipet.|Pasiimsi, ką jau laimėjote, ir grįšite į laivą.
-Zacznij od nowa|Start over|Start på nytt|Pradėti iš naujo
-Zacząć od nowa?|Start over?|Starte på nytt?|Pradėti iš naujo?
 Zajęte!|Occupied!|Opptatt!|Užimta!
 Zaklęcia|Spells|Trylleformler|Burtai
 Zaklęcia silniejsze o #%|Spells #% stronger|Trylleformler #% sterkere|Burtai #% stipresni
@@ -1069,4 +1067,6 @@ Zostało na toast|Enough left for a toast|Nok igjen til en skål|Liko tostui
 Wygrywaj, gdy zostanie ci co najmniej # miodu.|Win with at least # mead left.|Vinn med minst # mjød igjen.|Laimėk, kai lieka bent # midaus.
 Wygrywaj bez Okrzyku.|Win without using the War Cry.|Vinn uten kampropet.|Laimėk be kovos šūksnio.
 Pokonuj wojowników wroga.|Defeat enemy warriors.|Beseir fiendens krigere.|Nugalėk priešo karius.
+Poprzednia strona|Previous page|Forrige side|Ankstesnis puslapis
+Następna strona|Next page|Neste side|Kitas puslapis
 `.trim().split('\n').map(l=>l.split('|'));
