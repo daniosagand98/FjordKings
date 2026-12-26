@@ -1254,4 +1254,9 @@ Wszystkie muszą być tej samej klasy|They must all be the same class|Alle må v
 Miejsca są zajęte|All slots are taken|Alle plassene er opptatt|Visos vietos užimtos
 Okrzyk dowódcy silniejszy o #%|War cry #% stronger|Kampropet #% sterkere|Vado šūksnis #% stipresnis
 Obrona|Defence|Forsvar|Gynyba
+Nie udało się usunąć|Couldn't delete|Kunne ikke slette|Nepavyko ištrinti
+# godz. temu|# h ago|for # t siden|prieš # val.
+# min temu|# min ago|for # min siden|prieš # min.
+przed chwilą|just now|akkurat nå|ką tik
+Ostatnio w grze:|Last in game:|Sist i spillet:|Paskutinį kartą žaidė:
 `.trim().split('\n').map(l=>l.split('|'));
