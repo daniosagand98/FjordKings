@@ -1371,4 +1371,5 @@ z daleka|from afar|på avstand|iš toli
 Życie|Health|Helse|Gyvybės
 Życie wojowników|Warriors' health|Krigernes helse|Karių gyvybės
 Rozpalamy ogniska...|Lighting the fires...|Vi tenner bål...|Kūrename laužus...
+Czas w grze|Time played|Spilletid|Laikas žaidime
 `.trim().split('\n').map(l=>l.split('|'));

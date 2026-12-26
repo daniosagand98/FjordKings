@@ -2,6 +2,7 @@
 -- Tabel nikt nie rusza bezpośrednio, gra używa tylko funkcji z końca pliku.
 
 alter table public.gracze add column if not exists widziany timestamptz;
+alter table public.gracze add column if not exists czas integer not null default 0;
 
 create table if not exists public.znajomi (
   nr  bigint generated always as identity primary key,
@@ -138,7 +139,8 @@ create or replace function public.zn_puls () returns jsonb language plpgsql secu
 declare u uuid := auth.uid();
 begin
   if u is null then return null; end if;
-  update public.gracze set widziany = now() where id = u;
+  -- czas w grze: liczy się przerwa między pulsami, ale tylko krótka, czyli gdy gra była cały czas otwarta
+  update public.gracze set czas = czas + case when widziany > now() - interval '60 seconds' then extract(epoch from now() - widziany)::integer else 0 end, widziany = now() where id = u;
   return jsonb_build_object(
     'zap', (select count(*) from public.znajomi where b = u and not ok),
     'naj', (select count(*) from public.najazdy where kogo = u and not odczyt),
