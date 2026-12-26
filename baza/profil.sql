@@ -1,0 +1,20 @@
+-- FjordKings: konto testowe poza rankingiem i profil gracza. Uruchom po znajomi.sql (można powtórzyć).
+alter table public.gracze add column if not exists test boolean not null default false;
+
+create or replace function public.ranking () returns table (miejsce bigint, nazwa text, trofea integer, jarl integer, poziom integer, ja boolean)
+language sql stable security definer set search_path = '' as $$
+  select * from (select row_number() over (order by g.trofea desc, g.jarl desc, g.poziom desc, g.od), g.nazwa, g.trofea, g.jarl, g.poziom, g.id = auth.uid() from public.gracze g where not g.test) r (m, n, t, j, p, ja)
+  where r.m <= 100 or r.ja order by r.m $$;
+
+-- to, co gracz pokazuje innym; stan: ja, ok, do, od albo pusto
+create or replace function public.zn_profil (p_nazwa text) returns jsonb language sql stable security definer set search_path = '' as $$
+  select jsonb_build_object('nazwa', g.nazwa, 'poziom', g.poziom, 'trofea', g.trofea, 'jarl', g.jarl, 'gra', coalesce(g.widziany > now() - interval '45 seconds', false),
+    'wyg', j -> 'st' -> 'w', 'wypr', coalesce(j -> 'ac' -> 'c' -> 'q', '0'), 'wys', j -> 'st' -> 'wy', 'hala', j -> 'b' -> 'hala', 'got', j -> 'ac' -> 'got', 'eq', j -> 'eq',
+    'w', jsonb_build_object('col', j -> 'col', 'beard', j -> 'beard', 'cl', j -> 'cl', 'sk', j -> 'sk'),
+    'nr', z.nr, 'stan', case when g.id = auth.uid() then 'ja' when z.ok then 'ok' when z.b = auth.uid() then 'do' when z.a = auth.uid() then 'od' end,
+    'dzis', (select count(*) from public.najazdy n where n.kto = auth.uid() and n.kogo = g.id and n.t > now() - interval '24 hours'))
+  from public.gracze g left join (select id, s::jsonb as j from public.zapisy) s on s.id = g.id
+  left join public.znajomi z on least(z.a, z.b) = least(g.id, auth.uid()) and greatest(z.a, z.b) = greatest(g.id, auth.uid())
+  where auth.uid() is not null and g.klucz = lower(regexp_replace(btrim(coalesce(p_nazwa, '')), '\s+', ' ', 'g')) $$;
+revoke all on function public.zn_profil (text) from public, anon;
+grant execute on function public.zn_profil (text) to authenticated;
