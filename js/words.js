@@ -1143,15 +1143,10 @@ Znajomi: wyzwania i najazdy|Friends: challenges and raids|Venner: utfordringer o
 Łódź z łupem|Loot boat|Byttebåten|Grobio laivas
 Nie zmieściło się, czeka na łodzi:|Didn't fit, waiting on the boat:|Fikk ikke plass, venter i båten:|Netilpo, laukia laive:
 Łódź pełna, przepadło:|Boat full, lost:|Båten er full, tapt:|Laivas pilnas, prarasta:
-To nie zmieściło się w magazynie i spichlerzu.|This didn't fit in the storehouse and granary.|Dette fikk ikke plass i lageret og kornlageret.|Tai netilpo sandėlyje ir klėtyje.
-Pusto. Gdy łup z najazdu albo wyprawy nie zmieści się w magazynie, poczeka tutaj.|Empty. When loot from a raid or quest doesn't fit in the storehouse, it will wait here.|Tomt. Når bytte fra en plyndring eller et oppdrag ikke får plass i lageret, venter det her.|Tuščia. Kai antpuolio ar žygio grobis netelpa sandėlyje, jis laukia čia.
-Na razie nie ma gdzie tego przenieść. Wydaj trochę surowców.|There's nowhere to move it yet. Spend some resources.|Det er ikke plass til det ennå. Bruk litt ressurser.|Kol kas nėra kur to perkelti. Išleisk šiek tiek išteklių.
 Rozładuj|Unload|Loss av|Iškrauti
 Magazyn jest pełny. Wydaj trochę surowców.|The storehouse is full. Spend some resources.|Lageret er fullt. Bruk litt ressurser.|Sandėlis pilnas. Išleisk šiek tiek išteklių.
 Łódź rozładowana|Boat unloaded|Båten er losset|Laivas iškrautas
 Miejsce na każdy surowiec: # → #|Space for each resource: # → #|Plass til hver ressurs: # → #|Vieta kiekvienam ištekliui: # → #
-Ulepsz łódź|Upgrade boat|Oppgrader båten|Tobulinti laivą
-Większa łódź nie zmieści się przy pomoście.|A bigger boat won't fit at the pier.|En større båt får ikke plass ved bryggen.|Didesnis laivas netilps prie prieplaukos.
 Szansa na przedmiot: #%|Item chance: #%|Sjanse for gjenstand: #%|Daikto tikimybė: #%
 Wymagany poziom: #|Required level: #|Krever nivå: #|Reikalingas lygis: #
 Od poziomu #|From level #|Fra nivå #|Nuo # lygio
@@ -1167,4 +1162,26 @@ Czeka znalezisko: #|Find waiting: #|Funn venter: #|Laukia radinys: #
 poz. #|lvl #|nivå #|lyg. #
 Plecak jest przeładowany. Przetop coś, żeby zmieścić nowe rzeczy.|Your backpack is overloaded. Melt something to fit new items.|Ryggsekken er overfylt. Smelt noe for å få plass til nye ting.|Kuprinė perkrauta. Ką nors perlydyk, kad tilptų nauji daiktai.
 Wyższy poziom bohatera to więcej miejsca.|A higher hero level means more room.|Høyere heltenivå gir mer plass.|Aukštesnis herojaus lygis – daugiau vietos.
+30 oszczędza baterię.|30 saves battery.|30 sparer batteri.|30 taupo bateriją.
+Tu czeka łup z najazdów i wypraw, na który zabrakło miejsca w magazynie. Mewy też już o nim wiedzą.|Loot from raids and quests that didn't fit in the storehouse waits here. The seagulls know about it too.|Her venter bytte fra plyndringer og oppdrag som ikke fikk plass i lageret. Måkene vet om det også.|Čia laukia antpuolių ir žygių grobis, netilpęs sandėlyje. Kirai apie jį jau irgi žino.
+Na razie pusto.|Empty for now.|Tomt foreløpig.|Kol kas tuščia.
+Rozładowane tyle, ile się zmieściło|Unloaded as much as fits|Losset så mye som fikk plass|Iškrauta tiek, kiek tilpo
+Konto testowe: ulepszasz bez surowców|Test account: upgrading without resources|Testkonto: du oppgraderer uten ressurser|Bandomoji paskyra: tobulini be išteklių
+Konto testowe|Test account|Testkonto|Bandomoji paskyra
+Dokończ|Finish now|Fullfør nå|Baigti dabar
+Ulepszasz bez surowców, kończysz budowę od razu i nie ma cię w rankingu.|You upgrade without resources, finish building at once and are not in the ranking.|Du oppgraderer uten ressurser, fullfører bygging straks og er ikke på rangeringen.|Tobulini be išteklių, statybas baigi iškart ir nesi reitinge.
+Wyzeruj konto|Reset account|Nullstill kontoen|Išvalyti paskyrą
+Wyzerować konto?|Reset account?|Nullstille kontoen?|Išvalyti paskyrą?
+Wyzeruj|Reset|Nullstill|Išvalyti
+Osada, bohater, karty i przedmioty wrócą do początku. Nazwa, znajomi i ustawienia zostają. Tego nie da się cofnąć.|Your village, hero, cards and items go back to the start. Name, friends and settings stay. This can't be undone.|Landsby, helt, kort og gjenstander går tilbake til start. Navn, venner og innstillinger blir. Dette kan ikke angres.|Kaimas, herojus, kortos ir daiktai grįš į pradžią. Vardas, draugai ir nustatymai lieka. Atšaukti negalima.
+Wczytuję profil...|Loading profile...|Laster profil...|Įkeliamas profilis...
+Poziom bohatera|Hero level|Heltenivå|Herojaus lygis
+Wygrane najazdy|Raids won|Vunne plyndringer|Laimėti antpuoliai
+Pokonani jarlowie|Jarls defeated|Beseirede jarler|Nugalėti jarlai
+Wygrane wyścigi|Races won|Vunne kappløp|Laimėtos lenktynės
+Udane wyprawy|Successful quests|Vellykkede ferder|Sėkmingi žygiai
+Zaproszenie wysłane|Invitation sent|Invitasjon sendt|Kvietimas išsiųstas
+Przyjmij zaproszenie|Accept invitation|Godta invitasjonen|Priimti kvietimą
+Zaproś do znajomych|Add friend|Legg til venn|Pakviesti draugauti
+O kolejności decydują trofea, a przy remisie pokonani jarlowie. Dotknij gracza, żeby zobaczyć jego profil.|Trophies decide the order, and defeated jarls break ties. Tap a player to see their profile.|Trofeer avgjør rekkefølgen, og ved likhet beseirede jarler. Trykk på en spiller for å se profilen.|Eilę lemia trofėjai, o lygiu atveju nugalėti jarlai. Paliesk žaidėją, kad pamatytum jo profilį.
 `.trim().split('\n').map(l=>l.split('|'));
