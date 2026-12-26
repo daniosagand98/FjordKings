@@ -359,7 +359,8 @@ Prawie sokole oko|Almost Eagle Eye|Nesten falkeblikk|Beveik sakalo akis
 Prawo ►|Right ►|Høyre ►|Dešinėn ►
 ◄ Lewo|◄ Left|◄ Venstre|◄ Kairėn
 Proca na wrony|Crow Slingshot|Kråkesprettert|Laidynė varnoms
-Produkcja na minutę ({a}): # → #|Production per minute ({a}): # → #|Produksjon per minutt ({a}): # → #|Gamyba per minutę ({a}): # → #
+Produkcja na godzinę ({a}): # → #|Production per hour ({a}): # → #|Produksjon per time ({a}): # → #|Gamyba per valandą ({a}): # → #
+Dziś było już # najazdów, więc łup jest mniejszy. Jutro znowu będzie pełny.|You have already done # raids today, so the loot is smaller. It will be full again tomorrow.|Du har allerede gjort # plyndringer i dag, så byttet er mindre. I morgen er det fullt igjen.|Šiandien jau buvo # antpuolių, todėl grobis mažesnis. Rytoj jis vėl bus pilnas.
 Pozwala dalej rozbudowywać osadę|Lets you keep expanding the village|Lar deg bygge landsbyen videre|Leidžia toliau plėsti kaimą
 Przeciągnij kartę|Drag a card|Dra et kort|Nutempk kortą
 Przegoń niedźwiedzia|Chase the bear away|Jag bort bjørnen|Išvyk lokį
