@@ -22,6 +22,7 @@ const M={};
 const def=(n,c,scale,o={})=>{const map=c?tex(c):null;M[n]=new T.MeshStandardMaterial({map,bumpMap:c&&!o.nob?map:null,bumpScale:o.bump??2.2,roughness:o.r??.92,metalness:o.m??0,color:o.c??0xffffff,vertexColors:true,side:o.side??T.FrontSide,emissive:0,envMapIntensity:.3});M[n].userData={scale,wood:o.wood}};
 def('plank',boards(28,38,41,6,1),2.1,{wood:1});def('timber',boards(25,40,27,3,0),1.5,{wood:1});def('pale',boards(33,42,50,5,1),1.7,{wood:1});
 def('azure',shingles(196,36,37,9,8,1),2.4,{bump:3});def('moss',canvas(N,c=>{c.drawImage(shingles(40,26,33,9,8),0,0);blot(c,N,170,10,46,()=>hsl(rr(70,100),rr(35,52),rr(24,40),rr(.12,.4)))}),2.5,{bump:3});def('amber',shingles(37,62,45,9,9,1),2.3,{bump:3});
+/* dachy najwyższych stopni: królewska czerwień i złoto */def('royal',shingles(346,52,34,9,8,1),2.3,{bump:3});def('gild',shingles(43,74,50,9,9,1),2.2,{bump:3,r:.55,m:.15});
 def('stone',stone(40,12,60),2.5,{bump:3});def('dstone',stone(34,9,45),2.3,{bump:3});
 def('shingle',shingles(24,24,27,9,8),2.5,{bump:3});def('tile',shingles(13,48,42,9,9,1),2.3,{bump:3});def('slate',shingles(208,12,33,9,8),2.4,{bump:3,r:.7});def('thatch',thatch(),2.6,{bump:3});
 def('plaster',speck('#e0d0ac',420,()=>rnd()<.5?`rgba(70,50,25,${rr(.02,.08)})`:`rgba(255,245,220,${rr(.03,.1)})`),3,{bump:1});
@@ -43,7 +44,7 @@ class Kit{
   for(let i=0;i<P.count;i+=3){a.fromBufferAttribute(P,i).applyMatrix4(W);b.fromBufferAttribute(P,i+1).applyMatrix4(W);c.fromBufferAttribute(P,i+2).applyMatrix4(W);n.crossVectors(u.subVectors(b,a),v.subVectors(c,a));if(n.lengthSq()<1e-12)continue;n.normalize();
    if(Math.abs(n.y)>.98)u.set(1,0,0);else u.crossVectors(UP,n).normalize();v.crossVectors(n,u);const sw=o.l&&Math.abs(l.dot(v))>Math.abs(l.dot(u)),q=[a,b,c];
    for(let j=0;j<3;j++){const p=q[j];B.p.push(p.x,p.y,p.z);if(o.sm){l.fromBufferAttribute(Q,i+j).applyMatrix3(nm).normalize();B.n.push(l.x,l.y,l.z)}else B.n.push(n.x,n.y,n.z);
-    let s=p.dot(u)/sc+ou,r=p.dot(v)/sc+(mat==='stone'||mat==='dstone'||/shing|tile|slate|thatch|azure|moss|amber/.test(mat)?0:ov);if(o.g){s=U.getX(i+j)*o.g[0]/sc+ou;r=U.getY(i+j)*o.g[1]/sc;if(o.g[2])[s,r]=[r,s]}else if(sw)[s,r]=[r,s];B.u.push(s,r);
+    let s=p.dot(u)/sc+ou,r=p.dot(v)/sc+(mat==='stone'||mat==='dstone'||/shing|tile|slate|thatch|azure|moss|amber|royal|gild/.test(mat)?0:ov);if(o.g){s=U.getX(i+j)*o.g[0]/sc+ou;r=U.getY(i+j)*o.g[1]/sc;if(o.g[2])[s,r]=[r,s]}else if(sw)[s,r]=[r,s];B.u.push(s,r);
     const h=o.ao===0?1:.52+.48*ss(-.1,1.5,p.y);const k=t*h;B.c.push(k*(col?col.r:1),k*(col?col.g:1),k*(col?col.b:1))}
    if(o.l&&o.sm)l.set(...o.l).transformDirection(W)}return this}
  /* klocek: x,z środek, y dół */

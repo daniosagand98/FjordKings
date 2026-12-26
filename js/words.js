@@ -1050,4 +1050,6 @@ Grzbiet|The Ridge|Åsryggen|Ketera
 Główna droga biegnie na ukos przez całą wyspę.|The main road runs diagonally across the whole island.|Hovedveien går på skrå over hele øya.|Pagrindinis kelias eina įstrižai per visą salą.
 Wąwóz|The Gorge|Juvet|Tarpeklis
 Prosto przez środek jest szybko i ciasno. Bokiem dalej, ale spokojniej.|Straight through the middle is fast and narrow. The sides are longer but calmer.|Rett gjennom midten er raskt og trangt. Langs sidene er det lengre, men roligere.|Tiesiai per vidurį greita ir ankšta. Šonais ilgiau, bet ramiau.
+To najwyższy poziom. Wyżej jest już tylko Odyn.|This is the top level. Only Odin is higher.|Dette er høyeste nivå. Bare Odin er høyere.|Tai aukščiausias lygis. Aukščiau – tik Odinas.
+Najwyższy poziom|Top level|Høyeste nivå|Aukščiausias lygis
 `.trim().split('\n').map(l=>l.split('|'));

@@ -21,8 +21,8 @@ const LIST=[
  {k:'ku',g:'bit',a:'walkiria',n:'Tłok w Walhalli',d:'Pokonuj wojowników wroga. Najwięcej jest ich w Potyczce.',t:[50,2000,12000],v:c('ku')},
  {k:'sp',g:'bit',a:'piorun',n:'Przepisy babci',d:'Rzucaj zaklęcia w bitwach.',t:[20,400,2000],v:c('sp')},
  {k:'lose',g:'bit',a:'szaman',n:'Nic się nie stało',d:'Przegrywaj z honorem, czyli po co najmniej minucie walki.',t:[1,25,150],v:c('lose')},
- {k:'hala',g:'osa',a:'nav:osada',n:'Dom z widokiem',d:'Rozbudowuj chatę jarla.',t:[5,15,23],v:s=>s.b.hala},
- {k:'suma',g:'osa',a:'wychodek',n:'Wieczny plac budowy',d:'Zbieraj poziomy wszystkich budynków razem.',t:[40,170,270],v:s=>B(s).reduce((a,b)=>a+b,0)},
+ {k:'hala',g:'osa',a:'nav:osada',n:'Dom z widokiem',d:'Rozbudowuj chatę jarla.',t:[5,13,20],v:s=>s.b.hala},
+ {k:'suma',g:'osa',a:'wychodek',n:'Wieczny plac budowy',d:'Zbieraj poziomy wszystkich budynków razem.',t:[40,150,240],v:s=>B(s).reduce((a,b)=>a+b,0)},
  {k:'bub',g:'osa',a:'sledzie',n:'Szybkie palce',d:'Zbieraj dymki z surowcami nad budynkami.',t:[10,300,1000],v:c('bub')},
  {k:'tar',g:'osa',a:'ciotka',n:'Handlarz na pół etatu',d:'Wymieniaj surowce na placu targowym.',t:[1,30,150],v:c('tar')},
  {k:'goal',g:'osa',a:'giver',n:'Pupilek Helgi',d:'Spełniaj prośby Babci Helgi.',t:[3,6,9],v:s=>s.goal},
@@ -33,7 +33,7 @@ const LIST=[
  {k:'leg',g:'boh',a:'it:amulet:0:3',n:'Nos do skarbów',d:'Znajduj legendarne przedmioty.',t:[1,10,35],v:c('leg')},
  {k:'eq',g:'boh',a:'it:topor:0:3',n:'Od stóp do głów',d:'Noś legendarne przedmioty.',t:[1,3,6],v:leg},
  {k:'melt',g:'boh',a:'it:tarcza:0:1',n:'Złom, żelazo, garnki',d:'Przetapiaj niepotrzebne przedmioty.',t:[10,100,300],v:c('melt')},
- {k:'cmax',g:'boh',a:'kruki',n:'Oczko w głowie',d:'Ulepszaj jedną wybraną kartę.',t:[5,12,23],v:s=>Math.max(...K(s))},
+ {k:'cmax',g:'boh',a:'kruki',n:'Oczko w głowie',d:'Ulepszaj jedną wybraną kartę.',t:[5,12,21],v:s=>Math.max(...K(s))},
  {k:'cmin',g:'boh',a:'nav:talia',n:'Cała banda w formie',d:'Ulepszaj wszystkie 20 kart do tego samego poziomu.',t:[3,10,20],v:s=>Math.min(...K(s))}];
 /* punkty za kolejne gwiazdki, tytuły i nagrody (część pojemności magazynów) */
 const PT=[10,20,40],TIT=[[0,'Majtek od wioseł'],[100,'Pomocnik kucharza'],[300,'Wiking na okresie próbnym'],[600,'Znany w trzech wioskach'],[1000,'Pogromca jarlów'],[1500,'Bohater ballad'],[2100,'Legenda fiordu']],PAY=[.06,.12,.25];
