@@ -1141,4 +1141,16 @@ Bitwa trwa dalej, a rywal nie czeka.|The battle goes on and your rival won't wai
 Walczę dalej|Keep fighting|Kjemp videre|Kovoju toliau
 Poddaję się|I give up|Jeg gir opp|Pasiduodu
 Znajomi: wyzwania i najazdy|Friends: challenges and raids|Venner: utfordringer og plyndringer|Draugai: iššūkiai ir antpuoliai
+Łódź z łupem|Loot boat|Byttebåten|Grobio laivas
+Nie zmieściło się, czeka na łodzi:|Didn't fit, waiting on the boat:|Fikk ikke plass, venter i båten:|Netilpo, laukia laive:
+Łódź pełna, przepadło:|Boat full, lost:|Båten er full, tapt:|Laivas pilnas, prarasta:
+To nie zmieściło się w magazynie i spichlerzu.|This didn't fit in the storehouse and granary.|Dette fikk ikke plass i lageret og kornlageret.|Tai netilpo sandėlyje ir klėtyje.
+Pusto. Gdy łup z najazdu albo wyprawy nie zmieści się w magazynie, poczeka tutaj.|Empty. When loot from a raid or quest doesn't fit in the storehouse, it will wait here.|Tomt. Når bytte fra en plyndring eller et oppdrag ikke får plass i lageret, venter det her.|Tuščia. Kai antpuolio ar žygio grobis netelpa sandėlyje, jis laukia čia.
+Na razie nie ma gdzie tego przenieść. Wydaj trochę surowców.|There's nowhere to move it yet. Spend some resources.|Det er ikke plass til det ennå. Bruk litt ressurser.|Kol kas nėra kur to perkelti. Išleisk šiek tiek išteklių.
+Rozładuj|Unload|Loss av|Iškrauti
+Magazyn jest pełny. Wydaj trochę surowców.|The storehouse is full. Spend some resources.|Lageret er fullt. Bruk litt ressurser.|Sandėlis pilnas. Išleisk šiek tiek išteklių.
+Łódź rozładowana|Boat unloaded|Båten er losset|Laivas iškrautas
+Miejsce na każdy surowiec: # → #|Space for each resource: # → #|Plass til hver ressurs: # → #|Vieta kiekvienam ištekliui: # → #
+Ulepsz łódź|Upgrade boat|Oppgrader båten|Tobulinti laivą
+Większa łódź nie zmieści się przy pomoście.|A bigger boat won't fit at the pier.|En større båt får ikke plass ved bryggen.|Didesnis laivas netilps prie prieplaukos.
 `.trim().split('\n').map(l=>l.split('|'));
