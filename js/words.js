@@ -1492,6 +1492,17 @@ Nie udało się wczytać zapisu|Could not load your save|Kunne ikke laste lagrin
 Twój postęp jest bezpieczny na koncie. Zamknij grę i otwórz ją jeszcze raz. Jeśli to nie pomoże, napisz do autora gry.|Your progress is safe on your account. Close the game and open it again. If that does not help, write to the author.|Fremgangen din er trygg på kontoen. Lukk spillet og åpne det igjen. Hjelper ikke det, skriv til forfatteren.|Tavo pažanga saugi paskyroje. Uždaryk žaidimą ir atidaryk iš naujo. Jei nepadeda, parašyk autoriui.
 Odśwież|Reload|Last inn på nytt|Atnaujinti
 Kontrola|Check|Kontroll|Patikra
+Polityka prywatności|Privacy policy|Personvern|Privatumo politika
+Usuń konto|Delete account|Slett konto|Ištrinti paskyrą
+Usunąć konto?|Delete your account?|Slette kontoen?|Ištrinti paskyrą?
+Zniknie osada, bohater, znajomi, wymiany i miejsce w rankingu.|Your village, hero, friends, trades and place in the ranking will be gone.|Bygda, helten, vennene, byttehandlene og plassen på rankingen forsvinner.|Dings kaimas, herojus, draugai, mainai ir vieta reitinge.
+Tego nie da się cofnąć.|This cannot be undone.|Dette kan ikke angres.|To atšaukti negalima.
+Wpisz hasło, żeby potwierdzić|Enter your password to confirm|Skriv passordet for å bekrefte|Įvesk slaptažodį, kad patvirtintum
+Usuń na zawsze|Delete forever|Slett for alltid|Ištrinti visam laikui
+Złe hasło.|Wrong password.|Feil passord.|Neteisingas slaptažodis.
+Konta autora nie da się usunąć z gry.|The author's account cannot be deleted from the game.|Forfatterens konto kan ikke slettes fra spillet.|Autoriaus paskyros žaidime ištrinti negalima.
+Konto usunięte. Dzięki za wspólne pływanie!|Account deleted. Thanks for sailing with us!|Kontoen er slettet. Takk for turen!|Paskyra ištrinta. Ačiū, kad plaukei kartu!
+Tego jeszcze nie da się zrobić w grze. Napisz na game@fjordkings.com.|This is not available in the game yet. Write to game@fjordkings.com.|Dette går ikke i spillet ennå. Skriv til game@fjordkings.com.|Žaidime to dar padaryti negalima. Rašyk game@fjordkings.com.
 Zbierz dziesięć dymków z surowcami|Collect ten resource bubbles|Samle ti ressursbobler|Surink dešimt išteklių burbulų
 Ukończ pięć wypraw|Finish five quests|Fullfør fem ferder|Užbaik penkis žygius
 Ustaw trzy wieże w obronie osady|Place three towers in your village defence|Sett ut tre tårn i forsvaret av bygda|Pastatyk tris bokštus kaimo gynyboje
