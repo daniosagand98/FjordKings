@@ -1546,4 +1546,6 @@ Wybierz „Informacje o aplikacji”, potem Powiadomienia.|Choose “App info”
 Włącz powiadomienia i wróć do gry.|Turn notifications on and come back to the game.|Slå på varsler og gå tilbake til spillet.|Įjunk pranešimus ir grįžk į žaidimą.
 Kliknij ikonę obok adresu strony, na górze przeglądarki.|Click the icon next to the site address at the top of your browser.|Klikk på ikonet ved siden av nettadressen øverst i nettleseren.|Spustelėk piktogramą šalia svetainės adreso naršyklės viršuje.
 Zezwól na powiadomienia i odśwież stronę.|Allow notifications and reload the page.|Tillat varsler og last inn siden på nytt.|Leisk pranešimus ir atnaujink puslapį.
+Przyjęte! Zaraz start.|Accepted! Starting soon.|Godtatt! Starter snart.|Priimta! Tuoj startas.
+Rywal zniknął. Spróbujcie jeszcze raz.|Your rival disappeared. Try again.|Motstanderen forsvant. Prøv igjen.|Varžovas dingo. Pabandykite dar kartą.
 `.trim().split('\n').map(l=>l.split('|'));
