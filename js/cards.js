@@ -55,7 +55,27 @@ const F=[ // jarlowie do pokonania
  {skin:'#f0c09c',fem:1,hairS:'long',hair:'#20202a',braids:1,helm:'open',mail:1,cloth:'#2c3c4c',mouth:'flat',angry:.8,lid:.4},
  {skin:'#dc9c74',beard:.8,beardC:'#3a2a22',braidB:2,helm:'horn',cloth:'#3c5a6a',fur:'#5a4030',cross:1,brow:1.300,mouth:'smile'},
  {skin:'#eab38c',fem:1,hairS:'long',hair:'#e0b95c',braids:1,helm:'horn',mail:1,cloth:'#5c2a24',fur:'#c8bca4',mouth:'roar',angry:1.500},
- {skin:'#e6a67c',beard:1.150,beardC:'#e9e4d8',braidB:1,crown:1,hairS:'long',hair:'#e9e4d8',cloth:'#7a1f1c',fur:'#f2ead8',mouth:'flat',angry:1.200,nose:1.200}];
+ {skin:'#e6a67c',beard:1.150,beardC:'#e9e4d8',braidB:1,crown:1,hairS:'long',hair:'#e9e4d8',cloth:'#7a1f1c',fur:'#f2ead8',mouth:'flat',angry:1.200,nose:1.200},
+ {skin:'#e4a47c',beard:.5,beardC:'#a8552a',hairS:'short',hair:'#a8552a',helm:'hood',helmC:'#3f6a6e',cloth:'#2f5560',look:-1,brow:1.400,mouth:'smile'},
+ {skin:'#efb48e',fem:1,hairS:'bun',hair:'#8a5a2a',cloth:'#a8552f',fur:'#efe2c4',mouth:'smile',angry:.7,lid:.3,nose:1.100},
+ {skin:'#e39a78',beard:.9,beardC:'#6a2f1a',braidB:1,helm:'open',cloth:'#74502a',fur:'#3f2a1c',mouth:'roar',angry:1.400,nose:1.400},
+ {skin:'#f3c4a2',fem:1,hairS:'wild',hair:'#d98a3a',cloth:'#5a7a5a',fur:'#e8c89a',mouth:'smile',eye:1.200,brow:.8,iris:'#6a9a3a'},
+ {skin:'#e8aa82',beard:.6,beardC:'#e2b45a',hairS:'long',hair:'#e2b45a',helm:'wing',cloth:'#2f5f8c',brow:1.600,mouth:'smile',look:1},
+ {skin:'#e9c0a8',fem:1,hairS:'long',hair:'#5a5f6a',cloth:'#56667c',fur:'#8f9aa8',mouth:'sad',lid:.65,brow:1.200},
+ {skin:'#edb690',beard:.25,beardC:'#9a7a3a',hairS:'wild',hair:'#9a7a3a',cloth:'#5c8a3a',w:.82,eye:1.200,nose:.8,brow:1.100,mouth:'smile'},
+ {skin:'#efa58c',fem:1,hairS:'bun',hair:'#c8502a',helm:'open',cloth:'#4a5c94',fur:'#e8e2d4',mouth:'roar',lid:.8,nose:1.600},
+ {skin:'#dba077',beard:.65,beardC:'#2c2220',hairS:'short',hair:'#2c2220',helm:'horn',mail:1,cloth:'#8a3a2a',cross:1,mouth:'smile'},
+ {skin:'#e8b093',fem:1,hairS:'bun',hair:'#a8a4a0',glass:1,mail:1,cloth:'#6a2c4c',fur:'#d8c8b8',mouth:'flat',angry:1.700,nose:1.250},
+ {skin:'#a8745a',beard:.85,beardC:'#17151a',hairS:'wild',hair:'#17151a',cloth:'#2c2a30',fur:'#1f1c22',mouth:'smile',eye:1.150,brow:.6},
+ {skin:'#e6d2d0',fem:1,hairS:'long',hair:'#dfeaf6',browC:'#a8b8cc',braids:1,crown:1,cloth:'#3f7aa8',fur:'#f4faff',iris:'#4ab0e8',mouth:'flat',lid:.5},
+ {skin:'#e2a27a',beard:.7,beardC:'#b8863a',braidB:2,helm:'wing',helmM:'brass',cloth:'#7a5a1f',fur:'#5a3f22',look:-1,mouth:'smile',brow:1.200},
+ {skin:'#eab292',fem:1,hairS:'short',hair:'#7a1f2a',fringe:1,cloth:'#3a3a5c',mail:1,mouth:'sing',angry:1.100,lid:.35},
+ {skin:'#d8935f',beard:1,beardC:'#8a4a1f',helm:'horn',helmM:'brass',bare:1,w:1.250,mouth:'smile',nose:1.300},
+ {skin:'#dcb8a4',fem:1,hairS:'wild',hair:'#2a2a3c',helm:'hood',helmC:'#2f2c48',cloth:'#262a44',fur:'#1c1f30',mouth:'flat',lid:.55,iris:'#c89a2a'},
+ {skin:'#dd9f78',beard:.75,beardC:'#c43a1c',braidB:1,hairS:'long',hair:'#c43a1c',helm:'horn',cloth:'#1f5a44',fur:'#8a2a18',mouth:'roar',lid:.82},
+ {skin:'#f0b896',fem:1,hairS:'wild',hair:'#e8d27a',helm:'wing',mail:1,cloth:'#24526e',fur:'#cfe0ea',mouth:'roar',angry:1.300,eye:1.100},
+ {skin:'#cf9068',beard:1.050,beardC:'#5c5a5e',braidB:2,helm:'horn',mail:1,cloth:'#4a1f24',fur:'#2e2a2c',mouth:'roar',angry:1.700},
+ {skin:'#e2aa86',beard:1.300,beardC:'#f4f2ee',braidB:2,crown:1,hairS:'long',hair:'#f4f2ee',mail:1,cloth:'#3a2468',fur:'#f0d890',mouth:'flat',angry:1.300,nose:1.250,iris:'#e8a81c',w:1.100}];
 const VIEW={y:-.42,d:5.9,rx:.02};
 const GZ_='#e0ac4a',puffs=(k,n,x,y,z,r0,r1,c,sp=1)=>{for(let i=0;i<n;i++)k.ball('skin',rr(r0,r1),x+rr(-sp,sp),y+rr(-.25,.25),z+rr(-.2,.2),X(c,{d:3}))};
 const ART={
@@ -88,7 +108,7 @@ const ART={
    k.push(-.7,-.93,1.150,.5,1,.35,.3).box('gloss',.3,.3,.3,0,0,0,0,0,0,X('#f3e6c6'));for(const[x,y]of[[-.07,.07],[.07,-.07],[0,0]])k.ball('coal',.028,x,y,.152,{...E,sq:[1,1,.4],d:1});for(const[x,z]of[[-.07,.07],[.07,-.07]])k.ball('coal',.028,x,.152,z,{...E,sq:[1,.4,1],d:1});k.pop()};guy(k,o,0,0,0,-.12,1,.2,-.06)}},
  giver:{cut:1,v:{y:-.42,d:5.900},m(k){ART.helga.m(k)}}
 };
-F.forEach((o,i)=>ART['jarl'+i]={bg:[['#ffd58a','#7a5a2c'],['#f3b49a','#7a2c22'],['#c8dc9a','#3f5a38'],['#c3ccd6','#3d4656'],['#e8a6b4','#5a2440'],['#e9d08a','#5a4470'],['#a9c4d8','#26384a'],['#9ed0d0','#2a4a50'],['#ffcf8a','#6a2c1c'],['#ffdf9a','#5e1814']][i],v:{y:-.28,d:5.200},m(k){guy(k,o,0,0,0,i%2?.22:-.22,1,i%2?-.05:.05)}});
+F.forEach((o,i)=>ART['jarl'+i]={bg:[['#ffd58a','#7a5a2c'],['#f3b49a','#7a2c22'],['#c8dc9a','#3f5a38'],['#c3ccd6','#3d4656'],['#e8a6b4','#5a2440'],['#e9d08a','#5a4470'],['#a9c4d8','#26384a'],['#9ed0d0','#2a4a50'],['#ffcf8a','#6a2c1c'],['#ffdf9a','#5e1814'],['#a8dccf','#24504e'],['#ffcf9c','#7a3c1c'],['#f0c46a','#6a4214'],['#cfe6a8','#48622c'],['#bfe0ff','#2c4c80'],['#c4cede','#3c465c'],['#d4f09a','#3f6a24'],['#d0cdf4','#403a7a'],['#f2b49c','#6e2a1e'],['#f0b0cc','#6a2048'],['#c8b8a4','#2e2620'],['#c4f0ff','#22608a'],['#ffe39a','#7a5410'],['#e8b8c0','#5a1c34'],['#ffc08a','#7c3a12'],['#b4b0dc','#26224c'],['#a8e4b4','#1c5a3a'],['#9cd8f0','#1c3c68'],['#e09a8c','#4a1218'],['#ffe9a0','#4a2a80']][i],v:{y:-.28,d:5.200},m(k){guy(k,o,0,0,0,i%2?.22:-.22,1,i%2?-.05:.05)}});
 /* ---------- PRZEDMIOTY: modele. Kolejność w każdej grupie = kolejność nazw w SLOT (index.html) ---------- */
 const TR=['#8f7f70','#dfe6ec','#8fc0ff','#ffcf5e'],GEM=['#8d8f92','#58c873','#4a9dff','#ff9a1e'],trim=r=>r>2?'brass':'steel',tc=r=>r>2?'#ffffff':TR[r],bcl=r=>r>2?'#ffc23c':TR[r];
 const cord=(k,y=.95)=>{for(const e of[-1,1])k.lock('timber',[e*.06,.1,0],[e*.75,.35,0],[e*.42,y,-.1],.035,.035,{...E,t:1.6,n:9})};

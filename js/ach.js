@@ -8,7 +8,7 @@ const LIST=[
  {k:'win',g:'bit',a:'berserk',n:'Postrach fiordu',d:'Wygrywaj bitwy z jarlami.',t:[1,100,400],v:c('win')},
  {k:'raid',g:'bit',a:'taran',n:'Gość bez zapowiedzi',d:'Wygrywaj bez wysyłania zwiadu.',t:[5,40,150],v:c('raid')},
  {k:'duel',g:'bit',a:'tarcze',n:'Kamień na kamieniu',d:'Wygrywaj, burząc wszystkie wrogie budynki.',t:[3,30,120],v:c('duel')},
- {k:'jarl',g:'bit',a:'jarl9',n:'Kolekcjoner jarlów',d:'Pokonuj kolejnych jarlów.',t:[3,15,35],v:s=>s.foe},
+ {k:'jarl',g:'bit',a:'jarl9',n:'Kolekcjoner jarlów',d:'Pokonuj kolejnych jarlów.',t:[3,15,30],v:s=>s.foe},
  {k:'tr',g:'bit',a:'it:helm:0:3',n:'Półka na trofea',d:'Miej jak najwięcej trofeów naraz.',t:[200,800,2000],v:c('tr')},
  {k:'fast',g:'bit',a:'wilki',n:'Zdążyć przed obiadem',d:'Wygrywaj w najwyżej 75 sekund.',t:[1,40,150],v:c('fast')},
  {k:'str',g:'bit',a:'troll',n:'Nie do zatrzymania',d:'Wygrywaj bitwy jedną po drugiej.',t:[3,8,15],v:c('best')},

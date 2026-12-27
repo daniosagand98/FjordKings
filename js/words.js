@@ -1372,4 +1372,47 @@ z daleka|from afar|på avstand|iš toli
 Życie wojowników|Warriors' health|Krigernes helse|Karių gyvybės
 Rozpalamy ogniska...|Lighting the fires...|Vi tenner bål...|Kūrename laužus...
 Czas w grze|Time played|Spilletid|Laikas žaidime
+Haakon Bez Mapy|Haakon No-Map|Håkon Uten Kart|Hokonas Be Žemėlapio
+Fiord był w lewo. Albo w drugie lewo.|The fjord was on the left. Or the other left.|Fjorden var til venstre. Eller det andre venstre.|Fjordas buvo kairėje. Arba kitoje kairėje.
+Sigrun Żelazna Chochla|Sigrun Iron-Ladle|Sigrun Jernøse|Sigruna Geležinis Samtis
+Dokładka jest obowiązkowa.|Seconds are mandatory.|Påfyll er obligatorisk.|Antra porcija privaloma.
+Torgeir Suchy Kufel|Torgeir Dry-Tankard|Torgeir Tørr Kanne|Torgeiras Sausas Bokalas
+Kto wypił mój miód?!|Who drank my mead?!|Hvem drakk mjøden min?!|Kas išgėrė mano midų?!
+Inga od Siedmiu Kotów|Inga of the Seven Cats|Inga med De Syv Kattene|Inga su Septyniais Katinais
+Nie ruszaj tarczy, kot na niej śpi.|Leave the shield, the cat is asleep on it.|Ikke rør skjoldet, katten sover på det.|Neliesk skydo, ant jo miega katinas.
+Leif Prawie Odkrywca|Leif the Almost-Explorer|Leif Nesten-Oppdager|Leifas Beveik Atradėjas
+Odkryłem wyspę. Ktoś już na niej mieszkał.|I discovered an island. Someone already lived there.|Jeg oppdaget en øy. Noen bodde der allerede.|Atradau salą. Ten jau kažkas gyveno.
+Frida Mokry Koc|Frida Wet-Blanket|Frida Vått Teppe|Frida Šlapia Antklodė
+Nie uda ci się. Mnie też się nie udało.|You won't make it. Neither did I.|Du klarer det ikke. Det gjorde ikke jeg heller.|Tau nepavyks. Man irgi nepavyko.
+Gunnar Szczypiorek|Gunnar the Chive|Gunnar Gressløk|Gunaras Laiškinis Česnakas
+Jestem chudy, ale za to szybki.|I'm skinny, but at least I'm quick.|Jeg er tynn, men rask.|Aš liesas, bet užtat greitas.
+Hilda Grzmiący Kichacz|Hilda Thunder-Sneeze|Hilda Tordennys|Hilda Griausmingas Čiaudulys
+A... a... apsik! Brama znowu leży.|Ah... ah... achoo! There goes the gate again.|A... a... atsjo! Der falt porten igjen.|A... a... apči! Vartai vėl guli.
+Eryk Pół Tarczy|Erik Half-Shield|Eirik Halvt Skjold|Erikas Pusė Skydo
+Drugą połowę oddam w piątek.|You'll get the other half on Friday.|Du får den andre halvparten på fredag.|Kitą pusę grąžinsiu penktadienį.
+Brunhilda Zła Teściowa|Brunhilda the Mother-in-Law|Brynhild Sinte Svigermor|Brunhilda Pikta Uošvė
+A gdzie czapka? Zimno jest!|Where is your hat? It's cold!|Hvor er lua di? Det er kaldt!|O kur kepurė? Juk šalta!
+Halfdan Cały w Smole|Halfdan All-Tarred|Halvdan Full av Tjære|Halfdanas Visas Dervuotas
+Nie siadaj, świeżo smołowane.|Don't sit down, fresh tar.|Ikke sett deg, nytjæret.|Nesėsk, ką tik ištepta derva.
+Solveig Sopel|Solveig the Icicle|Solveig Istapp|Solveiga Varveklis
+Zimno? To dopiero przedpokój.|Cold? This is only the hallway.|Kaldt? Dette er bare gangen.|Šalta? Čia dar tik prieškambaris.
+Rurik Kolekcjoner Hełmów|Rurik the Helmet Collector|Rurik Hjelmsamleren|Rurikas Šalmų Kolekcininkas
+Twój ma ładne rogi. Zapakować?|Yours has nice horns. Shall I wrap it?|Din har fine horn. Skal jeg pakke den inn?|Tavo gražūs ragai. Suvynioti?
+Asa Ostatnie Słowo|Asa Last-Word|Åsa Siste Ord|Osa Paskutinis Žodis
+I jeszcze jedno...|And one more thing...|Og én ting til...|Ir dar vienas dalykas...
+Magnus Brzuch z Brązu|Magnus Bronze-Belly|Magnus Bronsemage|Magnusas Bronzinis Pilvas
+Topór? Nawet nie poczułem.|An axe? I didn't even feel it.|En øks? Merket den ikke engang.|Kirvis? Nė nepajutau.
+Yrsa Krucza Ciotka|Yrsa the Raven Aunt|Yrsa Ravnetante|Irsa Varnų Teta
+Kruki już mi wszystko powiedziały.|The ravens have told me everything already.|Ravnene har alt fortalt meg alt.|Varnai man jau viską papasakojo.
+Sigvard Ziewający Smok|Sigvard the Yawning Dragon|Sigvard Gjespende Drage|Sigvardas Žiovaujantis Drakonas
+Zaraz zionę. Tylko ziewnę.|I'll breathe fire. Right after this yawn.|Jeg skal spy ild. Må bare gjespe først.|Tuoj spjausiu ugnimi. Tik nusižiovausiu.
+Dagny Burza w Kuflu|Dagny Storm-in-a-Tankard|Dagny Storm i et Krus|Dagnė Audra Bokale
+Kufel mały, ale fale duże.|Small tankard, big waves.|Lite krus, store bølger.|Bokalas mažas, bet bangos didelės.
+Starkad Trzy Topory|Starkad Three-Axes|Starkad Tre Økser|Starkadas Trys Kirviai
+Ręce mam dwie. Trzeci topór jest na szczęście.|I have two hands. The third axe is for luck.|Jeg har to hender. Den tredje øksa er for hell.|Rankas turiu dvi. Trečias kirvis – laimei.
+Arcyjarl Odyn z Sąsiedztwa|Archjarl Odin from Next Door|Erkejarl Odin fra Nabolaget|Vyriausiasis jarlas Odinas iš Kaimynystės
+Nie ten Odyn. Ale też mam na ciebie oko.|Not that Odin. But I've got my eye on you too.|Ikke den Odin. Men jeg har et øye på deg også.|Ne tas Odinas. Bet irgi turiu tave akyje.
+Pokonaj dziesięciu jarlów|Defeat ten jarls|Beseir ti jarler|Nugalėk dešimt jarlų
+Pokonaj dwudziestu jarlów|Defeat twenty jarls|Beseir tjue jarler|Nugalėk dvidešimt jarlų
+Pokonaj wszystkich trzydziestu jarlów|Defeat all thirty jarls|Beseir alle tretti jarlene|Nugalėk visus trisdešimt jarlų
 `.trim().split('\n').map(l=>l.split('|'));
