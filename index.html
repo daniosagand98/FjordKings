@@ -110,7 +110,7 @@ nav button{border:0;border-radius:0;box-shadow:none;background:none;padding:6px 
 nav button.on{background:linear-gradient(#5a4322,#33260f);color:#ffe4ae;box-shadow:inset 0 2px 0 var(--gold)}nav button:active{transform:none}nav .dot::after{content:"";position:absolute;right:22%;top:5px;width:12px;height:12px;border-radius:50%;background:var(--red);border:2px solid #ffd9a0}
 footer{position:relative;z-index:2;background:var(--ink);color:var(--dim);text-align:center;font-size:13px;padding:2px}</style>
 <nav id="nav"></nav>
-<footer>FjordKings · wersja 0.37.0 · 27.12.2026</footer>
+<footer>FjordKings · wersja 0.37.1 · 27.12.2026</footer>
 <style>#fight{position:absolute;inset:0;z-index:5;background:#2c7a4b;display:none;flex-direction:column}#fight.on{display:flex}
 #fh{display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--ink);color:#fff;padding:6px 10px}#fh button{min-height:40px;padding:2px 10px;font-size:14px;box-shadow:none}
 #clock{font:800 23px 'Alegreya Sans',sans-serif}#clock.hot{color:var(--gold)}
@@ -266,9 +266,9 @@ window.LDR=(()=>{const T={pl:['Wczytuję grę','Słaby internet. Jeszcze chwila.
   if('serviceWorker'in navigator&&!window.claude?.use&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(()=>navigator.serviceWorker.ready).then(r=>setTimeout(()=>r.active?.postMessage('zapas'),5e3)).catch(()=>{})}}})();
 </script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
-<script src="js/audio.js?v=0.37.0"></script><script src="js/konfig.js?v=0.37.0"></script><script src="js/konto.js?v=0.37.0"></script><script src="js/kit.js?v=0.37.0"></script><script src="js/buildings.js?v=0.37.0"></script><script src="js/fjord.js?v=0.37.0"></script>
-<script src="js/words.js?v=0.37.0"></script><script src="js/lang.js?v=0.37.0"></script><script src="js/data.js?v=0.37.0"></script><script src="js/world.js?v=0.37.0"></script><script src="js/ach.js?v=0.37.0"></script><script src="js/raidsim.js?v=0.37.0"></script><script src="js/raid.js?v=0.37.0"></script><script src="js/cards.js?v=0.37.0"></script>
-<script src="js/kosci.js?v=0.37.0"></script>
+<script src="js/audio.js?v=0.37.1"></script><script src="js/konfig.js?v=0.37.1"></script><script src="js/konto.js?v=0.37.1"></script><script src="js/kit.js?v=0.37.1"></script><script src="js/buildings.js?v=0.37.1"></script><script src="js/fjord.js?v=0.37.1"></script>
+<script src="js/words.js?v=0.37.1"></script><script src="js/lang.js?v=0.37.1"></script><script src="js/data.js?v=0.37.1"></script><script src="js/world.js?v=0.37.1"></script><script src="js/ach.js?v=0.37.1"></script><script src="js/raidsim.js?v=0.37.1"></script><script src="js/raid.js?v=0.37.1"></script><script src="js/cards.js?v=0.37.1"></script>
+<script src="js/kosci.js?v=0.37.1"></script>
 <script>LDR.done();
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],R=Math.random,pick=a=>a[R()*a.length|0],cl=(v,a,b)=>Math.max(a,Math.min(b,v)),now=()=>Date.now();
@@ -516,7 +516,7 @@ function found(it){const o=S.eq[it.t],full=bagF(),end=()=>{S.fnd=S.fnd.filter(x=
  $('#se').onclick=()=>{meltI(it);end()};$('#bg').onclick=()=>{if(full){close();hed=false;go('hero');$('#bag')?.scrollIntoView({block:'center'});return}S.bag.push(it);end()};$('#we').onclick=()=>{if(low(it))return lowT(it);if(o)full?meltI(o):S.bag.push(o);S.eq[it.t]=it;sfx('zaloz');end()}}
 /* zamiana miejscami: nowy na bohatera, stary na jego miejsce w plecaku */
 function wear(j){const n=S.bag[j];if(!n)return;if(low(n))return lowT(n),0;const o=S.eq[n.t];if(o)S.bag[j]=o;else S.bag.splice(j,1);S.eq[n.t]=n;sfx('zaloz');draw();return 1}
-function bagI(j){const i=S.bag[j];if(!i)return;const o=S.eq[i.t];modal(`<div class="row" style="margin:0 0 8px;align-items:flex-start"><h2 class="grow">Plecak</h2><button class="plain x" id="sx" aria-label="Zamknij">✕</button></div>${itH(i)}<p style="margin:12px 0 6px"><b>Teraz nosisz:</b></p>${itH(o)}<div class="row"><button class="plain" id="ml">Przetop, +${melt(i)} żelaza</button>${wearB(i)}</div>`);arts($('#box'));$('#sx').onclick=close;$('#ml').onclick=()=>{S.bag.splice(j,1);meltI(i);close();draw()};$('#we').onclick=()=>{if(wear(j))close()}}
+function bagI(j){const i=S.bag[j];if(!i)return;const o=S.eq[i.t];modal(`<div class="row" style="margin:0 0 8px;align-items:flex-start"><h2 class="grow">Plecak</h2><button class="plain x" id="sx" aria-label="Zamknij">✕</button></div>${itH(i)}<p style="margin:12px 0 6px"><b>Teraz nosisz:</b></p>${itH(o)}<div class="row"><button class="plain" id="mlt">Przetop, +${melt(i)} żelaza</button>${wearB(i)}</div>`);arts($('#box'));$('#sx').onclick=close;$('#mlt').onclick=()=>{S.bag.splice(j,1);meltI(i);close();draw()};$('#we').onclick=()=>{if(wear(j))close()}}
 const bagH=()=>{const n=HB.bagN(S.lv),L=S.bag;return`<div class="card" id="bag"><div class="row" style="margin:0"><b class="grow">Plecak</b><b data-nt>${L.length} / ${n}</b></div>${S.fnd.length?`<button class="go" id="fnd">Czeka znalezisko: ${S.fnd.length}</button>`:''}<div class="bgr">${Array.from({length:Math.max(8,L.length)},(_,j)=>{const i=L[j];return i?`<button class="es r${i.r} ${low(i)?'low':''}" data-bi="${j}" aria-label="${i.n}"><canvas data-art="${itK(i)}"></canvas><b>+${i.v}</b>${low(i)?`<em>poz. ${i.l}</em>`:''}</button>`:j<n?'<div class="es none"></div>':`<div class="es none lk"><span>poz. ${HB.BGL[j]}</span></div>`}).join('')}</div>${L.length>n?'<p><small>Plecak jest przeładowany. Przetop coś, żeby zmieścić nowe rzeczy.</small></p>':n<8?'<p><small>Wyższy poziom bohatera to więcej miejsca.</small></p>':''}</div>`};
 
 /* ---------- BOHATER ---------- */
