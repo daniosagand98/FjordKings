@@ -25,7 +25,7 @@ const LIST=[
  {k:'suma',g:'osa',a:'wychodek',n:'Wieczny plac budowy',d:'Zbieraj poziomy wszystkich budynków razem.',t:[40,150,240],v:s=>B(s).reduce((a,b)=>a+b,0)},
  {k:'bub',g:'osa',a:'sledzie',n:'Szybkie palce',d:'Zbieraj dymki z surowcami nad budynkami.',t:[10,300,1000],v:c('bub')},
  {k:'tar',g:'osa',a:'ciotka',n:'Handlarz na pół etatu',d:'Wymieniaj surowce na placu targowym.',t:[1,30,150],v:c('tar')},
- {k:'goal',g:'osa',a:'giver',n:'Pupilek Helgi',d:'Spełniaj prośby Babci Helgi.',t:[3,6,9],v:s=>s.goal},
+ {k:'goal',g:'osa',a:'giver',n:'Pupilek Helgi',d:'Spełniaj prośby Babci Helgi.',t:[3,7,40],v:s=>s.goal},
  {k:'dni',g:'osa',a:'miod',n:'Stały bywalec',d:'Zaglądaj do osady w różne dni.',t:[5,30,90],v:c('dni')},
  {k:'lv',g:'boh',a:'nav:hero',n:'Coraz mądrzejsza broda',d:'Zdobywaj poziomy bohatera.',t:[10,35,80],v:s=>s.lv},
  {k:'q',g:'boh',a:'nav:wyprawy',n:'Zawsze w drodze',d:'Kończ wyprawy sukcesem.',t:[5,150,600],v:c('q')},

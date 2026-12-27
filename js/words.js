@@ -1492,4 +1492,47 @@ Nie udało się wczytać zapisu|Could not load your save|Kunne ikke laste lagrin
 Twój postęp jest bezpieczny na koncie. Zamknij grę i otwórz ją jeszcze raz. Jeśli to nie pomoże, napisz do autora gry.|Your progress is safe on your account. Close the game and open it again. If that does not help, write to the author.|Fremgangen din er trygg på kontoen. Lukk spillet og åpne det igjen. Hjelper ikke det, skriv til forfatteren.|Tavo pažanga saugi paskyroje. Uždaryk žaidimą ir atidaryk iš naujo. Jei nepadeda, parašyk autoriui.
 Odśwież|Reload|Last inn på nytt|Atnaujinti
 Kontrola|Check|Kontroll|Patikra
+Zbierz dziesięć dymków z surowcami|Collect ten resource bubbles|Samle ti ressursbobler|Surink dešimt išteklių burbulų
+Ukończ pięć wypraw|Finish five quests|Fullfør fem ferder|Užbaik penkis žygius
+Ustaw trzy wieże w obronie osady|Place three towers in your village defence|Sett ut tre tårn i forsvaret av bygda|Pastatyk tris bokštus kaimo gynyboje
+Rozbuduj magazyn do poziomu #|Upgrade the storehouse to level #|Bygg ut lageret til nivå #|Patobulink sandėlį iki # lygio
+Wymień surowce na placu targowym|Trade resources at the market square|Bytt ressurser på markedsplassen|Iškeisk išteklius turgaus aikštėje
+Wydaj pięć punktów w drzewku talentów|Spend five points in the talent tree|Bruk fem poeng i talenttreet|Panaudok penkis taškus talentų medyje
+Pokonaj pięciu jarlów|Defeat five jarls|Beseir fem jarler|Nugalėk penkis jarlus
+Przetop trzy przedmioty|Melt three items|Smelt om tre gjenstander|Perlydyk tris daiktus
+Rozbuduj łódź do poziomu #|Upgrade the boat to level #|Bygg ut båten til nivå #|Patobulink laivą iki # lygio
+Awansuj bohatera na poziom #|Bring your hero to level #|Få helten opp på nivå #|Pakelk herojų iki # lygio
+Załóż coś na każde miejsce ekwipunku|Fill every equipment slot|Fyll alle utstyrsplassene|Užpildyk visas įrangos vietas
+Ukończ dwadzieścia wypraw|Finish twenty quests|Fullfør tjue ferder|Užbaik dvidešimt žygių
+Rozbuduj karczmę do poziomu #|Upgrade the tavern to level #|Bygg ut vertshuset til nivå #|Patobulink smuklę iki # lygio
+Wygraj trzy bitwy z rzędu|Win three battles in a row|Vinn tre slag på rad|Laimėk tris mūšius iš eilės
+Zdobądź # trofeów|Reach # trophies|Nå # trofeer|Surink # trofėjų
+Ulepsz dowolną kartę do poziomu #|Upgrade any card to level #|Oppgrader et valgfritt kort til nivå #|Patobulink bet kurią kortą iki # lygio
+Wygraj bitwę bez zagrania zaklęcia|Win a battle without playing a spell|Vinn et slag uten å spille trylleformler|Laimėk mūšį nepanaudojęs burtų
+Zburz sto wrogich budynków|Destroy a hundred enemy buildings|Riv hundre fiendebygninger|Sugriauk šimtą priešo pastatų
+Rozbuduj kuźnię do poziomu #|Upgrade the forge to level #|Bygg ut smia til nivå #|Patobulink kalvę iki # lygio
+Zajrzyj do osady w dziesięć różnych dni|Visit your village on ten different days|Besøk bygda på ti forskjellige dager|Aplankyk kaimą dešimt skirtingų dienų
+Ulepsz dziesięć kart do poziomu #|Upgrade ten cards to level #|Oppgrader ti kort til nivå #|Patobulink dešimt kortų iki # lygio
+Wygraj pięćdziesiąt bitew|Win fifty battles|Vinn femti slag|Laimėk penkiasdešimt mūšių
+Pokonaj piętnastu jarlów|Defeat fifteen jarls|Beseir femten jarler|Nugalėk penkiolika jarlų
+Ukończ sto wypraw|Finish a hundred quests|Fullfør hundre ferder|Užbaik šimtą žygių
+Rozbuduj wszystkie budynki do poziomu #|Upgrade every building to level #|Bygg ut alle bygninger til nivå #|Patobulink visus pastatus iki # lygio
+Wygraj dwieście bitew|Win two hundred battles|Vinn to hundre slag|Laimėk du šimtus mūšių
+Następny za|Next one in|Neste om|Kitas po
+Pełna beczka za|Full barrel in|Full tønne om|Pilna statinė po
+Beczka jest pełna.|The barrel is full.|Tønna er full.|Statinė pilna.
+Nie przegap niczego!|Don't miss a thing!|Ikke gå glipp av noe!|Nieko nepraleisk!
+Damy znać, gdy skończy się budowa, bohater wróci z wyprawy albo beczka miodu będzie pełna.|We'll let you know when a building is finished, your hero is back from a quest or the mead barrel is full.|Vi sier fra når et bygg er ferdig, helten er tilbake fra ferden eller mjødtønna er full.|Pranešime, kai baigsis statyba, herojus grįš iš žygio arba midaus statinė bus pilna.
+Dotknij „Włącz powiadomienia”.|Tap “Turn on notifications”.|Trykk på «Slå på varsler».|Paliesk „Įjungti pranešimus“.
+Gdy telefon zapyta o zgodę, wybierz „Pozwól”.|When your phone asks, choose “Allow”.|Når telefonen spør, velg «Tillat».|Kai telefonas paklaus, pasirink „Leisti“.
+Zmienisz to później w Ustawieniach, w dziale Powiadomienia.|You can change this later in Settings, under Notifications.|Du kan endre dette senere i Innstillinger, under Varsler.|Vėliau tai pakeisi Nustatymuose, skiltyje „Pranešimai“.
+Powiadomienia włączone|Notifications are on|Varsler er på|Pranešimai įjungti
+Otwórz Ustawienia telefonu.|Open your phone's Settings.|Åpne Innstillinger på telefonen.|Atidaryk telefono Nustatymus.
+Wejdź w Powiadomienia i znajdź FjordKings.|Go to Notifications and find FjordKings.|Gå til Varslinger og finn FjordKings.|Eik į Pranešimai ir surask „FjordKings“.
+Włącz „Pozwalaj na powiadomienia”.|Turn on “Allow Notifications”.|Slå på «Tillat varslinger».|Įjunk „Leisti pranešimus“.
+Przytrzymaj ikonę gry na ekranie telefonu.|Press and hold the game icon on your phone screen.|Hold inne spillikonet på telefonskjermen.|Palaikyk nuspaudęs žaidimo piktogramą telefono ekrane.
+Wybierz „Informacje o aplikacji”, potem Powiadomienia.|Choose “App info”, then Notifications.|Velg «Appinfo», så Varsler.|Pasirink „Programos informacija“, tada Pranešimai.
+Włącz powiadomienia i wróć do gry.|Turn notifications on and come back to the game.|Slå på varsler og gå tilbake til spillet.|Įjunk pranešimus ir grįžk į žaidimą.
+Kliknij ikonę obok adresu strony, na górze przeglądarki.|Click the icon next to the site address at the top of your browser.|Klikk på ikonet ved siden av nettadressen øverst i nettleseren.|Spustelėk piktogramą šalia svetainės adreso naršyklės viršuje.
+Zezwól na powiadomienia i odśwież stronę.|Allow notifications and reload the page.|Tillat varsler og last inn siden på nytt.|Leisk pranešimus ir atnaujink puslapį.
 `.trim().split('\n').map(l=>l.split('|'));
