@@ -65,6 +65,7 @@ begin
     when 'zap' then case j when 'en' then 'New friend request' when 'no' then 'Ny venneforespørsel' when 'lt' then 'Kvietimas draugauti' else 'Zaproszenie do znajomych' end
     when 'wys' then case j when 'en' then 'Race challenge!' when 'no' then 'Utfordring til kappløp!' when 'lt' then 'Iššūkis lenktynėms!' else 'Wyzwanie na wyścig!' end
     when 'naj' then case j when 'en' then 'Your village was raided' when 'no' then 'Landsbyen din ble plyndret' when 'lt' then 'Tavo kaimas užpultas' else 'Najazd na twoją osadę' end
+    when 'los' then case j when 'en' then 'Your village was attacked!' when 'no' then 'Landsbyen din ble angrepet!' when 'lt' then 'Tavo kaimas užpultas!' else 'Napad na twoją osadę!' end
     when 'wym' then case j when 'en' then 'Trade offer' when 'no' then 'Byttetilbud' when 'lt' then 'Mainų pasiūlymas' else 'Oferta wymiany' end
     when 'odp' then case j when 'en' then 'Answer to your offer' when 'no' then 'Svar på tilbudet ditt' when 'lt' then 'Atsakymas į tavo pasiūlymą' else 'Odpowiedź na twoją ofertę' end
     when 'wok' then case j when 'en' then 'Trade complete!' when 'no' then 'Byttet er i boks!' when 'lt' then 'Mainai pavyko!' else 'Wymiana udana!' end end;
@@ -72,6 +73,8 @@ begin
     when 'zap' then case j when 'en' then ' wants to be your friend.' when 'no' then ' vil bli venn med deg.' when 'lt' then ' nori draugauti.' else ' chce cię dodać do znajomych.' end
     when 'wys' then case j when 'en' then ' is waiting for 3 minutes.' when 'no' then ' venter i 3 minutter.' when 'lt' then ' laukia 3 minutes.' else ' czeka na ciebie 3 minuty.' end
     when 'naj' then case j when 'en' then ' destroyed ' when 'no' then ' ødela ' when 'lt' then ' sugriovė ' else ': zniszczenia ' end || p_dane || '%.'
+    when 'los' then case when p_dane = '1' then case j when 'en' then ' stole some of your resources.' when 'no' then ' stjal noen av ressursene dine.' when 'lt' then ' pavogė dalį tavo išteklių.' else ' kradnie ci część surowców.' end
+      else case j when 'en' then ' attacked, but your defence held.' when 'no' then ' angrep, men forsvaret ditt holdt.' when 'lt' then ' puolė, bet tavo gynyba atlaikė.' else ' atakuje, ale twoja obrona wytrzymała.' end end
     when 'wym' then case j when 'en' then ' wants to trade with you.' when 'no' then ' vil bytte med deg.' when 'lt' then ' nori su tavimi mainytis.' else ' chce się z tobą wymienić.' end
     when 'odp' then case j when 'en' then ' chose what to give you.' when 'no' then ' har valgt hva du får.' when 'lt' then ' pasirinko, ką tau duos.' else ': już wiadomo, co dostaniesz w zamian.' end
     when 'wok' then case j when 'en' then ' accepted the trade.' when 'no' then ' godtok byttet.' when 'lt' then ' patvirtino mainus.' else ' potwierdza wymianę.' end end;
@@ -148,8 +151,10 @@ begin
   -- czas w grze: liczy się przerwa między pulsami, ale tylko krótka, czyli gdy gra była cały czas otwarta
   update public.gracze set czas = czas + case when widziany > now() - interval '60 seconds' then extract(epoch from now() - widziany)::integer else 0 end, widziany = now() where id = u;
   return jsonb_build_object(
+    'teraz', extract(epoch from clock_timestamp()), -- wspólny zegar dnia i nocy
     'zap', (select count(*) from public.znajomi where b = u and not ok),
     'naj', (select count(*) from public.najazdy where kogo = u and not odczyt),
+    'los', (select count(*) from public.napady where kogo = u and stan = 'koniec' and not odczyt),
     -- wymiany: ile czeka na mój ruch i kiedy coś się ostatnio zmieniło
     'wym', (select count(*) from public.wymiany where (b = u and stan = 'czeka' or a = u and stan = 'odp') and tz > now() - interval '3 days'),
     'wt', (select extract(epoch from max(tz)) from public.wymiany where u in (a, b)),

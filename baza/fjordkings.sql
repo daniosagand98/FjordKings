@@ -61,7 +61,8 @@ create or replace function public.ustaw_nazwe (p_nazwa text) returns text langua
 declare n text := regexp_replace(btrim(coalesce(p_nazwa, '')), '\s+', ' ', 'g'); u uuid := auth.uid();
 begin
   if u is null then return 'zla'; end if;
-  if length(n) not between 3 and 24 or n ~ '[^[:alnum:] _.''-]' or n !~ '^[[:alnum:]]' then return 'zla'; end if;
+  -- 12 znaków mieści się w jednej linii rankingu (starsze, dłuższe nazwy gra każe zmienić)
+  if length(n) not between 3 and 12 or n ~ '[^[:alnum:] _.''-]' or n !~ '^[[:alnum:]]' then return 'zla'; end if;
   insert into public.gracze (id, nazwa) values (u, n) on conflict (id) do update set nazwa = excluded.nazwa;
   update public.zapisy set t = t where id = u;
   return 'ok';

@@ -7,7 +7,9 @@
  shadow=dot(wy,vec3(ROW(-1.),ROW(0.),ROW(1.)));
 `+a.slice(k)}
 /* ŚWIAT: teren, woda, drzewa, ludzie, pora dnia, kamera. Gra steruje nim przez obiekt zwracany z VW.create(). */
-window.VW=(()=>{const WORLD=F=>{
+window.VW=(()=>{/* DOBA wspólna dla wszystkich graczy: 9 minut, liczona z zegara serwera (clk.off = różnica do zegara telefonu w ms) */
+const clk={off:0},DAY=540e3,DAYM={swit:.29,dzien:.45,zmierzch:.735,noc:.93},dayQ=()=>((Date.now()+clk.off)/DAY)%1;
+const WORLD=F=>{
 const T=THREE,{Kit,M,rnd,rr,cl,ss,canvas,tex,blot,hsl}=VK,{cottage,bridge,wheel}=VB,PI=Math.PI,B=F?VF.B():VB.B,HUTS=F?VF.HUTS:VB.HUTS,FIELDS=F?[]:VB.FIELDS,mill=F?{...VB.mill,at:VF.MILL.slice(0,2),ry:VF.MILL[2]}:VB.mill;
 /* ---- drogi: punkty i połączenia; po nich chodzą ludzie i jeżdżą wozy ---- */
 const segD=(x,z,[ax,az],[bx,bz])=>{const dx=bx-ax,dz=bz-az,t=cl(((x-ax)*dx+(z-az)*dz)/(dx*dx+dz*dz),0,1);return Math.hypot(x-ax-dx*t,z-az-dz*t)};
@@ -205,8 +207,8 @@ const end=e=>{if(!ptr.has(e.pointerId))return;ptr.delete(e.pointerId);pinch=null
 cv.addEventListener('pointerup',end);cv.addEventListener('pointercancel',end);for(const n of['touchstart','touchmove','gesturestart','gesturechange'])cv.addEventListener(n,e=>e.preventDefault(),{passive:false});cv.addEventListener('pointerleave',()=>setHov(null));cv.addEventListener('wheel',e=>{e.preventDefault();zoomAt(Math.exp(cl(e.deltaY,-120,120)*(e.ctrlKey?.009:.0016)),e.clientX,e.clientY)},{passive:false});
 
 /* ---- pętla ---- */
-let run=false,raf=0,last=0,time=.4,mode='auto',night=0,shT=0,el=0,slow=0,fr=0;const lsun=new T.Vector3();const C1=new T.Color(),Y=new T.Vector3(0,1,0);
-function light(dt){if(mode==='auto')time=(time+dt/540)%1;else{let q=(({swit:.29,dzien:.45,zmierzch:.735,noc:.93})[mode]-time+1.5)%1-.5;time=(time+q*Math.min(1,dt*1.4)+1)%1}
+let run=false,raf=0,last=0,time=dayQ(),mode='auto',night=0,shT=0,el=0,slow=0,fr=0;const lsun=new T.Vector3();const C1=new T.Color(),Y=new T.Vector3(0,1,0);
+function light(dt){if(mode==='stop');else if(mode==='auto'&&Math.abs((dayQ()-time+1.5)%1-.5)<.004)time=dayQ();else{let q=((mode==='auto'?dayQ():DAYM[mode])-time+1.5)%1-.5;time=(time+q*Math.min(1,dt*1.4)+1)%1}
  let i=0;while(SKY[i+1][0]<time)i++;const a=SKY[i],b=SKY[i+1],f=(time-a[0])/(b[0]-a[0]),L=(p,q)=>p+(q-p)*f;night=L(a[8],b[8]);sun.color.lerpColors(a[1],b[1],f);const day=time>.215&&time<.79,g=day?(time-.215)/.575:.36,an=g*PI,dip=Math.min(1,Math.abs(time-.215)*28,Math.abs(time-.79)*28);sun.intensity=L(a[2],b[2])*(.15+.85*dip);
  const e=Math.max(.36,Math.sin(an)*.95);sun.position.set(-Math.cos(an)*70*(day?1:.8),e*74,day?30:-34).add(sun.target.position);if(!day)sun.position.x=-46;hemi.color.lerpColors(a[3],b[3],f);hemi.groundColor.lerpColors(a[4],b[4],f);hemi.intensity=L(a[5],b[5])*1.6;scene.fog.color.lerpColors(a[6],b[6],f);scene.background.copy(scene.fog.color);R.toneMappingExposure=L(a[7],b[7])*.96;
  M.glow.emissiveIntensity=.12+night*2.6;const fl=.86+.1*Math.sin(el*11)+.06*Math.sin(el*23+1);lamps.forEach((p,j)=>p.intensity=p.userData.i*(j?night:Math.max(.35,night))*(.9+.12*Math.sin(el*(9+j*2)+j*3)));poolM.opacity=night*.3*fl;rm.color.setHex(0x2a6f74).lerp(C1.set('#12303f'),night);const ln=night>.03;if(lamps[0].visible!==ln)for(const p of lamps)p.visible=ln;water.material.color.setHex(0x23575f).lerp(C1.set('#0c2030'),night);
@@ -244,6 +246,6 @@ const api={quality,meter,over:null,bench,lib:{batch,birdG,U,inst,parts,mkG,water
  key(dx,dy){pan(dx,dy)},rest(){tg.o=0},
  cargo(v){cargo.visible=!!v},shipHit(x,y){const r=cv.getBoundingClientRect();ray.setFromCamera(new T.Vector2((x-r.left)/r.width*2-1,1-(y-r.top)/r.height*2),cam);return ray.intersectObject(ship,true).length>0},
  project(k){if(k==='lodz'){tv.set(ship.position.x,2.2,ship.position.z).project(cam);return[(tv.x*.5+.5)*cv.clientWidth,(.5-tv.y*.5)*cv.clientHeight,cur.d]}const b=B[k],[x,z]=b.r?b.at:b.tag;tv.set(x,b.top*.9+(b.gy||0),z).project(cam);return[(tv.x*.5+.5)*cv.clientWidth,(.5-tv.y*.5)*cv.clientHeight,cur.d]},
- shot(o={}){if(o.time!=null){time=o.time;mode='auto'}Object.assign(cur,tg,o.cam||{});if(F)cur.y=Math.max(0,VF.at(cur.x,cur.z));Object.assign(tg,{x:cur.x,z:cur.z,d:cur.d,a:cur.a,p:cur.p,o:cur.o});for(let i=0;i<(o.pre??60);i++){life(.05);fx(.05);el+=.05}R.shadowMap.needsUpdate=true;draw(.016)}};
+ shot(o={}){if(o.time!=null){time=o.time;mode='stop'}Object.assign(cur,tg,o.cam||{});if(F)cur.y=Math.max(0,VF.at(cur.x,cur.z));Object.assign(tg,{x:cur.x,z:cur.z,d:cur.d,a:cur.a,p:cur.p,o:cur.o});for(let i=0;i<(o.pre??60);i++){life(.05);fx(.05);el+=.05}R.shadowMap.needsUpdate=true;draw(.016)}};
 api.dispose=()=>{api.resume(false);ro.disconnect();scene.traverse(o=>{o.geometry?.dispose?.();for(const m of[].concat(o.material||[]))m.dispose?.()});R.dispose();R.forceContextLoss()};api.fjord=FJ;api.map=F?'fiord':'dolina';api.size=()=>[R.domElement.width,R.domElement.height];setLevels(levels);for(const v of[true,false]){for(const p of lamps)p.visible=v;R.compile(scene,cam)}ro.observe(cv);return api}
-return{create}};return{create:o=>WORLD(o.map==='fiord').create(o)}})();
+return{create}};return{clk,dayQ,DAYM,create:o=>WORLD(o.map==='fiord').create(o)}})();

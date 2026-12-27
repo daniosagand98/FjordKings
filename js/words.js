@@ -1463,4 +1463,26 @@ Wymiana udana! Przedmiot jest w plecaku.|Trade complete! The item is in your bac
 Wymiana udana! Surowce są w magazynie.|Trade complete! The resources are in storage.|Byttet er i boks! Ressursene er på lageret.|Mainai pavyko! Ištekliai sandėlyje.
 Śnieg|Snow|Snø|Sniegas
 Śnieg i zorza są takie same jak w osadzie.|Snow and aurora match your village.|Snø og nordlys er som i landsbyen din.|Sniegas ir pašvaistė tokie patys kaip gyvenvietėje.
+Losowy gracz|Random player|Tilfeldig spiller|Atsitiktinis žaidėjas
+Poszukamy prawdziwego gracza na twoim poziomie. Wygrana to #% jego surowców i # trofeów. Przegrana nic nie kosztuje.|We will look for a real player at your level. A win takes #% of their resources and gives # trophies. Losing costs nothing.|Vi leter etter en ekte spiller på ditt nivå. Seier gir #% av ressursene og # trofeer. Tap koster ingenting.|Ieškosime tikro tavo lygio žaidėjo. Pergalė – #% jo išteklių ir # trofėjų. Pralaimėjimas nieko nekainuoja.
+Szukaj przeciwnika|Find an opponent|Finn en motstander|Ieškoti priešininko
+Dziesięć napadów na dobę wystarczy. Załoga musi się wyspać.|Ten attacks a day is enough. The crew needs sleep.|Ti angrep i døgnet holder. Mannskapet må sove.|Dešimties antpuolių per parą užteks. Įgulai reikia miego.
+Nie ma teraz nikogo odpowiedniego. Spróbuj później.|Nobody suitable right now. Try again later.|Ingen passende akkurat nå. Prøv igjen senere.|Šiuo metu nėra nieko tinkamo. Bandyk vėliau.
+Poziom #, chata jarla: #. Do wzięcia:|Level #, jarl's hall: #. Up for grabs:|Nivå #, jarlens hall: #. Kan tas:|Lygis #, jarlo namas: #. Galima pagrobti:
+Napady, które ci dziś zostały: #|Attacks left today: #|Angrep igjen i dag: #|Šiandien liko antpuolių: #
+Ten gracz już odpłynął. Poszukaj innego.|This player has sailed off. Look for another one.|Denne spilleren har seilt bort. Finn en annen.|Šis žaidėjas jau išplaukė. Ieškok kito.
+Ukradzione:|Stolen:|Stjålet:|Pavogta:
+Trofea dostajesz za pięć wygranych na dobę.|You get trophies for five wins a day.|Du får trofeer for fem seire i døgnet.|Trofėjus gauni už penkias pergales per parą.
+Okradli nas!|We've been robbed!|Vi er ranet!|Mus apvogė!
+Napad odparty!|Attack repelled!|Angrepet ble slått tilbake!|Antpuolis atremtas!
+Inni gracze znaleźli twoją osadę.|Other players found your village.|Andre spillere fant landsbyen din.|Kiti žaidėjai rado tavo gyvenvietę.
+Straty:|Losses:|Tap:|Nuostoliai:
+Przez dwie godziny nikt cię nie okradnie. Mocniejsza obrona pomoże na dłużej.|Nobody can rob you for two hours. A stronger defence helps for longer.|Ingen kan rane deg på to timer. Et sterkere forsvar hjelper lenger.|Dvi valandas niekas tavęs neapvogs. Stipresnė gynyba padės ilgiau.
+Znajomi, napady i wymiany|Friends, attacks and trades|Venner, angrep og bytter|Draugai, antpuoliai ir mainai
+Napad na gracza: {a}, zniszczenia #%|Attack on a player: {a}, destruction #%|Angrep på en spiller: {a}, ødeleggelse #%|Antpuolis prieš žaidėją: {a}, sugriauta #%
+Napad na ciebie: {a}, zniszczenia #%|Attack on you: {a}, destruction #%|Angrep på deg: {a}, ødeleggelse #%|Antpuolis prieš tave: {a}, sugriauta #%
+Rozumiem|Got it|Skjønner|Supratau
++# XP|+# XP|+# XP|+# XP
+Zmień nazwę, wikingu!|Change your name, Viking!|Bytt navn, viking!|Pakeisk vardą, vikinge!
+Twoja nazwa jest za długa i nie mieści się w rankingu. Wybierz krótszą, najwyżej # znaków.|Your name is too long for the ranking. Pick a shorter one, up to # characters.|Navnet ditt er for langt for rankinglisten. Velg et kortere, høyst # tegn.|Tavo vardas per ilgas reitingui. Pasirink trumpesnį, iki # ženklų.
 `.trim().split('\n').map(l=>l.split('|'));
