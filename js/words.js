@@ -1415,4 +1415,52 @@ Nie ten Odyn. Ale też mam na ciebie oko.|Not that Odin. But I've got my eye on 
 Pokonaj dziesięciu jarlów|Defeat ten jarls|Beseir ti jarler|Nugalėk dešimt jarlų
 Pokonaj dwudziestu jarlów|Defeat twenty jarls|Beseir tjue jarler|Nugalėk dvidešimt jarlų
 Pokonaj wszystkich trzydziestu jarlów|Defeat all thirty jarls|Beseir alle tretti jarlene|Nugalėk visus trisdešimt jarlų
+Następny przeciwnik|Next opponent|Neste motstander|Kitas priešininkas
+Potem czekają|Waiting after that|Så venter|Toliau laukia
+Rewanże|Rematches|Omkamper|Revanšai
+Jarl # z #|Jarl # of #|Jarl # av #|Jarlas # iš #
+Pierwsza wygrana: # trofeów, cały łup i przedmiot.|First win: # trophies, full loot and an item.|Første seier: # trofeer, fullt bytte og en gjenstand.|Pirma pergalė: # trofėjų, visas grobis ir daiktas.
+Jarlowie, których już pokonałeś. Rewanż daje # trofeów i mniejszy łup. Trofea dziś jeszcze # z # razy.|Jarls you have already beaten. A rematch gives # trophies and less loot. Trophies left today: # of #.|Jarler du allerede har slått. En omkamp gir # trofeer og mindre bytte. Trofeer igjen i dag: # av #.|Jarlai, kuriuos jau nugalėjai. Revanšas duoda # trofėjus ir mažiau grobio. Šiandien trofėjų dar # iš # kartų.
+Widać ośmiu ostatnio pokonanych.|Showing the last eight you beat.|Viser de åtte siste du slo.|Rodomi aštuoni paskutiniai nugalėti.
+Handel|Trade|Bytte|Mainai
+Wymiany|Trades|Bytter|Mainai
+Nową ofertę wyślesz przyciskiem „Handel” przy znajomym.|Send a new offer with the “Trade” button next to a friend.|Send et nytt tilbud med knappen «Bytte» ved en venn.|Naują pasiūlymą siųsk mygtuku „Mainai“ prie draugo.
+Cisza na targu. Nikt nic nie oferuje.|The market is quiet. Nobody is offering anything.|Stille på torget. Ingen tilbyr noe.|Turguje tylu. Niekas nieko nesiūlo.
+Ostatnie wymiany|Recent trades|Siste bytter|Paskutiniai mainai
+Wymiana udana|Trade complete|Byttet gikk i boks|Mainai pavyko
+Nie doszło do skutku|Did not go through|Ble ikke noe av|Neįvyko
+Obie strony dają coś o podobnej wartości, więc nic nie idzie za darmo. Oferta czeka # dni, potem rzeczy wracają. Udane wymiany dziś: # z #|Both sides give something of similar value, so nothing is free. An offer waits # days, then the goods return. Trades today: # of #|Begge gir noe av lignende verdi, så ingenting er gratis. Et tilbud venter i # dager, så kommer varene tilbake. Bytter i dag: # av #|Abi pusės duoda panašios vertės daiktą, tad niekas nedalijama veltui. Pasiūlymas laukia # dienas, tada daiktai grįžta. Mainai šiandien: # iš #
+Oddajesz:|You give:|Du gir:|Atiduodi:
+Dostajesz:|You get:|Du får:|Gauni:
+Dostaniesz:|You will get:|Du får:|Gausi:
+Czeka, aż znajomy wybierze coś w zamian.|Waiting for your friend to choose something in return.|Venter på at vennen velger noe i bytte.|Laukiama, kol draugas ką nors pasirinks mainais.
+Czeka, aż znajomy potwierdzi.|Waiting for your friend to confirm.|Venter på at vennen bekrefter.|Laukiama, kol draugas patvirtins.
+Wymień!|Trade!|Bytt!|Mainykis!
+Wybierz, co dajesz|Choose what you give|Velg hva du gir|Pasirink, ką duosi
+Co dajesz w zamian?|What do you give in return?|Hva gir du i bytte?|Ką duosi mainais?
+Co oferujesz?|What do you offer?|Hva tilbyr du?|Ką siūlai?
+Przedmiot z plecaka|Item from your backpack|Gjenstand fra sekken|Daiktas iš kuprinės
+Plecak jest pusty.|Your backpack is empty.|Sekken er tom.|Kuprinė tuščia.
+Surowce, same albo jako dopłata|Resources, alone or as a top-up|Ressurser, alene eller som tillegg|Ištekliai, vieni arba kaip priemoka
+Albo surowce|Or resources|Eller ressurser|Arba ištekliai
+Ile surowca|How much|Hvor mye|Kiek išteklių
+Wartość: #. Potrzeba od # do #.|Value: #. Needed: # to #.|Verdi: #. Trengs: # til #.|Vertė: #. Reikia nuo # iki #.
+Wartość: #. Znajomy musi dać coś o podobnej wartości.|Value: #. Your friend must give something of similar value.|Verdi: #. Vennen må gi noe av lignende verdi.|Vertė: #. Draugas turi duoti ką nors panašios vertės.
+Wybierz jedną rzecz. Znajomy musi dać coś o podobnej wartości.|Pick one thing. Your friend must give something of similar value.|Velg én ting. Vennen må gi noe av lignende verdi.|Pasirink vieną daiktą. Draugas turi duoti ką nors panašios vertės.
+Wyślij ofertę|Send offer|Send tilbud|Siųsti pasiūlymą
+Wyślij odpowiedź|Send answer|Send svar|Siųsti atsakymą
+Ten przedmiot jest wart za dużo.|This item is worth too much.|Denne gjenstanden er verdt for mye.|Šis daiktas per daug vertas.
+Wysłane. Teraz znajomy musi potwierdzić.|Sent. Now your friend has to confirm.|Sendt. Nå må vennen bekrefte.|Išsiųsta. Dabar draugas turi patvirtinti.
+Oferta wysłana. Rzecz czeka u posłańca.|Offer sent. The messenger is holding your goods.|Tilbud sendt. Budbringeren passer på varene.|Pasiūlymas išsiųstas. Daiktas pas pasiuntinį.
+Tej oferty już nie ma.|This offer is gone.|Dette tilbudet finnes ikke lenger.|Šio pasiūlymo nebėra.
+Masz już trzy otwarte oferty. Poczekaj na odpowiedź.|You already have three open offers. Wait for an answer.|Du har allerede tre åpne tilbud. Vent på svar.|Jau turi tris atvirus pasiūlymus. Palauk atsakymo.
+Dzienny limit wymian wyczerpany. Wróć jutro.|Daily trade limit reached. Come back tomorrow.|Dagens byttegrense er nådd. Kom tilbake i morgen.|Dienos mainų limitas išnaudotas. Grįžk rytoj.
+Konto testowe nie może handlować.|Test accounts cannot trade.|Testkontoer kan ikke bytte.|Bandomoji paskyra negali mainytis.
+Ta wymiana jest nierówna. Wybierz coś innego.|This trade is uneven. Choose something else.|Dette byttet er ujevnt. Velg noe annet.|Šie mainai nelygūs. Pasirink ką nors kita.
+Wymiana nie doszła do skutku. Twoje rzeczy wróciły.|The trade fell through. Your goods are back.|Byttet ble ikke noe av. Varene dine er tilbake.|Mainai neįvyko. Tavo daiktai grįžo.
+Wymiana udana! Przedmiot czeka przy plecaku.|Trade complete! The item is waiting by your backpack.|Byttet er i boks! Gjenstanden venter ved sekken.|Mainai pavyko! Daiktas laukia prie kuprinės.
+Wymiana udana! Przedmiot jest w plecaku.|Trade complete! The item is in your backpack.|Byttet er i boks! Gjenstanden er i sekken.|Mainai pavyko! Daiktas kuprinėje.
+Wymiana udana! Surowce są w magazynie.|Trade complete! The resources are in storage.|Byttet er i boks! Ressursene er på lageret.|Mainai pavyko! Ištekliai sandėlyje.
+Śnieg|Snow|Snø|Sniegas
+Śnieg i zorza są takie same jak w osadzie.|Snow and aurora match your village.|Snø og nordlys er som i landsbyen din.|Sniegas ir pašvaistė tokie patys kaip gyvenvietėje.
 `.trim().split('\n').map(l=>l.split('|'));

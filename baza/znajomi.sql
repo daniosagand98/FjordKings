@@ -64,11 +64,17 @@ begin
   tt := case p_co
     when 'zap' then case j when 'en' then 'New friend request' when 'no' then 'Ny venneforespørsel' when 'lt' then 'Kvietimas draugauti' else 'Zaproszenie do znajomych' end
     when 'wys' then case j when 'en' then 'Race challenge!' when 'no' then 'Utfordring til kappløp!' when 'lt' then 'Iššūkis lenktynėms!' else 'Wyzwanie na wyścig!' end
-    when 'naj' then case j when 'en' then 'Your village was raided' when 'no' then 'Landsbyen din ble plyndret' when 'lt' then 'Tavo kaimas užpultas' else 'Najazd na twoją osadę' end end;
+    when 'naj' then case j when 'en' then 'Your village was raided' when 'no' then 'Landsbyen din ble plyndret' when 'lt' then 'Tavo kaimas užpultas' else 'Najazd na twoją osadę' end
+    when 'wym' then case j when 'en' then 'Trade offer' when 'no' then 'Byttetilbud' when 'lt' then 'Mainų pasiūlymas' else 'Oferta wymiany' end
+    when 'odp' then case j when 'en' then 'Answer to your offer' when 'no' then 'Svar på tilbudet ditt' when 'lt' then 'Atsakymas į tavo pasiūlymą' else 'Odpowiedź na twoją ofertę' end
+    when 'wok' then case j when 'en' then 'Trade complete!' when 'no' then 'Byttet er i boks!' when 'lt' then 'Mainai pavyko!' else 'Wymiana udana!' end end;
   bb := coalesce(n, '?') || case p_co
     when 'zap' then case j when 'en' then ' wants to be your friend.' when 'no' then ' vil bli venn med deg.' when 'lt' then ' nori draugauti.' else ' chce cię dodać do znajomych.' end
     when 'wys' then case j when 'en' then ' is waiting for 3 minutes.' when 'no' then ' venter i 3 minutter.' when 'lt' then ' laukia 3 minutes.' else ' czeka na ciebie 3 minuty.' end
-    when 'naj' then case j when 'en' then ' destroyed ' when 'no' then ' ødela ' when 'lt' then ' sugriovė ' else ': zniszczenia ' end || p_dane || '%.' end;
+    when 'naj' then case j when 'en' then ' destroyed ' when 'no' then ' ødela ' when 'lt' then ' sugriovė ' else ': zniszczenia ' end || p_dane || '%.'
+    when 'wym' then case j when 'en' then ' wants to trade with you.' when 'no' then ' vil bytte med deg.' when 'lt' then ' nori su tavimi mainytis.' else ' chce się z tobą wymienić.' end
+    when 'odp' then case j when 'en' then ' chose what to give you.' when 'no' then ' har valgt hva du får.' when 'lt' then ' pasirinko, ką tau duos.' else ': już wiadomo, co dostaniesz w zamian.' end
+    when 'wok' then case j when 'en' then ' accepted the trade.' when 'no' then ' godtok byttet.' when 'lt' then ' patvirtino mainus.' else ' potwierdza wymianę.' end end;
   delete from public.push_plan p where p.kto = p_do and p.k = kk;
   insert into public.push_plan (kto, k, o, t, b) values (p_do, kk, now(), left(tt, 80), left(bb, 160));
 end $$;
@@ -144,6 +150,9 @@ begin
   return jsonb_build_object(
     'zap', (select count(*) from public.znajomi where b = u and not ok),
     'naj', (select count(*) from public.najazdy where kogo = u and not odczyt),
+    -- wymiany: ile czeka na mój ruch i kiedy coś się ostatnio zmieniło
+    'wym', (select count(*) from public.wymiany where (b = u and stan = 'czeka' or a = u and stan = 'odp') and tz > now() - interval '3 days'),
+    'wt', (select extract(epoch from max(tz)) from public.wymiany where u in (a, b)),
     'wys', (select jsonb_build_object('id', w.id, 'nazwa', g.nazwa) from public.wyscigi w join public.gracze g on g.id = w.a
             where w.b = u and w.stan = 'czeka' and w.t > now() - interval '3 minutes' and coalesce(w.ta, w.t) > now() - interval '20 seconds' order by w.t desc limit 1));
 end $$;
