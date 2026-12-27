@@ -1746,4 +1746,8 @@ Teraz masz do wyboru # kart.|There are now # cards to choose from.|Nå har du # 
 Masz już # z nich:|You already have # of them:|Du har allerede # av dem:|Jau turi # iš jų:
 Odblokujesz je, rozbudowując chatę:|Upgrade the jarl's hall to unlock:|Bygg ut jarlens hall for å låse opp:|Atrakinsi plėsdamas jarlo namus:
 Zobacz karty|See the cards|Se kortene|Žiūrėti kortas
+Przerwana walka|Interrupted fight|Avbrutt kamp|Nutraukta kova
+Gra zamknęła się w trakcie walki, więc liczy się to jak przegrana.|The game closed during a fight, so it counts as a loss.|Spillet ble lukket midt i en kamp, så det teller som et tap.|Žaidimas užsidarė kovos metu, todėl tai laikoma pralaimėjimu.
+Przerwana walka, trofea: #|Interrupted fight, trophies: #|Avbrutt kamp, trofeer: #|Nutraukta kova, trofėjai: #
+Zamknięcie gry w trakcie walki liczy się jak przegrana.|Closing the game during a fight counts as a loss.|Å lukke spillet midt i en kamp teller som et tap.|Žaidimo uždarymas kovos metu laikomas pralaimėjimu.
 `.trim().split('\n').map(l=>l.split('|'));
