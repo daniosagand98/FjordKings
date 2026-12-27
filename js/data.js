@@ -2,28 +2,65 @@
    HB.mods(postać) zamienia bohatera (cechy, przedmioty, talenty) na mnożniki, których używają obie bitwy. */
 (root=>{
 const CARD={
- berserk:{n:'Berserk w Gaciach',c:3,u:1,g:'sil',hp:545,dmg:125,as:1,r:16,sp:46,q:'Kto mi zabrał spodnie?!',d:'Szybki i groźny. Zapomniał o zbroi, i o reszcie.'},
- helga:{n:'Babcia Helga',c:4,u:1,g:'twa',hp:960,dmg:85,as:1.4,r:18,sp:30,spl:33,q:'Jadłeś coś dzisiaj?!',d:'Twarda jak jej pierniki. Wałkiem trafia kilku naraz.'},
+ berserk:{n:'Berserk w Gaciach',c:3,u:1,g:'sil',hp:640,dmg:147,as:1,r:16,sp:46,q:'Kto mi zabrał spodnie?!',d:'Szybki i groźny. Zapomniał o zbroi, i o reszcie.'},
+ helga:{n:'Babcia Helga',c:4,u:1,g:'twa',hp:1225,dmg:108,as:1.4,r:18,sp:30,spl:33,q:'Jadłeś coś dzisiaj?!',d:'Twarda jak jej pierniki. Wałkiem trafia kilku naraz.'},
  olaf:{n:'Łucznicy Prawie Trafili',c:3,u:1,g:'str',k:2,hp:175,dmg:56,as:1,r:95,sp:36,air:1,miss:.15,q:'Celowałem w drugiego!',d:'Dwóch strzelców. Co siódma strzała leci w krzaki. Trafiają latające cele.'},
- owce:{n:'Wściekłe Owce',c:2,u:1,g:'roj',k:5,hp:70,dmg:26,as:.8,r:12,sp:56,q:'BEEE!',d:'Pięć owiec, zero litości.'},
- taran:{n:'Kłoda i Dwóch Kolegów',c:4,u:1,g:'obl',hp:990,dmg:265,as:1.5,r:18,sp:43,bld:1,q:'Trzymasz? Ja nie trzymam.',d:'Rozbija budynki i ignoruje resztę.'},
- kruki:{n:'Kruki Plotkarki',c:3,u:1,g:'lot',k:3,hp:110,dmg:43,as:.9,r:14,sp:58,fly:1,air:1,q:'Kra! Słyszałaś?',d:'Latają, więc większość piechoty może tylko krzyczeć.'},
- sledzie:{n:'Deszcz Łososi',c:4,u:1,g:'cza',spell:'dmg',rad:58,dmg:495,d:'Zaklęcie. Śmierdzący ostrzał całej okolicy.'},
- miod:{n:'Beczka Miodu',c:2,u:1,g:'cza',spell:'rage',rad:62,dmg:290,d:'Zaklęcie. Leczy twoich i na 6 sekund mocno ich przyspiesza.'},
- skald:{n:'Skald Fałszujący',c:4,u:2,g:'str',hp:425,dmg:72,as:1.5,r:80,sp:32,air:1,spl:42,slow:1,q:'Teraz moja nowa ballada!',d:'Jego śpiew rani grupę wrogów i ich spowalnia.'},
- bomba:{n:'Wybuchowy Łosoś',c:2,u:2,g:'obl',hp:430,dmg:545,as:.5,r:12,sp:54,spl:48,boom:1,q:'Nie ściskaj mnie!',d:'Biegnie, wybucha i zabiera ze sobą całą okolicę. Jednorazowy.'},
- wychodek:{n:'Zasadzka w Wychodku',c:4,u:3,g:'sil',hp:1350,st:1,life:28,sp:0,r:0,dmg:0,as:9,q:'Zajęte!',d:'Budynek. Co 5 sekund wybiega z niego wojownik.'},
- tarcze:{n:'Ściana Tarcz',c:3,u:3,g:'twa',k:3,hp:310,dmg:33,as:1.1,r:14,sp:34,arm:.45,q:'Kto zabrał środkową?!',d:'Trzech tarczowników. Strzały i pociski robią im o połowę mniej krzywdy.'},
- piorun:{n:'Piorun na Zamówienie',c:4,u:3,g:'cza',spell:'bolt',rad:70,dmg:860,d:'Zaklęcie. Trafia trzy najtwardsze cele w okolicy i na chwilę je ogłusza.'},
- walkiria:{n:'Walkiria na Pół Etatu',c:5,u:4,g:'lot',hp:590,dmg:95,as:1.3,r:42,sp:38,fly:1,air:1,spl:28,q:'Do szesnastej i ani minuty dłużej!',d:'Lata i tnie obszarowo. W piątki kończy wcześniej.'},
- szaman:{n:'Szaman od Rosołu',c:4,u:4,g:'str',hp:640,dmg:75,as:1.6,r:70,sp:32,air:1,heal:75,hr:70,q:'Rosołku?',d:'Leczy wszystkich swoich w pobliżu. Rosół podaje także wrogom, ale wrzący.'},
- troll:{n:'Troll na Diecie',c:6,u:5,g:'obl',hp:2650,dmg:190,as:1.6,r:20,sp:24,bld:1,q:'Ja tylko sałatkę...',d:'Olbrzym, który idzie zjeść najbliższy budynek. Sałatka była mała.'},
- wilki:{n:'Wilki na Diecie Pudełkowej',c:3,u:5,g:'roj',k:2,hp:230,dmg:70,as:.8,r:13,sp:66,hunt:1,q:'Gdzie jest pudełko?!',d:'Najszybsze w fiordzie. Najpierw rzucają się na strzelców i szamanów.'},
- zamiec:{n:'Zamieć z Kominka',c:3,u:6,g:'cza',spell:'ice',rad:66,dmg:155,d:'Zaklęcie. Zamraża wrogów i wieże na 3 sekundy.'},
- ciotka:{n:'Lodowata Ciotka',c:4,u:6,g:'str',hp:635,dmg:125,as:1.9,r:85,sp:31,air:1,frz:.9,q:'A ty kiedy ślub?',d:'Jednym spojrzeniem zamraża cel. Pytaniem też.'},
- niedzwiedz:{n:'Niedźwiedź Księgowy',c:5,u:7,g:'sil',hp:1155,dmg:75,as:1,r:18,sp:34,ramp:.4,q:'Tu się nie zgadza!',d:'Każdy kolejny cios w ten sam cel boli bardziej. Tłum go rozprasza.'}};
-const SHORT={berserk:'Berserk',helga:'Helga',olaf:'Łucznicy',owce:'Owce',taran:'Kłoda',kruki:'Kruki',sledzie:'Łososie',miod:'Beczka',skald:'Skald',wychodek:'Wychodek',walkiria:'Walkiria',troll:'Troll',bomba:'Bomba',tarcze:'Tarcze',piorun:'Piorun',szaman:'Szaman',wilki:'Wilki',zamiec:'Zamieć',ciotka:'Ciotka',niedzwiedz:'Niedźwiedź'};
-const RARE={owce:0,berserk:0,olaf:0,taran:0,miod:0,bomba:0,helga:1,kruki:1,sledzie:1,skald:1,tarcze:1,wilki:1,zamiec:1,wychodek:2,walkiria:2,piorun:2,szaman:2,ciotka:2,troll:3,niedzwiedz:3};
+ owce:{n:'Wściekłe Owce',c:2,u:1,g:'roj',k:5,hp:88,dmg:32,as:.8,r:12,sp:56,q:'BEEE!',d:'Pięć owiec, zero litości.'},
+ taran:{n:'Kłoda i Dwóch Kolegów',c:4,u:1,g:'obl',hp:1025,dmg:275,as:1.5,r:18,sp:43,bld:1,q:'Trzymasz? Ja nie trzymam.',d:'Rozbija budynki i ignoruje resztę.'},
+ kruki:{n:'Kruki Plotkarki',c:3,u:1,g:'lot',k:3,hp:112,dmg:44,as:.9,r:14,sp:58,fly:1,air:1,q:'Kra! Słyszałaś?',d:'Latają, więc większość piechoty może tylko krzyczeć.'},
+ sledzie:{n:'Deszcz Łososi',c:4,u:1,g:'cza',spell:'dmg',rad:58,dmg:410,d:'Zaklęcie. Śmierdzący ostrzał całej okolicy.'},
+ miod:{n:'Beczka Miodu',c:2,u:1,g:'cza',spell:'rage',rad:62,dmg:325,d:'Zaklęcie. Leczy twoich i na 6 sekund mocno ich przyspiesza.'},
+ skald:{n:'Skald Fałszujący',c:4,u:2,g:'str',hp:495,dmg:84,as:1.5,r:80,sp:32,air:1,spl:42,slow:1,q:'Teraz moja nowa ballada!',d:'Jego śpiew rani grupę wrogów i ich spowalnia.'},
+ bomba:{n:'Wybuchowy Łosoś',c:2,u:2,g:'obl',hp:500,dmg:635,as:.5,r:12,sp:54,spl:48,boom:1,q:'Nie ściskaj mnie!',d:'Biegnie, wybucha i zabiera ze sobą całą okolicę. Jednorazowy.'},
+ wychodek:{n:'Zasadzka w Wychodku',c:4,u:3,g:'sil',hp:1290,st:1,life:28,sp:0,r:0,dmg:0,as:9,q:'Zajęte!',d:'Budynek. Co 5 sekund wybiega z niego wojownik.'},
+ tarcze:{n:'Ściana Tarcz',c:3,u:3,g:'twa',k:3,hp:350,dmg:37,as:1.1,r:14,sp:34,arm:.45,q:'Kto zabrał środkową?!',d:'Trzech tarczowników. Strzały i pociski robią im o połowę mniej krzywdy.'},
+ piorun:{n:'Piorun na Zamówienie',c:4,u:3,g:'cza',spell:'bolt',rad:70,dmg:715,d:'Zaklęcie. Trafia trzy najtwardsze cele w okolicy i na chwilę je ogłusza.'},
+ walkiria:{n:'Walkiria na Pół Etatu',c:5,u:4,g:'lot',hp:585,dmg:94,as:1.3,r:42,sp:38,fly:1,air:1,spl:28,q:'Do szesnastej i ani minuty dłużej!',d:'Lata i tnie obszarowo. W piątki kończy wcześniej.'},
+ szaman:{n:'Szaman od Rosołu',c:4,u:4,g:'str',hp:565,dmg:66,as:1.6,r:70,sp:32,air:1,heal:66,hr:70,q:'Rosołku?',d:'Leczy wszystkich swoich w pobliżu. Rosół podaje także wrogom, ale wrzący.'},
+ troll:{n:'Troll na Diecie',c:6,u:5,g:'obl',hp:2695,dmg:193,as:1.6,r:20,sp:24,bld:1,q:'Ja tylko sałatkę...',d:'Olbrzym, który idzie zjeść najbliższy budynek. Sałatka była mała.'},
+ wilki:{n:'Wilki na Diecie Pudełkowej',c:3,u:5,g:'roj',k:2,hp:265,dmg:81,as:.8,r:13,sp:66,hunt:1,q:'Gdzie jest pudełko?!',d:'Najszybsze w fiordzie. Najpierw rzucają się na strzelców i szamanów.'},
+ zamiec:{n:'Zamieć z Kominka',c:3,u:6,g:'cza',spell:'ice',rad:66,dmg:164,d:'Zaklęcie. Zamraża wrogów i wieże na 3 sekundy.'},
+ ciotka:{n:'Lodowata Ciotka',c:4,u:7,g:'str',hp:675,dmg:133,as:1.9,r:85,sp:31,air:1,frz:.9,q:'A ty kiedy ślub?',d:'Jednym spojrzeniem zamraża cel. Pytaniem też.'},
+ niedzwiedz:{n:'Niedźwiedź Księgowy',c:5,u:8,g:'sil',hp:1205,dmg:78,as:1,r:18,sp:34,ramp:.4,q:'Tu się nie zgadza!',d:'Każdy kolejny cios w ten sam cel boli bardziej. Tłum go rozprasza.'},
+ /* karty z wyższych poziomów chaty. Nowe cechy: szar = szarża, ogl = co który cios ogłusza, zar = podpala, tempo = bije coraz szybciej, kop = idzie pod ziemią,
+    prow = wieże strzelają najpierw w niego, odp = odporny na mróz, miód i ogłuszenie, unik = szansa, że cios chybi, dobij = kończy cel poniżej tej części życia,
+    lan = na ile celów przeskakuje, napiw = miód za zburzony budynek, jajo = wybucha po śmierci, rozp = w co się rozpada [kto, ilu], aur + ar = działanie na okolicę */
+ myszy:{n:'Myszy ze Spichlerza',c:1,u:5,g:'roj',k:4,hp:96,dmg:33,as:.8,r:12,sp:58,q:'Pip!',d:'Kosztują jeden miód. Tyle samo, ile zjadły w drodze.'},
+ procarz:{n:'Dziadek z Procą',c:2,u:6,g:'str',hp:104,dmg:31,as:1.25,r:98,sp:30,air:1,dal:1,q:'Dawniej mury były grubsze!',d:'Strzela najdalej z całej piechoty. Bliżej nie podejdzie, bo kolana.'},
+ dzik:{n:'Dzik w Kapuście',c:3,u:7,g:'sil',hp:705,dmg:108,as:1.1,r:15,sp:44,szar:3,q:'Chrum!',d:'Gdy się rozpędzi, pierwsze uderzenie jest trzy razy mocniejsze.'},
+ kozy:{n:'Kozy Rozbiórkowe',c:3,u:8,g:'obl',k:3,hp:330,dmg:90,as:1,r:13,sp:48,bld:1,q:'Meee!',d:'Interesują je tylko budynki. Zaczynają od drzwi.'},
+ rosol:{n:'Rosół z Nieba',c:2,u:8,g:'cza',spell:'heal',rad:75,dmg:275,d:'Zaklęcie. Mocno leczy załogę i na 5 sekund osłania ją przed jedną czwartą obrażeń.'},
+ kury:{n:'Kury na Wolnym Wybiegu',c:3,u:9,g:'roj',k:6,hp:110,dmg:41,as:.8,r:12,sp:60,jajo:1,q:'Ko ko ko!',d:'Sześć sztuk. Pokonana kura zostawia jajko, a jajko wybucha.'},
+ kucharz:{n:'Kucharz z Patelnią',c:3,u:9,g:'sil',hp:740,dmg:120,as:1.15,r:16,sp:42,ogl:3,q:'Kto dziś zmywa?!',d:'Co trzeci cios ogłusza. Na wieże też działa.'},
+ piromanka:{n:'Piromanka od Zapałek',c:4,u:10,g:'str',hp:455,dmg:99,as:1.4,r:78,sp:33,air:1,zar:.3,q:'Tylko jedno pudełko!',d:'Podpala wszystko, w co trafi. Budynki palą się równie dobrze.'},
+ mgla:{n:'Mgła jak Mleko',c:3,u:10,g:'cza',spell:'fog',rad:95,dmg:270,d:'Zaklęcie. Przez 5 sekund wieże nie widzą nikogo z twoich w okolicy. Do tego trochę leczy.'},
+ morsy:{n:'Morsy po Kąpieli',c:4,u:11,g:'twa',k:2,hp:635,dmg:73,as:1.1,r:15,sp:36,odp:1,q:'Woda była ciepła!',d:'Dwóch. Nie da się ich zamrozić, spowolnić ani ogłuszyć.'},
+ mewy:{n:'Mewy od Frytek',c:2,u:11,g:'lot',k:2,hp:97,dmg:37,as:.95,r:14,sp:60,fly:1,air:1,napiw:1,q:'Dajesz tę frytkę?',d:'Latają. Za każdy budynek, który same zburzą, przynoszą dodatkowy miód.'},
+ drwal:{n:'Drwal na Akord',c:4,u:12,g:'sil',hp:1070,dmg:118,as:1.2,r:16,sp:40,tempo:1,q:'Płacą od sztuki!',d:'Z każdym ciosem macha szybciej. Stań z boku.'},
+ kiszonka:{n:'Kiszonka Wujka',c:3,u:12,g:'cza',spell:'smrod',rad:70,dmg:160,d:'Zaklęcie. Przez 6 sekund rani okolicę, a wieże strzelają o połowę wolniej, bo zatykają nosy.'},
+ ul:{n:'Ul na Patyku',c:4,u:12,g:'roj',hp:730,st:1,life:28,scd:5,co:'pszczola',il:2,sp:0,r:0,dmg:0,as:9,q:'Bzzz.',d:'Budynek. Co 5 sekund wylatują z niego dwie pszczoły.'},
+ kret:{n:'Kret Podkopnik',c:3,u:13,g:'obl',hp:755,dmg:240,as:1.3,r:14,sp:38,bld:1,kop:1,q:'Gdzie ja jestem?',d:'Idzie pod ziemią i wieże go nie widzą. Wychodzi dopiero pod budynkiem.'},
+ krasnale:{n:'Trzej Krasnale w Płaszczu',c:4,u:13,g:'sil',hp:810,dmg:124,as:1.2,r:16,sp:40,rozp:['krasnal',3],q:'Jestem jeden. Duży.',d:'Udają jednego wikinga. Gdy padnie, z płaszcza wybiega trzech.'},
+ renifer:{n:'Renifer Celebryta',c:4,u:14,g:'twa',hp:1590,dmg:83,as:1.3,r:18,sp:38,prow:1,q:'Proszę bez zdjęć!',d:'Ma lampki na porożu, więc wieże strzelają najpierw do niego.'},
+ balon:{n:'Balon z Worka na Ziemniaki',c:5,u:14,g:'lot',hp:745,dmg:295,as:2.6,r:16,sp:27,fly:1,bld:1,spl:40,q:'Kto trzyma sznurek?',d:'Leci powoli nad budynki i zrzuca na nie, co mu spadnie.'},
+ kowal:{n:'Kowal po Godzinach',c:5,u:15,g:'twa',hp:1475,dmg:117,as:1.4,r:17,sp:33,aur:'osl',ar:80,q:'Na jutro będzie. Albo nie.',d:'Kto idzie obok niego, dostaje o 20% mniej obrażeń. Blachy starczy dla wszystkich.'},
+ wiatr:{n:'Wiatr w Gaciach',c:2,u:15,g:'cza',spell:'wind',rad:100,dmg:295,d:'Zaklęcie. Na 5 sekund rozpędza załogę prawie dwukrotnie i zdejmuje z niej mróz i miód. Do tego trochę leczy.'},
+ sowa:{n:'Sowa po Nocce',c:4,u:16,g:'lot',hp:188,dmg:70,as:2,r:105,sp:30,fly:1,air:1,dal:1,q:'Ciszej, ja śpię.',d:'Lata i strzela z tak daleka, że większość wież jej nie dosięga.'},
+ katapulta:{n:'Katapulta na Kółkach',c:5,u:16,g:'obl',hp:375,dmg:155,as:2.9,r:104,sp:25,bld:1,spl:38,dal:1,q:'Kółko odpadło!',d:'Z daleka rzuca w budynki tym, co leży obok. Zwykle kółkiem.'},
+ elektryk:{n:'Elektryk od Thora',c:5,u:17,g:'str',hp:425,dmg:136,as:1.7,r:78,sp:32,air:1,lan:3,q:'Kto ruszał bezpieczniki?',d:'Prąd przeskakuje z celu na cel, do trzech naraz.'},
+ duchy:{n:'Duchy Przodków',c:4,u:17,g:'sil',k:4,hp:177,dmg:45,as:1,r:14,sp:44,unik:.45,q:'Za moich czasów...',d:'Cztery sztuki. Prawie połowa ciosów przelatuje przez nie na wylot.'},
+ tesciowa:{n:'Teściowa Jarla',c:5,u:18,g:'twa',hp:970,dmg:106,as:1.4,r:17,sp:32,aur:'strach',ar:115,q:'A ręce umyte?',d:'Wieże w jej pobliżu strzelają o 30% wolniej. Ze strachu.'},
+ mlot:{n:'Młot z Wypożyczalni',c:4,u:18,g:'cza',spell:'mlot',rad:34,dmg:450,d:'Zaklęcie. Jeden potężny cios w jeden budynek. Kaucja przepadła.'},
+ piernik:{n:'Piernikowy Olbrzym',c:6,u:19,g:'twa',hp:1480,dmg:129,as:1.5,r:20,sp:27,rozp:['ludzik',4],q:'Kto mnie ugryzł?!',d:'Gdy się pokruszy, zostają po nim cztery mniejsze pierniki. Też złe.'},
+ kraken:{n:'Kraken z Wanny',c:5,u:19,g:'cza',spell:'krak',rad:78,dmg:895,d:'Zaklęcie. Macki przez 5 sekund okładają okolicę, a trafione wieże na chwilę zastygają.'},
+ norna:{n:'Norna z Nożyczkami',c:5,u:20,g:'str',hp:505,dmg:161,as:1.6,r:85,sp:31,air:1,dobij:.2,q:'Ciach!',d:'Przecina nić losu. Cel, któremu została jedna piąta życia, pada od razu.'},
+ smok:{n:'Smok z Katarem',c:7,u:20,g:'lot',hp:1180,dmg:99,as:2,r:56,sp:27,fly:1,air:1,spl:40,zar:.2,q:'A... a... APSIK!',d:'Kicha ogniem na całą grupę. Chusteczki spłonęły.'}};
+/* małe stworki, które wychodzą z kart powyżej (rod = z której karty biorą premie) */
+const MAL={pszczola:{rod:'ul',g:'roj',hp:52,dmg:21,as:.8,r:12,sp:56,fly:1,air:1},krasnal:{rod:'krasnale',g:'sil',hp:170,dmg:44,as:.95,r:13,sp:52},ludzik:{rod:'piernik',g:'twa',hp:230,dmg:40,as:1.1,r:14,sp:40}};
+/* zaklęcia dla własnej załogi: liczba na karcie to leczenie */
+const LECZY=['rage','heal','fog','wind'];
+const SHORT={berserk:'Berserk',helga:'Helga',olaf:'Łucznicy',owce:'Owce',taran:'Kłoda',kruki:'Kruki',sledzie:'Łososie',miod:'Beczka',skald:'Skald',wychodek:'Wychodek',walkiria:'Walkiria',troll:'Troll',bomba:'Bomba',tarcze:'Tarcze',piorun:'Piorun',szaman:'Szaman',wilki:'Wilki',zamiec:'Zamieć',ciotka:'Ciotka',niedzwiedz:'Niedźwiedź',myszy:'Myszy',procarz:'Dziadek',dzik:'Dzik',kozy:'Kozy',rosol:'Rosół',kury:'Kury',kucharz:'Kucharz',piromanka:'Piromanka',mgla:'Mgła',morsy:'Morsy',mewy:'Mewy',drwal:'Drwal',kiszonka:'Kiszonka',ul:'Ul',kret:'Kret',krasnale:'Krasnale',renifer:'Renifer',balon:'Balon',kowal:'Kowal',wiatr:'Wiatr',sowa:'Sowa',katapulta:'Katapulta',elektryk:'Elektryk',duchy:'Duchy',tesciowa:'Teściowa',mlot:'Młot',piernik:'Piernik',kraken:'Kraken',norna:'Norna',smok:'Smok'};
+const RARE={owce:0,berserk:0,olaf:0,taran:0,miod:0,bomba:0,helga:1,kruki:1,sledzie:1,skald:1,tarcze:1,wilki:1,zamiec:1,wychodek:2,walkiria:2,piorun:2,szaman:2,ciotka:2,troll:3,niedzwiedz:3,myszy:0,procarz:0,dzik:0,kozy:0,kury:0,rosol:1,kucharz:1,morsy:1,mewy:1,kiszonka:1,duchy:1,wiatr:1,piromanka:2,mgla:2,drwal:2,ul:2,kret:2,krasnale:2,balon:2,kowal:2,sowa:2,katapulta:2,mlot:2,renifer:3,elektryk:3,tesciowa:3,piernik:3,kraken:3,norna:3,smok:3};
 /* rodziny kart: na nich opierają się zdolności i talenty */
 const GR={roj:'Stado',sil:'Siłacze',twa:'Twardziele',str:'Strzelcy',lot:'Skrzydła',obl:'Burzyciele',cza:'Zaklęcia'};
 const WOJ={n:'Woj',g:'sil',hp:270,dmg:62,as:1,r:15,sp:42};
@@ -33,7 +70,7 @@ const M0=()=>({dm:1,hm:1,sm:1,sp:1,rof:1,rng:1,ls:0,thorn:0,bld:1,unit:1,air:1,s
 const G=(m,g,v)=>m.g[g]=(m.g[g]||0)+v,C=(m,k,v)=>m.c[k]=(m.c[k]||0)+v;
 /* cena karty po talentach */
 const price=(m,k)=>Math.max(1,CARD[k].c-(CARD[k].spell?m.spc:0));
-const pow=(m,k)=>1+(m.c[k]||0)+(m.g[CARD[k]?.g]||0);
+const pow=(m,k)=>{const M=MAL[k];return 1+(m.c[M?M.rod:k]||0)+(m.g[(M||CARD[k])?.g]||0)};
 
 /* ---- przedmioty ---- */
 /* broda z ekwipunku na postaci: kolory według rzadkości, długość, kształt */const BRODY=[[['#8a5a34','#c9702a','#e6e9ee','#f2b632'],.75],[['#6b4a30','#3a3030','#b0532a','#ffe9a8'],.6],[['#8a5a34','#c9702a','#d9dde2','#f2b632'],.42,{braidB:1}],[['#5a7a4a','#3f8a4a','#3a8a8a','#8ab83a'],.95,{point:1}],[['#c8ccd0','#dfe3e6','#f4f8ff','#ffe9a8'],.2,{curl:1}]];
@@ -41,12 +78,12 @@ const SLOT={helm:['Hełm','Garnek','Kask po dziadku','Durszlak','Czapka z bobra'
 const SUF=['z drugiej ręki','lekkiego smrodu','niedzielnego berserka','po szwagrze','wątpliwej jakości','wielkiego apetytu','mokrego łosia','północnego przeciągu','niezapłaconych rachunków','cichego bąka','spod łóżka','ostatniej szansy','podejrzanego wujka','trzeciego śniadania'];
 /* v: [rzadki, legendarny]; f(m,v) zmienia mnożniki; d(v) opis (v już w procentach, chyba że raw) */
 const ABL={
- owczy:{n:'Owczy pęd',s:['buty','amulet'],v:[.13,.22],d:v=>`Stado silniejsze o ${v}% (Owce, Wilki)`,f:(m,v)=>G(m,'roj',v)},
- gacie:{n:'Bez spodni, bez strachu',s:['topor','buty'],v:[.08,.13],d:v=>`Siłacze silniejsi o ${v}% (Berserk, Wychodek, Niedźwiedź)`,f:(m,v)=>G(m,'sil',v)},
- wnuczek:{n:'Ulubiony wnuczek',s:['broda','amulet'],v:[.13,.21],d:v=>`Twardziele silniejsi o ${v}% (Helga, Tarcze)`,f:(m,v)=>G(m,'twa',v)},
- oko:{n:'Prawie sokole oko',s:['helm','topor'],v:[.08,.14],d:v=>`Strzelcy silniejsi o ${v}% (Łucznicy, Skald, Szaman, Ciotka)`,f:(m,v)=>G(m,'str',v)},
- piora:{n:'Pożyczone skrzydła',s:['helm','amulet'],v:[.18,.3],d:v=>`Skrzydła silniejsze o ${v}% (Kruki, Walkiria)`,f:(m,v)=>G(m,'lot',v)},
- rozbiorka:{n:'Ekipa rozbiórkowa',s:['topor','tarcza'],v:[.17,.28],d:v=>`Burzyciele silniejsi o ${v}% (Kłoda, Troll, Bomba)`,f:(m,v)=>G(m,'obl',v)},
+ owczy:{n:'Owczy pęd',s:['buty','amulet'],v:[.13,.22],d:v=>`Stado silniejsze o ${v}%`,f:(m,v)=>G(m,'roj',v)},
+ gacie:{n:'Bez spodni, bez strachu',s:['topor','buty'],v:[.08,.13],d:v=>`Siłacze silniejsi o ${v}%`,f:(m,v)=>G(m,'sil',v)},
+ wnuczek:{n:'Ulubiony wnuczek',s:['broda','amulet'],v:[.13,.21],d:v=>`Twardziele silniejsi o ${v}%`,f:(m,v)=>G(m,'twa',v)},
+ oko:{n:'Prawie sokole oko',s:['helm','topor'],v:[.08,.14],d:v=>`Strzelcy silniejsi o ${v}%`,f:(m,v)=>G(m,'str',v)},
+ piora:{n:'Pożyczone skrzydła',s:['helm','amulet'],v:[.18,.3],d:v=>`Skrzydła silniejsze o ${v}%`,f:(m,v)=>G(m,'lot',v)},
+ rozbiorka:{n:'Ekipa rozbiórkowa',s:['topor','tarcza'],v:[.17,.28],d:v=>`Burzyciele silniejsi o ${v}%`,f:(m,v)=>G(m,'obl',v)},
  kucharz:{n:'Szef kuchni',s:['helm','broda'],v:[.3,.5],d:v=>`Zaklęcia silniejsze o ${v}%`,f:(m,v)=>m.sp+=v},
  zapas:{n:'Ukryta beczułka',s:['tarcza','broda'],v:[1,2],raw:1,d:v=>`+${v} miodu na początku bitwy`,f:(m,v)=>m.start+=v},
  nogi:{n:'Wiatr w kaloszach',s:['buty'],v:[.06,.1],d:v=>`Załoga biega i bije szybciej o ${v}%`,f:(m,v)=>{m.sm+=v;m.rof+=v*.5}},
@@ -139,5 +176,5 @@ const mods=h=>{const m=M0(),a=h.a||{},e=k=>Math.max(0,(a[k]||0)-5);m.dm+=.012*((
 
 /* ---- wspólne liczenie ciosu dla obu bitew ---- */
 const hitCalc=(u,t,d,kind,A,B)=>{if(u&&!u.tower){d*=t.st?A.bld:A.unit;if(t.fly)d*=A.air;if(!t.st&&t.hp<t.mx*.5)d*=A.exec;if(u.age<6)d*=A.open;if(u.hp<u.mx*.6&&!u.st)d*=A.low}if(!t.st){if(kind==='arrow')d*=B.arrow*(t.arm||1);else if(kind==='aoe')d*=B.aoe;if(t.age<4)d*=B.guard}return d};
-root.HB={itV,IDR,itRoll,BGL,bagN,DIFF,qCh,CARD,SHORT,RARE,GR,WOJ,M0,BRODY,SLOT,SUF,ABL,abV,abD,TREE,TN,TRR,trSum,trAll,trOpen,trOk,trFix,trD,eco,AT,mods,pow,price,hitCalc,FG};
+root.HB={MAL,LECZY,itV,IDR,itRoll,BGL,bagN,DIFF,qCh,CARD,SHORT,RARE,GR,WOJ,M0,BRODY,SLOT,SUF,ABL,abV,abD,TREE,TN,TRR,trSum,trAll,trOpen,trOk,trFix,trD,eco,AT,mods,pow,price,hitCalc,FG};
 })(typeof window==='undefined'?globalThis:window);

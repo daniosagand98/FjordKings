@@ -16,7 +16,7 @@ const LIST=[
  {k:'cry',g:'bit',a:'skald',n:'Ból gardła',d:'Wygrywaj bez Okrzyku.',t:[1,20,75],v:c('cry')},
  {k:'nosp',g:'bit',a:'owce',n:'Żadnych sztuczek',d:'Wygrywaj bez zagrania zaklęcia.',t:[1,20,75],v:c('nosp')},
  {k:'cheap',g:'bit',a:'olaf',n:'Wikingowie z przeceny',d:'Wygrywaj talią, której karty kosztują średnio najwyżej 3 miodu.',t:[1,15,60],v:c('cheap')},
- {k:'allk',g:'bit',a:'niedzwiedz',n:'Każdy się przyda',d:'Wygrywaj z różnymi kartami w talii.',t:[10,15,20],v:s=>s.ac?.w?.length||0},
+ {k:'allk',g:'bit',a:'niedzwiedz',n:'Każdy się przyda',d:'Wygrywaj z różnymi kartami w talii.',t:[10,20,40],v:s=>s.ac?.w?.length||0},
  {k:'kb',g:'bit',a:'bomba',n:'Remont generalny',d:'Burz wrogie wieże i budynki.',t:[25,600,3000],v:c('kb')},
  {k:'ku',g:'bit',a:'walkiria',n:'Tłok w Walhalli',d:'Pokonuj wojowników wroga.',t:[20,300,1500],v:c('ku')},
  {k:'sp',g:'bit',a:'piorun',n:'Przepisy babci',d:'Rzucaj zaklęcia w bitwach.',t:[20,400,2000],v:c('sp')},
@@ -34,7 +34,7 @@ const LIST=[
  {k:'eq',g:'boh',a:'it:topor:0:3',n:'Od stóp do głów',d:'Noś legendarne przedmioty.',t:[1,3,6],v:leg},
  {k:'melt',g:'boh',a:'it:tarcza:0:1',n:'Złom, żelazo, garnki',d:'Przetapiaj niepotrzebne przedmioty.',t:[10,40,120],v:c('melt')},
  {k:'cmax',g:'boh',a:'kruki',n:'Oczko w głowie',d:'Ulepszaj jedną wybraną kartę.',t:[5,12,21],v:s=>Math.max(...K(s))},
- {k:'cmin',g:'boh',a:'nav:talia',n:'Cała banda w formie',d:'Ulepszaj wszystkie 20 kart do tego samego poziomu.',t:[3,10,20],v:s=>Math.min(...K(s))}];
+ {k:'cmin',g:'boh',a:'nav:talia',n:'Cała banda w formie',d:'Ulepszaj 20 kart do tego samego poziomu.',t:[3,10,20],v:s=>K(s).sort((a,b)=>b-a)[19]||1}];
 /* punkty za kolejne gwiazdki, tytuły i nagrody (część pojemności magazynów) */
 const PT=[10,20,40],TIT=[[0,'Majtek od wioseł'],[100,'Pomocnik kucharza'],[300,'Wiking na okresie próbnym'],[600,'Znany w trzech wioskach'],[1000,'Pogromca jarlów'],[1500,'Bohater ballad'],[2100,'Legenda fiordu']],PAY=[.06,.12,.25];
 const stars=(a,s)=>{const v=a.v(s);return a.t.filter(x=>v>=x).length};
