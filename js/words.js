@@ -1485,4 +1485,11 @@ Rozumiem|Got it|Skjønner|Supratau
 +# XP|+# XP|+# XP|+# XP
 Zmień nazwę, wikingu!|Change your name, Viking!|Bytt navn, viking!|Pakeisk vardą, vikinge!
 Twoja nazwa jest za długa i nie mieści się w rankingu. Wybierz krótszą, najwyżej # znaków.|Your name is too long for the ranking. Pick a shorter one, up to # characters.|Navnet ditt er for langt for rankinglisten. Velg et kortere, høyst # tegn.|Tavo vardas per ilgas reitingui. Pasirink trumpesnį, iki # ženklų.
+Zegar telefonu był przestawiony. Wczytano ostatni zapis z konta.|Your phone's clock was changed. The last save from your account was loaded.|Klokken på telefonen var stilt om. Siste lagring fra kontoen er lastet inn.|Telefono laikrodis buvo pakeistas. Įkeltas paskutinis paskyros įrašas.
+Za dużo zmian nazwy. Spróbuj jutro.|Too many name changes. Try again tomorrow.|For mange navnebytter. Prøv igjen i morgen.|Per daug vardo keitimų. Bandyk rytoj.
+Zwiadowcy łapią oddech. Spróbuj za minutę.|The scouts are catching their breath. Try again in a minute.|Speiderne trekker pusten. Prøv igjen om et minutt.|Žvalgai gaudo kvapą. Bandyk po minutės.
+Nie udało się wczytać zapisu|Could not load your save|Kunne ikke laste lagringen|Nepavyko įkelti įrašo
+Twój postęp jest bezpieczny na koncie. Zamknij grę i otwórz ją jeszcze raz. Jeśli to nie pomoże, napisz do autora gry.|Your progress is safe on your account. Close the game and open it again. If that does not help, write to the author.|Fremgangen din er trygg på kontoen. Lukk spillet og åpne det igjen. Hjelper ikke det, skriv til forfatteren.|Tavo pažanga saugi paskyroje. Uždaryk žaidimą ir atidaryk iš naujo. Jei nepadeda, parašyk autoriui.
+Odśwież|Reload|Last inn på nytt|Atnaujinti
+Kontrola|Check|Kontroll|Patikra
 `.trim().split('\n').map(l=>l.split('|'));
