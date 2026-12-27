@@ -1738,4 +1738,7 @@ Awans do wyższej ligi!|Promoted to a higher league!|Opprykk til høyere liga!|P
 Trafione w rytm:|Hit in rhythm:|Traff i takt:|Pataikyta į ritmą:
 Nowy rekord!|New record!|Ny rekord!|Naujas rekordas!
 Uwaga...|Get ready...|Gjør deg klar...|Dėmesio...
+Poszukamy prawdziwego gracza na twoim poziomie. Wygrana to #% jego surowców i # trofeów, a przegrana to # trofeów.|We will look for a real player at your level. A win takes #% of their resources and gives # trophies, a loss is # trophies.|Vi leter etter en ekte spiller på ditt nivå. Seier gir #% av ressursene og # trofeer, tap gir # trofeer.|Ieškosime tikro tavo lygio žaidėjo. Pergalė – #% jo išteklių ir # trofėjų, pralaimėjimas – # trofėjai.
+Pierwsza wygrana: # trofeów, cały łup i przedmiot. Przegrana poniżej #% zniszczeń: # trofeów.|First win: # trophies, full loot and an item. Loss below #% destruction: # trophies.|Første seier: # trofeer, fullt bytte og en gjenstand. Tap under #% ødeleggelse: # trofeer.|Pirma pergalė: # trofėjų, visas grobis ir daiktas. Pralaimėjimas, kai sunaikinta mažiau nei #%: # trofėjų.
+Przegrany wyścig to # trofeów. Poniżej # trofeów nic nie tracisz.|A lost race is # trophies. Below # trophies you lose nothing.|Et tapt kappløp gir # trofeer. Under # trofeer mister du ingenting.|Pralaimėtos lenktynės: # trofėjai. Turėdamas mažiau nei # trofėjų nieko neprarandi.
 `.trim().split('\n').map(l=>l.split('|'));
