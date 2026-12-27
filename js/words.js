@@ -1674,4 +1674,68 @@ Niewidoczny dla wież|Hidden from towers|Usynlig for tårn|Nematomas bokštams
 Podpala|Sets on fire|Tenner på|Padega
 Rozpada się|Falls apart|Faller fra hverandre|Subyra
 Szarżuje|Charges|Stormer|Puolimas įsibėgėjus
+Wyścigi konne|Horse races|Hesteløp|Žirgų lenktynės
+Postaw na konia albo pojedź własnym|Bet on a horse or ride your own|Sats på en hest eller ri din egen|Statyk už žirgą arba jok savo
+Postaw na konia|Bet on a horse|Sats på en hest|Statyk už žirgą
+Wybierz zwycięzcę i oglądaj wyścig|Pick the winner and watch the race|Velg vinneren og se løpet|Pasirink nugalėtoją ir žiūrėk lenktynes
+Zagraj wyścig|Ride a race|Ri et løp|Jok lenktynėse
+Trenuj własnego konia i jedź po zwycięstwo|Train your own horse and ride to victory|Tren din egen hest og ri til seier|Treniruok savo žirgą ir jok į pergalę
+Grom|Thunder|Torden|Griausmas
+Kluska|Dumpling|Bollen|Kukulis
+Rdza|Rusty|Rusten|Rūdis
+Burza|Storm|Stormen|Audra
+Owsianka|Porridge|Grøten|Košė
+Kopytko|Tiny Hoof|Lillehov|Kanopėlė
+Ślimak|Snail|Sneglen|Sraigė
+Kichacz|Sneezer|Nyseren|Čiaudalius
+Bimber|Moonshine|Heimebrent|Samanė
+Strzała|Arrow|Pilen|Strėlė
+Zadyszka|Wheezy|Andpusten|Dusulys
+Wybierz konia|Pick a horse|Velg en hest|Pasirink žirgą
+Możesz wygrać:|You can win:|Du kan vinne:|Gali laimėti:
+START|START|START|STARTAS
+START!|GO!|START!|STARTAS!
+Pomiń|Skip|Hopp over|Praleisti
+Konie na starcie...|Horses at the start...|Hestene er klare...|Žirgai prie starto...
+Ruszyli!|And they're off!|Der gikk startskuddet!|Pajudėjo!
+wychodzi na prowadzenie!|takes the lead!|tar ledelsen!|pirmauja!
+wyprzedza wszystkich!|overtakes them all!|går forbi alle!|aplenkia visus!
+wyrywa do przodu!|surges ahead!|rykker i front!|veržiasi į priekį!
+mija rywali jak drzewa!|passes rivals like trees!|passerer dem som trær!|lenkia varžovus kaip medžius!
+zwalnia, bo zobaczył marchewkę|slows down: spotted a carrot|sakker farten, så en gulrot|lėtėja, nes pamatė morką
+macha ogonem do widowni|waves its tail at the crowd|vifter med halen til folket|moja uodega žiūrovams
+łapie oddech|catches its breath|trekker pusten|gaudo kvapą
+ogląda się za siebie|looks over its shoulder|ser seg over skulderen|žvalgosi atgal
+Ostatnia prosta!|The final straight!|Oppløpet!|Paskutinė tiesioji!
+wygrywa wyścig!|wins the race!|vinner løpet!|laimi lenktynes!
+Twój koń|Your horse|Hesten din|Tavo žirgas
+Poprzednia maść|Previous coat|Forrige farge|Ankstesnė spalva
+Następna maść|Next coat|Neste farge|Kita spalva
+Zmień imię|Change name|Bytt navn|Pakeisti vardą
+Liga|League|Liga|Lyga
+Siły:|Energy:|Krefter:|Jėgos:
+Szybkość|Speed|Fart|Greitis
+Kondycja|Stamina|Kondisjon|Ištvermė
+Zryw|Sprint|Spurt|Spurtas
+Szybszy galop przez cały bieg|Faster gallop for the whole race|Raskere galopp hele løpet|Greitesni šuoliai visose lenktynėse
+Mniej zwalnia pod koniec i wybacza pomyłki|Slows less at the end and forgives mistakes|Sakker mindre mot slutten og tåler feil|Mažiau lėtėja gale ir atleidžia klaidas
+Mocniejszy finisz przy klikaniu|Stronger finish when tapping|Sterkere avslutning når du trykker|Stipresnis finišas spaudžiant
+Trenuj|Train|Tren|Treniruok
+Mistrz|Master|Mester|Meistras
+Rozbuduj stajnię|Upgrade the stable|Bygg ut stallen|Plėsk arklidę
+Za wygraną:|For a win:|For seier:|Už pergalę:
+Rekord:|Record:|Rekord:|Rekordas:
+JEDŹ|RIDE|RI|JOK
+Koń odpoczywa|The horse is resting|Hesten hviler|Žirgas ilsisi
+PUDŁO|MISS|BOM|PRO ŠALĮ
+IDEALNIE!|PERFECT!|PERFEKT!|TOBULA!
+DOBRZE|GOOD|BRA|GERAI
+KLIKAJ!|TAP!|TRYKK!|SPAUSK!
+FINISZ!|SPRINT!|SPURT!|FINIŠAS!
+META!|FINISH!|MÅL!|FINIŠAS!
+Awans do wyższej ligi!|Promoted to a higher league!|Opprykk til høyere liga!|Pakilai į aukštesnę lygą!
+#. miejsce|Place #|#. plass|# vieta
+Trafione w rytm:|Hit in rhythm:|Traff i takt:|Pataikyta į ritmą:
+Nowy rekord!|New record!|Ny rekord!|Naujas rekordas!
+Uwaga...|Get ready...|Gjør deg klar...|Dėmesio...
 `.trim().split('\n').map(l=>l.split('|'));

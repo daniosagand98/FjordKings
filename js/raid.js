@@ -244,5 +244,6 @@ const WM=[...new Set(['woj','hero',...(deck||[]).flatMap(k=>[k,HB.CARD[k]?.rozp?
 const SCG=new T.PlaneGeometry(1,1).rotateX(-PI/2),BO=new T.Object3D(),AUC=new T.Color(.12,.62,.4),WHT=new T.Color(1,1,1),HRT=new T.Color(1.900,1.450,1.400),MGL=new T.Color(1.25,1.3,1.4),FRZ=new T.Color(.62,.95,1.350),RGE=new T.Color(1.250,1.080,.8),V=new T.Vector3(),UPV=new T.Vector3(0,1,0),ICE={g:new T.IcosahedronGeometry(1,1).scale(.68,1.060,.68),m:new T.MeshStandardMaterial({color:0xa8e4ff,transparent:true,opacity:.55,roughness:.1})},rg=new T.RingGeometry(.62,.8,22).rotateX(-PI/2),RG={g:rg,b:new T.MeshBasicMaterial({color:0x5cc4ff,transparent:true,opacity:.75,depthWrite:false}),r:new T.MeshBasicMaterial({color:0xff5a44,transparent:true,opacity:.75,depthWrite:false})};
 /* plansza powstaje już przy oknie przed bitwą, żeby start był szybki */
 const prep=(W3,map)=>{const o=BD;BD=BDS['raid'+map];build(W3);BD=o};
-return{__g:()=>geos(),start,pic,H,setHero,prep,tier}
+/* przybory do figurek dla toru wyścigowego (js/tor.js) */const F={X,DK,cap,lathe,bl,lk,cy,sph,con,tor,dome,mini,O,W,armG,weld,TM,TW,Kit};
+return{__g:()=>geos(),F,start,pic,H,setHero,prep,tier}
 })();
