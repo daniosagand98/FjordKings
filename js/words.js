@@ -1741,4 +1741,9 @@ Uwaga...|Get ready...|Gjør deg klar...|Dėmesio...
 Poszukamy prawdziwego gracza na twoim poziomie. Wygrana to #% jego surowców i # trofeów, a przegrana to # trofeów.|We will look for a real player at your level. A win takes #% of their resources and gives # trophies, a loss is # trophies.|Vi leter etter en ekte spiller på ditt nivå. Seier gir #% av ressursene og # trofeer, tap gir # trofeer.|Ieškosime tikro tavo lygio žaidėjo. Pergalė – #% jo išteklių ir # trofėjų, pralaimėjimas – # trofėjai.
 Pierwsza wygrana: # trofeów, cały łup i przedmiot. Przegrana poniżej #% zniszczeń: # trofeów.|First win: # trophies, full loot and an item. Loss below #% destruction: # trophies.|Første seier: # trofeer, fullt bytte og en gjenstand. Tap under #% ødeleggelse: # trofeer.|Pirma pergalė: # trofėjų, visas grobis ir daiktas. Pralaimėjimas, kai sunaikinta mažiau nei #%: # trofėjų.
 Przegrany wyścig to # trofeów. Poniżej # trofeów nic nie tracisz.|A lost race is # trophies. Below # trophies you lose nothing.|Et tapt kappløp gir # trofeer. Under # trofeer mister du ingenting.|Pralaimėtos lenktynės: # trofėjai. Turėdamas mažiau nei # trofėjų nieko neprarandi.
+# nowych kart!|# new cards!|# nye kort!|# naujų kortų!
+Teraz masz do wyboru # kart.|There are now # cards to choose from.|Nå har du # kort å velge mellom.|Dabar gali rinktis iš # kortų.
+Masz już # z nich:|You already have # of them:|Du har allerede # av dem:|Jau turi # iš jų:
+Odblokujesz je, rozbudowując chatę:|Upgrade the jarl's hall to unlock:|Bygg ut jarlens hall for å låse opp:|Atrakinsi plėsdamas jarlo namus:
+Zobacz karty|See the cards|Se kortene|Žiūrėti kortas
 `.trim().split('\n').map(l=>l.split('|'));
