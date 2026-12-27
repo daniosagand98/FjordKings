@@ -1530,7 +1530,7 @@ Ukończ sto wypraw|Finish a hundred quests|Fullfør hundre ferder|Užbaik šimt�
 Rozbuduj wszystkie budynki do poziomu #|Upgrade every building to level #|Bygg ut alle bygninger til nivå #|Patobulink visus pastatus iki # lygio
 Wygraj dwieście bitew|Win two hundred battles|Vinn to hundre slag|Laimėk du šimtus mūšių
 Następny za|Next one in|Neste om|Kitas po
-Pełna beczka za|Full barrel in|Full tønne om|Pilna statinė po
+Pełna za|Full in|Full om|Pilna po
 Beczka jest pełna.|The barrel is full.|Tønna er full.|Statinė pilna.
 Nie przegap niczego!|Don't miss a thing!|Ikke gå glipp av noe!|Nieko nepraleisk!
 Damy znać, gdy skończy się budowa, bohater wróci z wyprawy albo beczka miodu będzie pełna.|We'll let you know when a building is finished, your hero is back from a quest or the mead barrel is full.|Vi sier fra når et bygg er ferdig, helten er tilbake fra ferden eller mjødtønna er full.|Pranešime, kai baigsis statyba, herojus grįš iš žygio arba midaus statinė bus pilna.
@@ -1548,4 +1548,5 @@ Kliknij ikonę obok adresu strony, na górze przeglądarki.|Click the icon next 
 Zezwól na powiadomienia i odśwież stronę.|Allow notifications and reload the page.|Tillat varsler og last inn siden på nytt.|Leisk pranešimus ir atnaujink puslapį.
 Przyjęte! Zaraz start.|Accepted! Starting soon.|Godtatt! Starter snart.|Priimta! Tuoj startas.
 Rywal zniknął. Spróbujcie jeszcze raz.|Your rival disappeared. Try again.|Motstanderen forsvant. Prøv igjen.|Varžovas dingo. Pabandykite dar kartą.
+(# z przedmiotów)|(# from items)|(# fra gjenstander)|(# iš daiktų)
 `.trim().split('\n').map(l=>l.split('|'));
