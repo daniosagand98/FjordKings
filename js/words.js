@@ -1893,4 +1893,5 @@ Najwyższa liga. Wyżej jest już tylko Asgard.|Top league. Only Asgard is highe
 Wygrana dodaje gwiazdkę, miejsce poza podium zabiera.|A win adds a star, finishing off the podium takes one.|Seier gir en stjerne, plass utenfor pallen tar en.|Pergalė prideda žvaigždę, vieta ne ant pakylos atima.
 Zbierz trzy gwiazdki, a kolejna wygrana da awans.|Collect three stars and the next win moves you up.|Samle tre stjerner, så gir neste seier opprykk.|Surink tris žvaigždes, o kita pergalė pakels aukštyn.
 Trzy gwiazdki i wygrana to awans. Zero gwiazdek i miejsce poza podium to spadek.|Three stars and a win move you up. Zero stars and off the podium moves you down.|Tre stjerner og seier gir opprykk. Null stjerner og plass utenfor pallen gir nedrykk.|Trys žvaigždės ir pergalė kelia. Nulis žvaigždžių ir vieta ne ant pakylos nuleidžia.
+Spacja|Space|Mellomrom|Tarpas
 `.trim().split('\n').map(l=>l.split('|'));
