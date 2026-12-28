@@ -169,7 +169,7 @@ function wynikJ(q,T,RV){mode='wyn';const K=kon(),m=q.fin,nw=nagr(m,q.g),rek=!K.b
 /* ---------- inni gracze: liga, tabele i wyścig ze znajomym (baza: baza/konie.sql) ---------- */
 const esc=v=>E.esc(v),siec=(f,a,ms=6e3)=>E.on()?E.zq(f,a,ms):Promise.reject(Error('bez konta')),spij=ms=>new Promise(r=>setTimeout(r,ms)),NTx='Brak połączenia. Sprawdź internet.';
 /* dane od innych graczy składamy od nowa ze znanych części */
-const imO=v=>{v=czI(v??'');return zleI(v)?'':v},wyg=w=>({col:I(w?.col,0,0,4),cl:I(w?.cl,0,0,5),sk:I(w?.sk,0,0,3),bi:Number.isFinite(w?.b)&&HB.BRODY[w.b]?.[0]?.[w.r]?[w.b,w.r]:0});
+const imO=v=>{v=czI(v??'');return zleI(v)?'':v},wyg=w=>({col:I(w?.col,0,0,HB.WLOSY.length-1),cl:I(w?.cl,0,0,5),sk:HB.skOk(w?.sk),bi:Number.isFinite(w?.b)&&HB.BRODY[w.b]?.[0]?.[w.r]?[w.b,w.r]:0});
 const obcy=q=>({n:String(q.n??'?').slice(0,24),im:imO(q.im),m:I(q.m,0,0,7),w:wyg(q.w)});
 /* konia komputera poznaje się po ikonce robota przy nazwie gracza */
 const ROB='<svg class="rob" viewBox="0 0 24 24" role="img" aria-label="Robot" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7V3.500M5.500 7h13a2 2 0 012 2v8.500a2 2 0 01-2 2h-13a2 2 0 01-2-2V9a2 2 0 012-2zM1.500 12v3.500M22.500 12v3.500M9.500 16h5"/><path stroke-width="3.400" d="M8.800 11.800v.01M15.200 11.800v.01"/><circle cx="12" cy="3" r="1.300" fill="currentColor" stroke="none"/></svg>';

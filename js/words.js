@@ -612,7 +612,7 @@ Zmiana zadziała od następnej bitwy|The change applies from the next battle|End
 Zmienia się od razu, bez ponownego uruchamiania.|Changes right away, no restart needed.|Endres med en gang, uten omstart.|Pasikeičia iškart, be paleidimo iš naujo.
 Zmierzch|Dusk|Skumring|Prieblanda
 Zmień|Change|Bytt|Keisti
-Zmień imię i wygląd|Change name and look|Endre navn og utseende|Keisti vardą ir išvaizdą
+Zmień wygląd|Change look|Endre utseende|Keisti išvaizdą
 Zmień obronę|Change defence|Endre forsvaret|Keisti gynybą
 Zna skróty|Knows Shortcuts|Kjenner snarveier|Žino trumpesnį kelią
 Znajdź zaginiony but jarla|Find the jarl's missing boot|Finn jarlens forsvunne støvel|Rask dingusį jarlo batą
@@ -1817,4 +1817,10 @@ Karczmarz kupił drugą chochlę, więc bohater częściej ruszy na wyprawę.|Th
 Z wypraw wypada więcej przedmiotów|Quests drop more items|Ferdene gir flere gjenstander|Žygiuose randama daugiau daiktų
 A gdy długo nic nie wpada, następny masz jak w banku.|And after a long dry spell, the next one is a sure thing.|Og etter en lang tørke er den neste helt sikker.|O jei ilgai nieko nėra, kitas daiktas garantuotas.
 Robot|Robot|Robot|Robotas
+Wygląd|Look|Utseende|Išvaizda
+Mężczyzna|Man|Mann|Vyras
+Kobieta|Woman|Kvinne|Moteris
+Fryzura|Hair style|Frisyre|Šukuosena
+Długa|Long|Langt|Ilga
+Tak samo nazywa się twój bohater.|Your hero has the same name.|Helten din har samme navn.|Taip pat vadinasi ir tavo herojus.
 `.trim().split('\n').map(l=>l.split('|'));
