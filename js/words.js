@@ -1679,7 +1679,7 @@ Postaw na konia albo pojedź własnym|Bet on a horse or ride your own|Sats på e
 Postaw na konia|Bet on a horse|Sats på en hest|Statyk už žirgą
 Wybierz zwycięzcę i oglądaj wyścig|Pick the winner and watch the race|Velg vinneren og se løpet|Pasirink nugalėtoją ir žiūrėk lenktynes
 Zagraj wyścig|Ride a race|Ri et løp|Jok lenktynėse
-Trenuj własnego konia i jedź po zwycięstwo|Train your own horse and ride to victory|Tren din egen hest og ri til seier|Treniruok savo žirgą ir jok į pergalę
+Trenuj konia i awansuj w ligach|Train your horse and climb the leagues|Tren hesten og klatre i ligaene|Treniruok žirgą ir kilk lygose
 Grom|Thunder|Torden|Griausmas
 Kluska|Dumpling|Bollen|Kukulis
 Rdza|Rusty|Rusten|Rūdis
@@ -1775,4 +1775,45 @@ Imię konia|Horse name|Hestens navn|Žirgo vardas
 Maść #|Coat #|Farge #|Spalva #
 Imię i maść wybierasz raz, na stałe.|You choose the name and coat once, for good.|Du velger navn og farge én gang, for godt.|Vardą ir spalvą renkiesi vieną kartą, visam laikui.
 Imię musi mieć od # do # znaków.|The name must be # to # characters long.|Navnet må ha # til # tegn.|Vardas turi būti nuo # iki # ženklų.
+Wyścig ze znajomym|Race a friend|Løp mot en venn|Lenktynės su draugu
+Na żywo, na równych koniach|Live, on equal horses|Direkte, på like hester|Gyvai, lygiais žirgais
+Tabele|Standings|Tabeller|Lentelės
+Twoja liga i najlepsze czasy|Your league and the best times|Ligaen din og de beste tidene|Tavo lyga ir geriausi laikai
+Najlepsze czasy|Best times|Beste tider|Geriausi laikai
+Liga #|League #|Liga #|Lyga #
+Jeszcze nikt nie ma czasu. Bądź pierwszy!|No one has a time yet. Be the first!|Ingen har en tid ennå. Bli den første!|Dar niekas neturi laiko. Būk pirmas!
+W wyścigu ligowym jedziesz z końmi z tej tabeli. Boty znikną, gdy przybędzie graczy.|In league races you ride against horses from this table. The bots will leave as more players join.|I ligaløp rir du mot hester fra denne tabellen. Robotene forsvinner når flere spillere kommer til.|Lygos lenktynėse joji su žirgais iš šios lentelės. Botai dings, kai atsiras daugiau žaidėjų.
+W wyścigu ligowym jedziesz z końmi z tej tabeli.|In league races you ride against horses from this table.|I ligaløp rir du mot hester fra denne tabellen.|Lygos lenktynėse joji su žirgais iš šios lentelės.
+Liczy się najlepszy czas z wyścigów ligowych.|Your best time from league races counts.|Den beste tiden fra ligaløp teller.|Skaičiuojamas geriausias lygos lenktynių laikas.
+Obaj jedziecie na żywo, na równych koniach i w ten sam rytm.|You both ride live, on equal horses and to the same rhythm.|Dere rir direkte, på like hester og i samme rytme.|Abu jojate gyvai, lygiais žirgais ir tuo pačiu ritmu.
+Wygrane z nagrodą dziś: jeszcze #|Rewarded wins left today: #|Seire med belønning igjen i dag: #|Šiandien liko pergalių su prizu: #
+Nagrody za dziś odebrane. Zostaje sława.|Today's rewards are claimed. Only glory is left.|Dagens belønninger er hentet. Bare æren gjenstår.|Šiandienos prizai atsiimti. Lieka tik šlovė.
+Nie masz jeszcze znajomych do wyścigu. Zaprosisz ich w oknie Znajomi.|You have no friends to race yet. Invite them in the Friends window.|Du har ingen venner å løpe mot ennå. Inviter dem i Venner-vinduet.|Dar neturi draugų lenktynėms. Pakviesk juos lange „Draugai“.
+Wyzwij|Challenge|Utfordre|Mesti iššūkį
+Nie udało się. Spróbuj za chwilę.|That did not work. Try again in a moment.|Det gikk ikke. Prøv igjen om litt.|Nepavyko. Pabandyk po akimirkos.
+Nie tym razem. Może właśnie czyści kopyta.|Not this time. Maybe they are cleaning hooves.|Ikke denne gangen. Kanskje det er hovstell nå.|Ne šį kartą. Gal kaip tik valo kanopas.
+Czekam na wynik rywala...|Waiting for the rival's result...|Venter på rivalens resultat...|Laukiu varžovo rezultato...
+Wyścig przerwany|Race interrupted|Løpet ble avbrutt|Lenktynės nutrūko
+Rewanż|Rematch|Omkamp|Revanšas
+REMIS|DRAW|UAVGJORT|LYGIOSIOS
+nie dojechał|did not finish|kom ikke i mål|nefinišavo
+Wpuść graczy do wyścigów|Let players into the races|Slipp spillerne inn i løpene|Įleisti žaidėjus į lenktynes
+Wyścigi są otwarte. Zamknij je|The races are open. Close them|Løpene er åpne. Steng dem|Lenktynės atidarytos. Uždaryti
+Wpuścić graczy?|Let players in?|Slippe spillerne inn?|Įleisti žaidėjus?
+Zamknąć wyścigi?|Close the races?|Stenge løpene?|Uždaryti lenktynes?
+Wszyscy gracze od razu zobaczą wyścigi konne w stajni.|All players will see horse races in the stable right away.|Alle spillere ser hesteløpene i stallen med en gang.|Visi žaidėjai iškart matys žirgų lenktynes arklidėse.
+Wyścigi konne znikną graczom. Zostaną tobie i kontu testowemu.|Horse races will disappear for players. You and the test account keep them.|Hesteløpene forsvinner for spillerne. Du og testkontoen beholder dem.|Žirgų lenktynės žaidėjams dings. Jos liks tau ir testinei paskyrai.
+Wyzwanie na wyścig konny!|Horse race challenge!|Utfordring til hesteløp!|Iššūkis žirgų lenktynėms!
+Obaj jedziecie na żywo, na równych koniach i w ten sam rytm. Kto pierwszy na mecie, ten wygrywa.|You both ride live, on equal horses and to the same rhythm. First across the line wins.|Dere rir direkte, på like hester og i samme rytme. Førstemann i mål vinner.|Abu jojate gyvai, lygiais žirgais ir tuo pačiu ritmu. Laimi tas, kas pirmas finišuoja.
+Wyścigi potrzebują widoku 3D|Races need the 3D view|Løpene trenger 3D-visning|Lenktynėms reikia 3D vaizdo
+{a} wyzywa cię na wyścig konny!|{a} challenges you to a horse race!|{a} utfordrer deg til hesteløp!|{a} kviečia tave į žirgų lenktynes!
+Wyścig konny, rywal {a}: wygrana|Horse race against {a}: won|Hesteløp mot {a}: seier|Žirgų lenktynės su {a}: pergalė
+Wyścig konny, rywal {a}: przegrana|Horse race against {a}: lost|Hesteløp mot {a}: tap|Žirgų lenktynės su {a}: pralaimėta
+Wyścig konny, rywal {a}: remis|Horse race against {a}: draw|Hesteløp mot {a}: uavgjort|Žirgų lenktynės su {a}: lygiosios
+Tak|Yes|Ja|Taip
+Dobre wieści, wikingu!|Good news, Viking!|Gode nyheter, viking!|Geros naujienos, vikinge!
+Miód robi się szybciej|Mead brews faster|Mjøden brygges raskere|Midus gaminasi greičiau
+Karczmarz kupił drugą chochlę, więc bohater częściej ruszy na wyprawę.|The innkeeper bought a second ladle, so your hero can go on quests more often.|Kroverten kjøpte en øse til, så helten kan dra på ferd oftere.|Smuklininkas nupirko antrą samtį, todėl herojus dažniau leisis į žygius.
+Z wypraw wypada więcej przedmiotów|Quests drop more items|Ferdene gir flere gjenstander|Žygiuose randama daugiau daiktų
+A gdy długo nic nie wpada, następny masz jak w banku.|And after a long dry spell, the next one is a sure thing.|Og etter en lang tørke er den neste helt sikker.|O jei ilgai nieko nėra, kitas daiktas garantuotas.
 `.trim().split('\n').map(l=>l.split('|'));
