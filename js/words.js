@@ -1842,11 +1842,6 @@ Obaj atakujecie taką samą osadę. Dziś już bez trofeów.|You both attack the
 Talia #|Deck #|Kortstokk #|Kaladė #
 Spadek do niższej ligi|Down to a lower league|Nedrykk til lavere liga|Nukritai į žemesnę lygą
 Jeszcze jedna wygrana i awansujesz.|One more win and you move up.|En seier til, så rykker du opp.|Dar viena pergalė ir kilsi aukštyn.
-Uwaga, jeszcze jedna porażka i spadasz.|Careful, one more loss and you drop.|Pass på, ett tap til og du rykker ned.|Atsargiai, dar vienas pralaimėjimas ir nukrisi.
-Najwyższa liga. Dwie porażki z rzędu to spadek.|Top league. Two losses in a row and you drop.|Øverste liga. To tap på rad gir nedrykk.|Aukščiausia lyga. Du pralaimėjimai iš eilės – krenti.
-Dwie wygrane z rzędu to awans, dwie porażki to spadek.|Two wins in a row move you up, two losses move you down.|To seire på rad gir opprykk, to tap gir nedrykk.|Dvi pergalės iš eilės kelia, du pralaimėjimai nuleidžia.
-Dwie wygrane z rzędu to awans.|Two wins in a row move you up.|To seire på rad gir opprykk.|Dvi pergalės iš eilės kelia aukštyn.
-Dwie wygrane z rzędu to awans, dwie porażki (poza podium) to spadek.|Two wins in a row move you up, two losses (off the podium) move you down.|To seire på rad gir opprykk, to tap (utenfor pallen) gir nedrykk.|Dvi pergalės iš eilės kelia, du pralaimėjimai (ne ant pakylos) nuleidžia.
 Twoja liga|Your league|Din liga|Tavo lyga
 to koń komputera.|is a computer horse.|er en datahest.|yra kompiuterio žirgas.
 Zamień kilka przedmiotów na jeden lepszej klasy|Turn a few items into one of a better class|Gjør flere gjenstander om til én av bedre klasse|Paversk kelis daiktus vienu geresnės klasės
@@ -1869,7 +1864,7 @@ Tarcza zadziałała!|The shield worked!|Skjoldet virket!|Skydas suveikė!
 Osada padła, ale wszystkie surowce zostały u ciebie.|The village fell, but you kept all your resources.|Landsbyen falt, men du beholdt alle ressursene.|Kaimas krito, bet visi ištekliai liko pas tave.
 Wyścigi konne w stajni!|Horse races in the stable!|Hesteløp i stallen!|Žirgų lenktynės arklidėse!
 Nazwij konia i jedź w lidze|Name your horse and ride in the league|Gi hesten navn og ri i ligaen|Pavadink žirgą ir jok lygoje
-Dwie wygrane z rzędu i awansujesz. Im wyżej, tym szybciej i ładniej: od błotnej łąki po Złoty Tor Odyna.|Two wins in a row and you move up. The higher, the faster and fancier: from a muddy meadow to Odin's Golden Track.|To seire på rad, så rykker du opp. Jo høyere, jo raskere og finere: fra gjørmeeng til Odins gullbane.|Dvi pergalės iš eilės ir kyli aukštyn. Kuo aukščiau, tuo greičiau ir gražiau: nuo purvinos pievos iki auksinės Odino trasos.
+Zbierz trzy gwiazdki, wygraj jeszcze raz i awansujesz. Im wyżej, tym szybciej i ładniej: od błotnej łąki po Złoty Tor Odyna.|Collect three stars, win once more and you move up. The higher, the faster and fancier: from a muddy meadow to Odin's Golden Track.|Samle tre stjerner, vinn én gang til, så rykker du opp. Jo høyere, jo raskere og finere: fra gjørmeeng til Odins gullbane.|Surink tris žvaigždes, laimėk dar kartą ir kyli aukštyn. Kuo aukščiau, tuo greičiau ir gražiau: nuo purvinos pievos iki auksinės Odino trasos.
 Ścigaj się ze znajomymi|Race your friends|Kappri med venner|Lenktyniauk su draugais
 Do sześciu osób naraz, na żywo i na równych koniach.|Up to six people at once, live and on equal horses.|Opptil seks personer samtidig, direkte og på like hester.|Iki šešių žmonių vienu metu, gyvai ir lygiais žirgais.
 Wybierz faworyta i oglądaj wyścig.|Pick a favourite and watch the race.|Velg en favoritt og se løpet.|Pasirink favoritą ir žiūrėk lenktynes.
@@ -1881,4 +1876,21 @@ Ostatnio|Last seen|Sist sett|Paskutinį kartą
 To łup za nowy rekord zniszczeń. Następny dostaniesz, gdy zniszczysz więcej niż #%.|This is loot for a new destruction record. You get more once you destroy over #%.|Dette er bytte for ny ødeleggelsesrekord. Mer får du når du ødelegger over #%.|Tai grobis už naują sugriovimo rekordą. Kitą gausi, kai sugriausi daugiau nei #%.
 Twój rekord zniszczeń: #%. Za przegraną łup dostaniesz dopiero, gdy go pobijesz.|Your destruction record: #%. After a loss you only get loot if you beat it.|Din ødeleggelsesrekord: #%. Etter et tap får du bytte bare om du slår den.|Tavo sugriovimo rekordas: #%. Pralaimėjęs grobį gausi tik jį pagerinęs.
 Za przegraną dostajesz łup tylko wtedy, gdy pobijesz swój rekord zniszczeń.|After a loss you only get loot if you beat your destruction record.|Etter et tap får du bytte bare om du slår ødeleggelsesrekorden din.|Pralaimėjęs grobį gauni tik pagerinęs savo sugriovimo rekordą.
+Karty w obronie|Cards on defence|Kort i forsvar|Gynybos kortos
+Karty w obronie:|Cards on defence:|Kort i forsvar:|Gynybos kortos:
+W obronie|Defending|I forsvar|Gynyboje
+Dodaj kartę|Add a card|Legg til kort|Pridėti kortą
+Biją się za ciebie, gdy ktoś napadnie osadę, ale nie płyną na najazdy. Pierwsza stoi przy bramie, następne wybiegają, kiedy padają budynki.|They fight for you when someone attacks your village, but they do not sail on raids. The first stands by the gate, the next ones run out as buildings fall.|De slåss for deg når noen angriper bygda, men de blir ikke med på plyndring. Den første står ved porten, de neste løper ut når bygninger faller.|Jos kovoja už tave, kai kas nors užpuola gyvenvietę, bet neplaukia į antpuolius. Pirmoji stovi prie vartų, kitos išbėga, kai griūva pastatai.
+Kto zostaje w osadzie?|Who stays in the village?|Hvem blir igjen i bygda?|Kas lieka gyvenvietėje?
+Im wyższy poziom karty i im więcej kosztuje miodu, tym lepiej broni.|The higher the card level and the more mead it costs, the better it defends.|Jo høyere nivå og jo mer mjød kortet koster, desto bedre forsvarer det.|Kuo aukštesnis kortos lygis ir kuo daugiau midaus ji kainuoja, tuo geriau gina.
+Zdejmij z obrony|Remove from defence|Ta ut av forsvaret|Pašalinti iš gynybos
+w talii, #|in deck, #|i kortstokk, #|kaladėje, #
+Szare karty bronią twojej osady i nie płyną.|Grey cards defend your village and stay home.|Grå kort forsvarer bygda og blir hjemme.|Pilkos kortos gina gyvenvietę ir neplaukia.
+Karty z tarczą bronią osady i nie płyną na najazdy. Wymień je albo zdejmij z obrony.|Cards with a shield defend the village and do not sail on raids. Swap them or remove them from defence.|Kort med skjold forsvarer bygda og blir ikke med på plyndring. Bytt dem ut eller ta dem ut av forsvaret.|Kortos su skydu gina gyvenvietę ir neplaukia į antpuolius. Pakeisk jas arba pašalink iš gynybos.
+Ta karta broni osady, więc nie płynie na najazdy.|This card defends the village, so it does not sail on raids.|Dette kortet forsvarer bygda, så det blir ikke med på plyndring.|Ši korta gina gyvenvietę, todėl neplaukia į antpuolius.
+Uwaga, porażka oznacza teraz spadek.|Careful, a loss now means dropping down.|Pass på, et tap nå betyr nedrykk.|Atsargiai, pralaimėjimas dabar reiškia kritimą.
+Najwyższa liga. Wyżej jest już tylko Asgard.|Top league. Only Asgard is higher.|Øverste liga. Bare Åsgard er høyere.|Aukščiausia lyga. Aukščiau tik Asgardas.
+Wygrana dodaje gwiazdkę, miejsce poza podium zabiera.|A win adds a star, finishing off the podium takes one.|Seier gir en stjerne, plass utenfor pallen tar en.|Pergalė prideda žvaigždę, vieta ne ant pakylos atima.
+Zbierz trzy gwiazdki, a kolejna wygrana da awans.|Collect three stars and the next win moves you up.|Samle tre stjerner, så gir neste seier opprykk.|Surink tris žvaigždes, o kita pergalė pakels aukštyn.
+Trzy gwiazdki i wygrana to awans. Zero gwiazdek i miejsce poza podium to spadek.|Three stars and a win move you up. Zero stars and off the podium moves you down.|Tre stjerner og seier gir opprykk. Null stjerner og plass utenfor pallen gir nedrykk.|Trys žvaigždės ir pergalė kelia. Nulis žvaigždžių ir vieta ne ant pakylos nuleidžia.
 `.trim().split('\n').map(l=>l.split('|'));
