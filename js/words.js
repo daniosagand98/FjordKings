@@ -1924,4 +1924,13 @@ Do kuźni|To the smithy|Til smia|Į kalvę
 Twój koń: trening i cechy|Your horse: training and stats|Hesten din: trening og egenskaper|Tavo žirgas: treniruotės ir savybės
 Wybierz imię i maść|Choose a name and coat|Velg navn og farge|Išrink vardą ir spalvą
 Nie udało się sprawdzić, czy nie jesteś robotem. Spróbuj jeszcze raz.|We could not check that you are not a robot. Try again.|Vi fikk ikke sjekket at du ikke er en robot. Prøv igjen.|Nepavyko patikrinti, ar nesi robotas. Bandyk dar kartą.
+Karty bronią osady!|Cards defend your village!|Kort forsvarer landsbyen!|Kortos gina gyvenvietę!
+Wystaw obrońców|Post defenders|Sett ut forsvarere|Pastatyk gynėjus
+Wybrane karty same biegną na każdego, kto napadnie twoją osadę.|The cards you pick charge at anyone who raids your village.|Kortene du velger, stormer mot alle som angriper landsbyen din.|Pasirinktos kortos pačios puola kiekvieną, kas užpuola tavo gyvenvietę.
+Coś za coś|Give and take|Noe for noe|Kažkas už kažką
+Karta, która broni, nie płynie na najazdy, dopóki jej nie zdejmiesz.|A defending card does not sail on raids until you take it off.|Et kort som forsvarer, blir ikke med på tokt før du tar det av.|Ginanti korta neplaukia į žygius, kol jos nenuimi.
+Do czterech miejsc|Up to four slots|Opptil fire plasser|Iki keturių vietų
+Pierwsze masz od 4. poziomu chaty, kolejne od 6., 9. i 12.|The first opens at hall level 4, the next at 6, 9 and 12.|Den første åpnes på hallnivå 4, de neste på 6, 9 og 12.|Pirmoji atsiveria nuo 4 trobos lygio, kitos nuo 6, 9 ir 12.
+W kuźni wzmocnisz noszone przedmioty nawet do +10.|In the smithy you can strengthen worn items up to +10.|I smia kan du styrke utstyret du bærer, helt til +10.|Kalvėje gali sustiprinti dėvimus daiktus net iki +10.
+Do obrony|To the defence|Til forsvaret|Į gynybą
 `.trim().split('\n').map(l=>l.split('|'));
