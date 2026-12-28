@@ -1709,9 +1709,6 @@ ogląda się za siebie|looks over its shoulder|ser seg over skulderen|žvalgosi 
 Ostatnia prosta!|The final straight!|Oppløpet!|Paskutinė tiesioji!
 wygrywa wyścig!|wins the race!|vinner løpet!|laimi lenktynes!
 Twój koń|Your horse|Hesten din|Tavo žirgas
-Poprzednia maść|Previous coat|Forrige farge|Ankstesnė spalva
-Następna maść|Next coat|Neste farge|Kita spalva
-Zmień imię|Change name|Bytt navn|Pakeisti vardą
 Liga|League|Liga|Lyga
 Siły:|Energy:|Krefter:|Jėgos:
 Szybkość|Speed|Fart|Greitis
@@ -1773,4 +1770,9 @@ Gdy padnie, rozlewa płonącą smołę. Rani wieże i wrogów.|When he falls, he
 # nowe karty!|# new cards!|# nye kort!|# naujos kortos!
 Obrażenia klonów: #% → #%|Clone damage: #% → #%|Klonenes skade: #% → #%|Klonų žala: #% → #%
 Obrażenia klonów|Clone damage|Klonenes skade|Klonų žala
+Nazwij swojego konia|Name your horse|Gi hesten et navn|Pavadink savo žirgą
+Imię konia|Horse name|Hestens navn|Žirgo vardas
+Maść #|Coat #|Farge #|Spalva #
+Imię i maść wybierasz raz, na stałe.|You choose the name and coat once, for good.|Du velger navn og farge én gang, for godt.|Vardą ir spalvą renkiesi vieną kartą, visam laikui.
+Imię musi mieć od # do # znaków.|The name must be # to # characters long.|Navnet må ha # til # tegn.|Vardas turi būti nuo # iki # ženklų.
 `.trim().split('\n').map(l=>l.split('|'));
