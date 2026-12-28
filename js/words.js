@@ -1907,4 +1907,6 @@ Porównanie|Comparison|Sammenligning|Palyginimas
 Twój z plecaka:|Yours from the backpack:|Din fra sekken:|Tavo iš kuprinės:
 Przytrzymaj przedmiot, żeby go porównać.|Hold an item to compare it.|Hold på en gjenstand for å sammenligne.|Palaikyk daiktą, kad palygintum.
 Znajomy wycofał ofertę|Your friend withdrew the offer|Vennen din trakk tilbudet|Draugas atšaukė pasiūlymą
+FOTOFINISZ|PHOTO FINISH|MÅLFOTO|FOTOFINIŠAS
+Zobacz, kto był pierwszy!|See who was first!|Se hvem som var først!|Žiūrėk, kas buvo pirmas!
 `.trim().split('\n').map(l=>l.split('|'));
