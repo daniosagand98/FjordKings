@@ -1894,4 +1894,17 @@ Wygrana dodaje gwiazdkę, miejsce poza podium zabiera.|A win adds a star, finish
 Zbierz trzy gwiazdki, a kolejna wygrana da awans.|Collect three stars and the next win moves you up.|Samle tre stjerner, så gir neste seier opprykk.|Surink tris žvaigždes, o kita pergalė pakels aukštyn.
 Trzy gwiazdki i wygrana to awans. Zero gwiazdek i miejsce poza podium to spadek.|Three stars and a win move you up. Zero stars and off the podium moves you down.|Tre stjerner og seier gir opprykk. Null stjerner og plass utenfor pallen gir nedrykk.|Trys žvaigždės ir pergalė kelia. Nulis žvaigždžių ir vieta ne ant pakylos nuleidžia.
 Spacja|Space|Mellomrom|Tarpas
+Hartowanie ekwipunku|Gear tempering|Herding av utstyr|Įrangos grūdinimas
+Wzmocnij to, co nosisz|Strengthen what you wear|Styrk det du har på deg|Sustiprink tai, ką dėvi
+Poziom hartowania: #|Tempering level: #|Herdenivå: #|Grūdinimo lygis: #
+Obrona osady:|Village defence:|Landsbyens forsvar:|Gyvenvietės gynyba:
+Hartowanie zostaje, gdy zmienisz przedmiot na inny.|Tempering stays when you swap the item.|Herdingen blir værende når du bytter gjenstand.|Grūdinimas lieka, kai pakeiti daiktą.
+Zahartowane do końca|Fully tempered|Ferdig herdet|Visiškai užgrūdinta
+Najpierw kuźnia na poziomie #|Smithy level # first|Først smie på nivå #|Pirma kalvė # lygio
+Hartuj do +#|Temper to +#|Herd til +#|Grūdinti iki +#
+Nic nie nosisz. Załóż coś u bohatera i wróć.|You wear nothing. Equip something on your hero and come back.|Du har ingenting på deg. Ta på noe hos helten og kom tilbake.|Nieko nedėvi. Užsidėk ką nors pas herojų ir grįžk.
+Porównanie|Comparison|Sammenligning|Palyginimas
+Twój z plecaka:|Yours from the backpack:|Din fra sekken:|Tavo iš kuprinės:
+Przytrzymaj przedmiot, żeby go porównać.|Hold an item to compare it.|Hold på en gjenstand for å sammenligne.|Palaikyk daiktą, kad palygintum.
+Znajomy wycofał ofertę|Your friend withdrew the offer|Vennen din trakk tilbudet|Draugas atšaukė pasiūlymą
 `.trim().split('\n').map(l=>l.split('|'));
