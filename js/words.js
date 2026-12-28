@@ -1755,4 +1755,22 @@ Wolne miejsce|Free space|Ledig plass|Laisva vieta
 Pełny za|Full in|Fullt om|Pilnas po
 Jednym spojrzeniem zamraża wrogów i wieże. Pytaniem też.|Freezes enemies and towers with one look. Or one question.|Fryser fiender og tårn med ett blikk. Eller ett spørsmål.|Vienu žvilgsniu sušaldo priešus ir bokštus. Klausimu taip pat.
 Wypada co najmniej raz na trzy noce, u wszystkich naraz. Podgląd pokazuje ją każdej nocy.|Comes at least once in three nights, for everyone at once. Preview shows it every night.|Kommer minst én av tre netter, for alle samtidig. Forhåndsvisning viser det hver natt.|Pasirodo bent kartą per tris naktis, visiems kartu. Peržiūra rodo ją kasnakt.
+Prochownik z Fajką|Powder Man with a Pipe|Kruttmannen med pipe|Parakininkas su pypke
+Prochownik|Powder Man|Kruttmann|Parakininkas
+Kto tu iskrzy?|Who's sparking in here?|Hvem er det som gnistrer?|Kas čia žiežirbuoja?
+Nosi beczkę prochu na plecach. Gdy padnie, beczka wybucha.|Carries a powder keg on his back. When he falls, it explodes.|Bærer en kruttønne på ryggen. Når han faller, eksploderer den.|Ant nugaros nešasi parako statinę. Jam kritus, ji sprogsta.
+Zielarka z Ogródkiem|Herbalist with a Garden|Urtekona med hagen|Žolininkė su darželiu
+Zielarka|Herbalist|Urtekone|Žolininkė
+Nie deptać mięty!|Don't step on the mint!|Ikke tråkk på mynten!|Nemindyti mėtų!
+Gdy padnie, wyrasta po niej ogródek, który leczy załogę.|When she falls, a garden grows there and heals your crew.|Når hun faller, vokser det opp en hage som helbreder mannskapet.|Jai kritus, išauga darželis, gydantis įgulą.
+Zwierciadło Lokiego|Loki's Mirror|Lokes speil|Lokio veidrodis
+Lustro|Mirror|Speil|Veidrodis
+Zaklęcie. Klonuje twoich wojowników w okolicy. Każdy klon ma tylko 1 punkt życia.|Spell. Clones your warriors in the area. Each clone has only 1 health point.|Trylleformel. Kloner krigerne dine i området. Hver klon har bare 1 livspoeng.|Burtas. Klonuoja tavo karius aplink. Kiekvienas klonas turi tik 1 gyvybės tašką.
+Smolarz bez Rękawic|Tar Burner without Gloves|Tjærebrenner uten hansker|Dervininkas be pirštinių
+Smolarz|Tar Burner|Tjærebrenner|Dervininkas
+Gorące! Gorące!|Hot! Hot!|Varmt! Varmt!|Karšta! Karšta!
+Gdy padnie, rozlewa płonącą smołę. Rani wieże i wrogów.|When he falls, he spills burning tar. It hurts towers and enemies.|Når han faller, søler han brennende tjære. Den skader tårn og fiender.|Kritęs išlieja degančią dervą. Ji žeidžia bokštus ir priešus.
+# nowe karty!|# new cards!|# nye kort!|# naujos kortos!
+Obrażenia klonów: #% → #%|Clone damage: #% → #%|Klonenes skade: #% → #%|Klonų žala: #% → #%
+Obrażenia klonów|Clone damage|Klonenes skade|Klonų žala
 `.trim().split('\n').map(l=>l.split('|'));

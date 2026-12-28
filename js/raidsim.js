@@ -41,7 +41,7 @@ const cost=d=>(d.tw||[]).reduce((s,w)=>s+(w?TOWER[w.t].c+(w.p?PERK[w.p].c:0)+(w.
 const FALL=.55;
 const K=1/17,SP=1/31,DH=1.9,DD=1.75,hyp=Math.hypot;
 /* cechy kart przepisywane wprost na wojownika */
-const XT=['szar','ogl','zar','tempo','kop','prow','odp','unik','dobij','lan','napiw','jajo','rozp','aur','scd','co','il','dal'];
+const XT=['szar','ogl','zar','tempo','kop','prow','odp','unik','dobij','lan','napiw','jajo','rozp','zost','aur','scd','co','il','dal'];
 /* czy wieża albo strażnik widzi tego wojownika */
 const wid=e=>!(e.kop&&!e.wy)&&!(e.mgl>0);
 class Raid{
@@ -61,6 +61,7 @@ class Raid{
  play(k,x,z){if(!this.can(k))return false;const c=this.C[k];if(x==null)return false;const[bx,bz]=land(x,z),go=first(bx);this.honey-=this.price(k);this.left[k]--;this.used++;this.pl++;
   
   const m=this.a.lv(k);if(c.spell){const r=c.rad*K,A=this.m[0],D=c.dmg*m*A.sp;this.ev.push({k:'spell',s:c.spell,x,z,r});const go_=()=>{let L=this.e.filter(e=>hyp(e.x-x,e.z-z)<=r+e.rad*.5);const S=c.spell,B=this.m[1];
+   if(S==='klon'){/* klon ma wszystko po oryginale oprócz życia (1 punkt) i spadku po śmierci; najwyżej dziesięć na raz */const Q=L.filter(e=>!e.s&&!e.st&&!e.kl).slice(0,10);for(const e of Q){const a=this.R()*6.283,o={...e,hp:1,kl:1,dmg:e.dmg*HB.klonS(m),zost:0,rozp:0,jajo:0,x:e.x+Math.cos(a)*(e.rad+.35),z:e.z+Math.sin(a)*(e.rad+.35),rt:0,rn:0,on:0};const d=e.dir;this.add(o);o.mx=1;o.dir=d;o.cd=e.cd+.25}if(Q.length)this.ev.push({k:'klon',n:Q.length,x,z});return}
    if(HB.LECZY.includes(S)){for(const e of L)if(!e.s&&!(e.life&&S!=='heal')){e.hp=Math.min(e.mx,e.hp+D);if(S==='rage')e.rage=6;if(S==='heal')e.osT=5;if(S==='fog')e.mgl=5*(.5+.5*A.sp);if(S==='wind'){e.wia=5;e.slow=e.frzT=e.stun=0}}return}
    L=L.filter(e=>e.s);
    if(S==='smrod'||S==='krak'){this.zo.push({k:S,x,z,r,l:S==='krak'?5:6,n:0,D});return}
@@ -69,6 +70,7 @@ class Raid{
   const n=c.k||1;for(let i=0;i<n;i++){const a=i/n*6.283,d=n>1?.8:0;this.unit(0,k,c,bx+Math.cos(a)*d+(this.R()-.5)*.5,bz+Math.sin(a)*d*.6,m,{to:go,...(c.st?{st:1,life:c.life,sc:1.500,x:bx,sp:0}:{})})}
   if(c.q)this.ev.push({k:'say',x:bx,z:bz,txt:c.q});return true}
  hit(e,d,by){if(e.hp<=0)return;if(!e.s){if(e.osT>0)d*=.75;if(e.osA>0)d*=.8}e.hp-=d;e.hurt=.14;if(e.hp<=0){this.ev.push({k:'die',e});if(e.s)e.st?this.kb=(this.kb||0)+1:this.ku=(this.ku||0)+1;if(!e.st&&this.m[e.s].last&&!e.boom){const R=1.700,q=e.mx*this.m[e.s].last;this.ev.push({k:'boom',x:e.x,z:e.z,r:R,sm:1});for(const o of[...this.e])if(o.s!==e.s&&o.hp>0&&hyp(o.x-e.x,o.z-e.z)<R+o.rad)this.hit(o,q*(o.st?.5:this.m[o.s].aoe))}if(!e.s&&e.jajo){const X=e.x,Z=e.z,q=e.dmg*3.2;this.ev.push({k:'jajo',x:X,z:Z});this.z.push({t:.7,f:()=>{this.ev.push({k:'boom',x:X,z:Z,r:1.5,sm:1});for(const o of[...this.e])if(o.s&&o.hp>0&&!o.fly&&hyp(o.x-X,o.z-Z)<1.5+o.rad)this.hit(o,q)}})}
+  if(!e.s&&e.zost){/* spadek po wojowniku */const[q,D]=e.zost,X=e.x,Z=e.z,P=D*e.m;this.ev.push({k:'zost',s:q,x:X,z:Z,r:q==='beczka'?2.1:2.4});if(q==='beczka')this.z.push({t:1,f:()=>{this.ev.push({k:'boom',x:X,z:Z,r:2.1});for(const o of[...this.e])if(o.s&&o.hp>0&&!o.fly&&hyp(o.x-X,o.z-Z)<2.1+o.rad)this.hit(o,P)}});else this.zo.push({k:q,x:X,z:Z,r:2.4,l:6,n:.3,D:P})}
   if(!e.s&&e.rozp){const[k,n]=e.rozp;for(let i=0;i<n;i++){const a=i/n*6.283;this.unit(0,k,HB.MAL[k],e.x+Math.cos(a)*.6,e.z+Math.sin(a)*.6,e.m,{to:e.to,off:1})}}
   if(e.s&&e.st&&by&&by.napiw){this.honey++;this.ev.push({k:'word',x:by.x,z:by.z,txt:'+miód'})}
   if(e.s){if(e.loot){this.loot+=e.loot;this.honey+=e.tower?2:3;this.ev.push({k:'honey',x:e.x,z:e.z,n:e.tower?2:3})}if(e.sk==='wybuch'){this.ev.push({k:'boom',x:e.x,z:e.z,r:2.800});for(const q of[...this.e])if(!q.s&&hyp(q.x-e.x,q.z-e.z)<2.800)this.hit(q,300*(this.d.mul||1))}}else if(by&&by.steal&&this.honey>0){this.honey=Math.max(0,this.honey-1);this.ev.push({k:'word',x:by.x,z:by.z,txt:'−miód'})}}
@@ -88,7 +90,7 @@ class Raid{
  clear(x,z,X,Z){const dx=X-x,dz=Z-z,l=dx*dx+dz*dz||1;for(const f of this.M.f){const t=Math.max(0,Math.min(1,((f[1]-x)*dx+(f[2]-z)*dz)/l));if(hyp(x+dx*t-f[1],z+dz*t-f[2])<f[3]+.5)return false}return true}
  pct(){return Math.round(Math.min(1,this.loot+.0001)*100)}
  step(dt){if(this.over)return;this.t-=dt;for(const q of this.z)if((q.t-=dt)<=0)q.f();this.z=this.z.filter(q=>q.t>0);
-  for(const q of this.zo){q.l-=dt;if((q.n-=dt)>0)continue;const L=this.e.filter(e=>e.s&&e.hp>0&&hyp(e.x-q.x,e.z-q.z)<=q.r+e.rad*.5),c=this.m[0].ctrl;if(q.k==='smrod'){q.n=.5;for(const e of L){this.hit(e,q.D/12*(e.st?2.300:this.m[1].aoe));e.slow=Math.max(e.slow,.8*c)}}else{q.n=.8;for(const e of L.sort((a,b)=>b.st-a.st||b.hp-a.hp).slice(0,3)){this.hit(e,q.D/12*(e.st?2.200:1));e.stun=Math.max(e.stun,.55*c);this.ev.push({k:'macka',x:e.x,z:e.z})}}}this.zo=this.zo.filter(q=>q.l>0);
+  for(const q of this.zo){q.l-=dt;if((q.n-=dt)>0)continue;if(q.k==='ziola'){q.n=.6;for(const e of this.e)if(!e.s&&!(e.st&&e.life)&&e.hp>0&&hyp(e.x-q.x,e.z-q.z)<=q.r+e.rad*.5)e.hp=Math.min(e.mx,e.hp+q.D);continue}const L=this.e.filter(e=>e.s&&e.hp>0&&hyp(e.x-q.x,e.z-q.z)<=q.r+e.rad*.5),c=this.m[0].ctrl;if(q.k==='smola'){q.n=.6;for(const e of L)if(!e.fly){this.hit(e,q.D*(e.st?1.35:this.m[1].aoe));if(!e.st&&e.hp>0){e.burnT=1.2;e.burnD=q.D*.3}}}else if(q.k==='smrod'){q.n=.5;for(const e of L){this.hit(e,q.D/12*(e.st?2.300:this.m[1].aoe));e.slow=Math.max(e.slow,.8*c)}}else{q.n=.8;for(const e of L.sort((a,b)=>b.st-a.st||b.hp-a.hp).slice(0,3)){this.hit(e,q.D/12*(e.st?2.200:1));e.stun=Math.max(e.stun,.55*c);this.ev.push({k:'macka',x:e.x,z:e.z})}}}this.zo=this.zo.filter(q=>q.l>0);
   const E=this.e;for(const a of E)if(a.aur&&a.hp>0){const o=a.aur==='osl';for(const e of E)if(o?!e.s&&!e.st&&e!==a:e.s&&(e.tower||e.k==='hala'))if(hyp(e.x-a.x,e.z-a.z)<a.aR+e.rad)e[o?'osA':'str']=.25}
   const hala=E.find(e=>e.k==='hala'),brama=E.find(e=>e.k==='brama');
   for(const u of[...E]){if(u.hp<=0)continue;u.age+=dt;u.w=0;if(u.imm>0)u.imm-=dt;u.at=Math.max(0,u.at-dt*3.500);u.hurt=Math.max(0,(u.hurt||0)-dt);u.slow=Math.max(0,u.slow-dt);u.rage=Math.max(0,u.rage-dt);if(u.odp)u.slow=u.frzT=u.stun=0;for(const q of['mgl','osT','osA','wia','str'])if(u[q]>0)u[q]-=dt;if(u.burnT>0){u.burnT-=dt;this.hit(u,u.burnD*dt);if(u.hp<=0)continue}if(u.frzT>0||u.stun>0){u.frzT-=dt;u.stun-=dt;u.mv=0;continue}

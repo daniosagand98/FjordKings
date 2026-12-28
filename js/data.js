@@ -54,13 +54,20 @@ const CARD={
  piernik:{n:'Piernikowy Olbrzym',c:6,u:19,g:'twa',hp:1480,dmg:129,as:1.5,r:20,sp:27,rozp:['ludzik',4],q:'Kto mnie ugryzł?!',d:'Gdy się pokruszy, zostają po nim cztery mniejsze pierniki. Też złe.'},
  kraken:{n:'Kraken z Wanny',c:5,u:19,g:'cza',spell:'krak',rad:78,dmg:895,d:'Zaklęcie. Macki przez 5 sekund okładają okolicę, a trafione wieże na chwilę zastygają.'},
  norna:{n:'Norna z Nożyczkami',c:5,u:20,g:'str',hp:505,dmg:161,as:1.6,r:85,sp:31,air:1,dobij:.2,q:'Ciach!',d:'Przecina nić losu. Cel, któremu została jedna piąta życia, pada od razu.'},
- smok:{n:'Smok z Katarem',c:7,u:20,g:'lot',hp:1180,dmg:99,as:2,r:56,sp:27,fly:1,air:1,spl:40,zar:.2,q:'A... a... APSIK!',d:'Kicha ogniem na całą grupę. Chusteczki spłonęły.'}};
+ smok:{n:'Smok z Katarem',c:7,u:20,g:'lot',hp:1180,dmg:99,as:2,r:56,sp:27,fly:1,air:1,spl:40,zar:.2,q:'A... a... APSIK!',d:'Kicha ogniem na całą grupę. Chusteczki spłonęły.'},
+ /* POSTACIE, KTÓRE COŚ ZOSTAWIAJĄ. zost: [co, siła]: beczka = wybuch po chwili, ziola = pole leczące załogę, smola = płonące pole raniące wieże i wrogów */
+ prochownik:{n:'Prochownik z Fajką',c:3,u:6,g:'sil',hp:640,dmg:104,as:1.2,r:16,sp:40,zost:['beczka',430],q:'Kto tu iskrzy?',d:'Nosi beczkę prochu na plecach. Gdy padnie, beczka wybucha.'},
+ zielarka:{n:'Zielarka z Ogródkiem',c:3,u:9,g:'str',hp:440,dmg:86,as:1.3,r:72,sp:34,air:1,zost:['ziola',62],q:'Nie deptać mięty!',d:'Gdy padnie, wyrasta po niej ogródek, który leczy załogę.'},
+ lustro:{n:'Zwierciadło Lokiego',c:3,u:10,g:'cza',spell:'klon',rad:62,dmg:0,d:'Zaklęcie. Klonuje twoich wojowników w okolicy. Każdy klon ma tylko 1 punkt życia.'},
+ smolarz:{n:'Smolarz bez Rękawic',c:4,u:12,g:'sil',hp:980,dmg:132,as:1.3,r:16,sp:36,zost:['smola',58],q:'Gorące! Gorące!',d:'Gdy padnie, rozlewa płonącą smołę. Rani wieże i wrogów.'}};
 /* małe stworki, które wychodzą z kart powyżej (rod = z której karty biorą premie) */
 const MAL={pszczola:{rod:'ul',g:'roj',hp:52,dmg:21,as:.8,r:12,sp:56,fly:1,air:1},krasnal:{rod:'krasnale',g:'sil',hp:170,dmg:44,as:.95,r:13,sp:52},ludzik:{rod:'piernik',g:'twa',hp:230,dmg:40,as:1.1,r:14,sp:40}};
 /* zaklęcia dla własnej załogi: liczba na karcie to leczenie */
+/* siła klonów z lustra: część obrażeń oryginału, 70% na 1 poziomie karty i 3 punkty więcej z każdym kolejnym; m = mnożnik poziomu 1,1^(poziom-1) */
+const klonS=m=>.7+.3*Math.log(m)/Math.log(1.1)/10;
 const LECZY=['rage','heal','fog','wind'];
-const SHORT={berserk:'Berserk',helga:'Helga',olaf:'Łucznicy',owce:'Owce',taran:'Kłoda',kruki:'Kruki',sledzie:'Łososie',miod:'Beczka',skald:'Skald',wychodek:'Wychodek',walkiria:'Walkiria',troll:'Troll',bomba:'Bomba',tarcze:'Tarcze',piorun:'Piorun',szaman:'Szaman',wilki:'Wilki',zamiec:'Zamieć',ciotka:'Ciotka',niedzwiedz:'Niedźwiedź',myszy:'Myszy',procarz:'Dziadek',dzik:'Dzik',kozy:'Kozy',rosol:'Rosół',kury:'Kury',kucharz:'Kucharz',piromanka:'Piromanka',mgla:'Mgła',morsy:'Morsy',mewy:'Mewy',drwal:'Drwal',kiszonka:'Kiszonka',ul:'Ul',kret:'Kret',krasnale:'Krasnale',renifer:'Renifer',balon:'Balon',kowal:'Kowal',wiatr:'Wiatr',sowa:'Sowa',katapulta:'Katapulta',elektryk:'Elektryk',duchy:'Duchy',tesciowa:'Teściowa',mlot:'Młot',piernik:'Piernik',kraken:'Kraken',norna:'Norna',smok:'Smok'};
-const RARE={owce:0,berserk:0,olaf:0,taran:0,miod:0,bomba:0,helga:1,kruki:1,sledzie:1,skald:1,tarcze:1,wilki:1,zamiec:1,wychodek:2,walkiria:2,piorun:2,szaman:2,ciotka:2,troll:3,niedzwiedz:3,myszy:0,procarz:0,dzik:0,kozy:0,kury:0,rosol:1,kucharz:1,morsy:1,mewy:1,kiszonka:1,duchy:1,wiatr:1,piromanka:2,mgla:2,drwal:2,ul:2,kret:2,krasnale:2,balon:2,kowal:2,sowa:2,katapulta:2,mlot:2,renifer:3,elektryk:3,tesciowa:3,piernik:3,kraken:3,norna:3,smok:3};
+const SHORT={berserk:'Berserk',helga:'Helga',olaf:'Łucznicy',owce:'Owce',taran:'Kłoda',kruki:'Kruki',sledzie:'Łososie',miod:'Beczka',skald:'Skald',wychodek:'Wychodek',walkiria:'Walkiria',troll:'Troll',bomba:'Bomba',tarcze:'Tarcze',piorun:'Piorun',szaman:'Szaman',wilki:'Wilki',zamiec:'Zamieć',ciotka:'Ciotka',niedzwiedz:'Niedźwiedź',myszy:'Myszy',procarz:'Dziadek',dzik:'Dzik',kozy:'Kozy',rosol:'Rosół',kury:'Kury',kucharz:'Kucharz',piromanka:'Piromanka',mgla:'Mgła',morsy:'Morsy',mewy:'Mewy',drwal:'Drwal',kiszonka:'Kiszonka',ul:'Ul',kret:'Kret',krasnale:'Krasnale',renifer:'Renifer',balon:'Balon',kowal:'Kowal',wiatr:'Wiatr',sowa:'Sowa',katapulta:'Katapulta',elektryk:'Elektryk',duchy:'Duchy',tesciowa:'Teściowa',mlot:'Młot',piernik:'Piernik',kraken:'Kraken',norna:'Norna',smok:'Smok',prochownik:'Prochownik',zielarka:'Zielarka',lustro:'Lustro',smolarz:'Smolarz'};
+const RARE={owce:0,berserk:0,olaf:0,taran:0,miod:0,bomba:0,helga:1,kruki:1,sledzie:1,skald:1,tarcze:1,wilki:1,zamiec:1,wychodek:2,walkiria:2,piorun:2,szaman:2,ciotka:2,troll:3,niedzwiedz:3,myszy:0,procarz:0,dzik:0,kozy:0,kury:0,rosol:1,kucharz:1,morsy:1,mewy:1,kiszonka:1,duchy:1,wiatr:1,piromanka:2,mgla:2,drwal:2,ul:2,kret:2,krasnale:2,balon:2,kowal:2,sowa:2,katapulta:2,mlot:2,renifer:3,elektryk:3,tesciowa:3,piernik:3,kraken:3,norna:3,smok:3,prochownik:0,zielarka:1,lustro:2,smolarz:2};
 /* rodziny kart: na nich opierają się zdolności i talenty */
 const GR={roj:'Stado',sil:'Siłacze',twa:'Twardziele',str:'Strzelcy',lot:'Skrzydła',obl:'Burzyciele',cza:'Zaklęcia'};
 const WOJ={n:'Woj',g:'sil',hp:270,dmg:62,as:1,r:15,sp:42};
@@ -176,5 +183,5 @@ const mods=h=>{const m=M0(),a=h.a||{},e=k=>Math.max(0,(a[k]||0)-5);m.dm+=.012*((
 
 /* ---- wspólne liczenie ciosu dla obu bitew ---- */
 const hitCalc=(u,t,d,kind,A,B)=>{if(u&&!u.tower){d*=t.st?A.bld:A.unit;if(t.fly)d*=A.air;if(!t.st&&t.hp<t.mx*.5)d*=A.exec;if(u.age<6)d*=A.open;if(u.hp<u.mx*.6&&!u.st)d*=A.low}if(!t.st){if(kind==='arrow')d*=B.arrow*(t.arm||1);else if(kind==='aoe')d*=B.aoe;if(t.age<4)d*=B.guard}return d};
-root.HB={MAL,LECZY,itV,IDR,itRoll,BGL,bagN,DIFF,qCh,CARD,SHORT,RARE,GR,WOJ,M0,BRODY,SLOT,SUF,ABL,abV,abD,TREE,TN,TRR,trSum,trAll,trOpen,trOk,trFix,trD,eco,AT,mods,pow,price,hitCalc,FG};
+root.HB={MAL,LECZY,klonS,itV,IDR,itRoll,BGL,bagN,DIFF,qCh,CARD,SHORT,RARE,GR,WOJ,M0,BRODY,SLOT,SUF,ABL,abV,abD,TREE,TN,TRR,trSum,trAll,trOpen,trOk,trFix,trD,eco,AT,mods,pow,price,hitCalc,FG};
 })(typeof window==='undefined'?globalThis:window);

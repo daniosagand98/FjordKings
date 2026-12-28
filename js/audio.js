@@ -59,6 +59,7 @@ const FX={
  /* koń: kopyta, rżenie i okrzyki widowni */kopyto:[4,.34,.05,.04,()=>mk(.14,a=>{wood(a,0,150+rnd()*60,.9);drum(a,0,95,.6,34);noise(a,0,.05,.4,900,1.2,D(70))})],
  rzenie:[2,.4,.6,.3,()=>mk(1.1,a=>{voice(a,0,.95,.8,x=>(620-x*260)*(1+.09*sin(x*70)),1400,2600,AD(.04,3));noise(a,0,.7,.2,2600,1.4,AD(.05,5))})],
  tlum:[2,.5,.8,.4,()=>mk(2.2,a=>{for(let i=0;i<11;i++)voice(a,rnd()*.25,1.5+rnd()*.4,.26,x=>(125+i*19)*(1+.22*Math.min(1,x*3)-.1*x),660+i*22,1120+i*18,AD(.14,1.7))})],
+ lont:[2,.35,.2,.1,()=>mk(1.05,a=>{noise(a,0,1,.55,5400,1.1,AD(.04,.9));noise(a,0,1,.25,2600,2,AD(.1,.9))})],
  bul:[3,.3,.1,.05,()=>mk(.2,a=>ton(a,0,.17,.8,x=>280+x*2600,AD(.015,20)))]};
 const prep=k=>{let L=BUF.get(k);if(L)return L;const[n,,,,f]=FX[k];L=[];for(let i=0;i<n;i++)L.push(toB(f()));BUF.set(k,L);return L};
 const toB=a=>{const b=C.createBuffer(1,a.length,sr);b.copyToChannel(a,0);return b};
