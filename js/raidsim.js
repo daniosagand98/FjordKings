@@ -43,12 +43,14 @@ const K=1/17,SP=1/31,DH=1.9,DD=1.75,hyp=Math.hypot;
 /* cechy kart przepisywane wprost na wojownika */
 const XT=['szar','ogl','zar','tempo','kop','prow','odp','unik','dobij','lan','napiw','jajo','rozp','zost','aur','scd','co','il','dal'];
 /* czy wieża albo strażnik widzi tego wojownika */
+/* udział budynku w procencie zniszczeń; liczy się też samo uszkodzenie. Bez chaty jarla wychodzi 70% */
+const WAGA={hala:30,brama:10,wieza:10,sklad:10};
 const wid=e=>!(e.kop&&!e.wy)&&!(e.mgl>0);
 class Raid{
  constructor({cards,woj,att,def,rnd,map=0}){this.map=map;const MP=this.M=MAPS[map]||MAPS[0];this.R=rnd||Math.random;this.C=cards;this.W=woj;this.a=att;this.d=def;this.m=[att.m||HB.M0(),def.m||HB.M0()];this.pl=0;this.e=[];this.p=[];this.ev=[];this.t=180;this.id=0;this.honey=(att.honey||24)+Math.round(this.m[0].start);this.horn=0;this.left={};for(const k of att.deck)this.left[k]=2;this.cry=1;this.loot=0;this.over=null;this.boat=0;this.used=0;this.z=[];this.zo=[];
   const m=(def.mul||1)*MP.mul,b=(k,[x,z],hp,r,o)=>this.add({k,s:1,st:1,x,z,hp:hp*m*DH*(def.bhp||1),rad:r,...o});
   b('hala',HALL,3400,2.500,{r:6.200,dmg:62*m*DD,as:1.100,air:1,loot:.35});b('brama',GATE,1700,1.300,{loot:.05});MP.store.forEach((p,i)=>b('sklad',p,950,1.450,{i,loot:.2}));
-  (def.tw||[]).forEach((w,i)=>{if(!w)return;const T=TOWER[w.t],q=w.p,o={i,t:w.t,pk:q,sk:w.s,tower:1,r:T.r,dmg:T.dmg*m*DD,as:T.as,air:T.air,spl:T.spl||0,frz:T.frz,slw:T.slow,n3:T.n3,loot:.05,ga:1,aa:1};let hp=T.hp;if(q==='zasieg'){o.r*=1.300;o.as*=1.250}if(q==='ogien'){o.burn=1;o.dmg*=.85}if(q==='odlamki'){o.spl=Math.max(o.spl+.7,1.800);o.dmg*=.75}if(q==='mur'){hp*=1.600;o.r*=.93}if(q==='niebo'){o.air=1;o.aa=1.600;o.ga=.85}if(q==='zlodziej'){o.steal=1;hp*=.8}b('wieza',MP.slots[i],hp,1.150,o)});
+  (def.tw||[]).forEach((w,i)=>{if(!w)return;const T=TOWER[w.t],q=w.p,o={i,t:w.t,pk:q,sk:w.s,tower:1,r:T.r,dmg:T.dmg*m*DD,as:T.as,air:T.air,spl:T.spl||0,frz:T.frz,slw:T.slow,n3:T.n3,loot:.05,ga:1,aa:1};let hp=T.hp;if(q==='zasieg'){o.r*=1.300;o.as*=1.250}if(q==='ogien'){o.burn=1;o.dmg*=.85}if(q==='odlamki'){o.spl=Math.max(o.spl+.7,1.800);o.dmg*=.75}if(q==='mur'){hp*=1.600;o.r*=.93}if(q==='niebo'){o.air=1;o.aa=1.600;o.ga=.85}if(q==='zlodziej'){o.steal=1;hp*=.8}b('wieza',MP.slots[i],hp,1.150,o)});this.bud=this.e.filter(e=>WAGA[e.k]);
   this.tr=(def.tr||[]).filter(Boolean).map(q=>({...q,x:MP.N[q.n][0],z:MP.N[q.n][1],on:1}));for(const q of this.tr)if(q.t==='chata')b('atrapa',[q.x+(q.x>0?1.300:-1.300),q.z-.5],1100,1.500,{loot:0,tq:q});
   for(let i=0;i<(def.guards||0);i++)this.unit(1,'woj',woj,(i%2?1:-1)*(1.500+(i>>1)*1.200),-6.700+(i%3)*.6,m*1.100)}
  add(o){Object.assign(o,{id:++this.id,mx:o.hp,cd:.4+this.R()*.5,ph:this.R()*6,at:0,slow:0,frzT:0,burnT:0,rage:0,stun:0,age:0,dir:o.s?0:Math.PI});this.e.push(o);return o}
@@ -88,7 +90,8 @@ class Raid{
  way(u,brama){const N=this.M.N;let n=N[u.to],q=null;for(let g=0;g<6;g++){n=N[u.to];const o=this.M.NEXT[u.to];if(!o||u.to==='g'&&brama){q=null;break}const nx=o[o.length>1&&this.horn>0?1:0];q=N[nx];const dx=u.x-n[0],dz=u.z-n[1],d=hyp(dx-u.ox,dz),ex=q[0]-n[0],ez=q[1]-n[1],el=hyp(ex,ez)||1,past=(dx*ex+dz*ez)/el,near=d<.7;if(!near&&!(past>.15&&(u.off||d<1.700)&&this.clear(u.x,u.z,q[0],q[1])))break;u.to=nx}u.off=0;const d=hyp(n[0]+u.ox-u.x,n[1]-u.z),k=q&&d<2.200?(1-d/2.200)*.45:0;return[n[0]+u.ox+(q?(q[0]-n[0])*k*.5:0),n[1]+(q?(q[1]-n[1])*k*.5:0)]}
  /* czy na prostej do celu nie ma wody ani skały */
  clear(x,z,X,Z){const dx=X-x,dz=Z-z,l=dx*dx+dz*dz||1;for(const f of this.M.f){const t=Math.max(0,Math.min(1,((f[1]-x)*dx+(f[2]-z)*dz)/l));if(hyp(x+dx*t-f[1],z+dz*t-f[2])<f[3]+.5)return false}return true}
- pct(){return Math.round(Math.min(1,this.loot+.0001)*100)}
+ /* procent zniszczeń osady: nie maleje, a 100% jest tylko po zdobyciu chaty */
+ pct(){if(this.over==='win')return 100;let v=0,s=0;for(const e of this.bud){const w=WAGA[e.k];s+=w;v+=w*(1-Math.max(0,e.hp)/e.mx)}return this.pr=Math.max(this.pr||0,Math.min(99,Math.round(v/s*100)))}
  step(dt){if(this.over)return;this.t-=dt;for(const q of this.z)if((q.t-=dt)<=0)q.f();this.z=this.z.filter(q=>q.t>0);
   for(const q of this.zo){q.l-=dt;if((q.n-=dt)>0)continue;if(q.k==='ziola'){q.n=.6;for(const e of this.e)if(!e.s&&!(e.st&&e.life)&&e.hp>0&&hyp(e.x-q.x,e.z-q.z)<=q.r+e.rad*.5)e.hp=Math.min(e.mx,e.hp+q.D);continue}const L=this.e.filter(e=>e.s&&e.hp>0&&hyp(e.x-q.x,e.z-q.z)<=q.r+e.rad*.5),c=this.m[0].ctrl;if(q.k==='smola'){q.n=.6;for(const e of L)if(!e.fly){this.hit(e,q.D*(e.st?1.35:this.m[1].aoe));if(!e.st&&e.hp>0){e.burnT=1.2;e.burnD=q.D*.3}}}else if(q.k==='smrod'){q.n=.5;for(const e of L){this.hit(e,q.D/12*(e.st?2.300:this.m[1].aoe));e.slow=Math.max(e.slow,.8*c)}}else{q.n=.8;for(const e of L.sort((a,b)=>b.st-a.st||b.hp-a.hp).slice(0,3)){this.hit(e,q.D/12*(e.st?2.200:1));e.stun=Math.max(e.stun,.55*c);this.ev.push({k:'macka',x:e.x,z:e.z})}}}this.zo=this.zo.filter(q=>q.l>0);
   const E=this.e;for(const a of E)if(a.aur&&a.hp>0){const o=a.aur==='osl';for(const e of E)if(o?!e.s&&!e.st&&e!==a:e.s&&(e.tower||e.k==='hala'))if(hyp(e.x-a.x,e.z-a.z)<a.aR+e.rad)e[o?'osA':'str']=.25}

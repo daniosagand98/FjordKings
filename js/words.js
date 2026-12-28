@@ -385,7 +385,6 @@ Płyniemy!|Set sail!|Vi seiler!|Plaukiam!
 Płynąłem na Grenlandię...|I was sailing to Greenland...|Jeg skulle egentlig til Grønland...|Plaukiau į Grenlandiją...
 Ragna od Kompotu|Ragna of the Compote|Ragna Saftmoster|Ragna Kompoto
 Reszta bandy|The rest of the gang|Resten av gjengen|Likusi gauja
-Rewanż|Rematch|Omkamp|Revanšas
 Rodzina: {a}|Family: {a}|Familie: {a}|Šeima: {a}
 Rosołku?|Some broth?|Litt suppe?|Sultinio?
 Rozbija budynki i ignoruje resztę.|Smashes buildings and ignores everything else.|Knuser bygninger og overser resten.|Griauna pastatus ir nepaiso viso kito.
@@ -1775,8 +1774,6 @@ Imię konia|Horse name|Hestens navn|Žirgo vardas
 Maść #|Coat #|Farge #|Spalva #
 Imię i maść wybierasz raz, na stałe.|You choose the name and coat once, for good.|Du velger navn og farge én gang, for godt.|Vardą ir spalvą renkiesi vieną kartą, visam laikui.
 Imię musi mieć od # do # znaków.|The name must be # to # characters long.|Navnet må ha # til # tegn.|Vardas turi būti nuo # iki # ženklų.
-Wyścig ze znajomym|Race a friend|Løp mot en venn|Lenktynės su draugu
-Na żywo, na równych koniach|Live, on equal horses|Direkte, på like hester|Gyvai, lygiais žirgais
 Tabele|Standings|Tabeller|Lentelės
 Twoja liga i najlepsze czasy|Your league and the best times|Ligaen din og de beste tidene|Tavo lyga ir geriausi laikai
 Najlepsze czasy|Best times|Beste tider|Geriausi laikai
@@ -1785,17 +1782,11 @@ Jeszcze nikt nie ma czasu. Bądź pierwszy!|No one has a time yet. Be the first!
 Koń komputera. Zniknie, gdy przybędzie graczy.|A computer's horse. It will leave as more players join.|En datahest. Den forsvinner når flere spillere kommer til.|Kompiuterio žirgas. Dings, kai atsiras daugiau žaidėjų.
 W wyścigu ligowym jedziesz z końmi z tej tabeli.|In league races you ride against horses from this table.|I ligaløp rir du mot hester fra denne tabellen.|Lygos lenktynėse joji su žirgais iš šios lentelės.
 Liczy się najlepszy czas z wyścigów ligowych.|Your best time from league races counts.|Den beste tiden fra ligaløp teller.|Skaičiuojamas geriausias lygos lenktynių laikas.
-Obaj jedziecie na żywo, na równych koniach i w ten sam rytm.|You both ride live, on equal horses and to the same rhythm.|Dere rir direkte, på like hester og i samme rytme.|Abu jojate gyvai, lygiais žirgais ir tuo pačiu ritmu.
 Wygrane z nagrodą dziś: jeszcze #|Rewarded wins left today: #|Seire med belønning igjen i dag: #|Šiandien liko pergalių su prizu: #
 Nagrody za dziś odebrane. Zostaje sława.|Today's rewards are claimed. Only glory is left.|Dagens belønninger er hentet. Bare æren gjenstår.|Šiandienos prizai atsiimti. Lieka tik šlovė.
 Nie masz jeszcze znajomych do wyścigu. Zaprosisz ich w oknie Znajomi.|You have no friends to race yet. Invite them in the Friends window.|Du har ingen venner å løpe mot ennå. Inviter dem i Venner-vinduet.|Dar neturi draugų lenktynėms. Pakviesk juos lange „Draugai“.
-Wyzwij|Challenge|Utfordre|Mesti iššūkį
 Nie udało się. Spróbuj za chwilę.|That did not work. Try again in a moment.|Det gikk ikke. Prøv igjen om litt.|Nepavyko. Pabandyk po akimirkos.
-Nie tym razem. Może właśnie czyści kopyta.|Not this time. Maybe they are cleaning hooves.|Ikke denne gangen. Kanskje det er hovstell nå.|Ne šį kartą. Gal kaip tik valo kanopas.
-Czekam na wynik rywala...|Waiting for the rival's result...|Venter på rivalens resultat...|Laukiu varžovo rezultato...
 Wyścig przerwany|Race interrupted|Løpet ble avbrutt|Lenktynės nutrūko
-Rewanż|Rematch|Omkamp|Revanšas
-REMIS|DRAW|UAVGJORT|LYGIOSIOS
 nie dojechał|did not finish|kom ikke i mål|nefinišavo
 Wpuść graczy do wyścigów|Let players into the races|Slipp spillerne inn i løpene|Įleisti žaidėjus į lenktynes
 Wyścigi są otwarte. Zamknij je|The races are open. Close them|Løpene er åpne. Steng dem|Lenktynės atidarytos. Uždaryti
@@ -1803,13 +1794,7 @@ Wpuścić graczy?|Let players in?|Slippe spillerne inn?|Įleisti žaidėjus?
 Zamknąć wyścigi?|Close the races?|Stenge løpene?|Uždaryti lenktynes?
 Wszyscy gracze od razu zobaczą wyścigi konne w stajni.|All players will see horse races in the stable right away.|Alle spillere ser hesteløpene i stallen med en gang.|Visi žaidėjai iškart matys žirgų lenktynes arklidėse.
 Wyścigi konne znikną graczom. Zostaną tobie i kontu testowemu.|Horse races will disappear for players. You and the test account keep them.|Hesteløpene forsvinner for spillerne. Du og testkontoen beholder dem.|Žirgų lenktynės žaidėjams dings. Jos liks tau ir testinei paskyrai.
-Wyzwanie na wyścig konny!|Horse race challenge!|Utfordring til hesteløp!|Iššūkis žirgų lenktynėms!
-Obaj jedziecie na żywo, na równych koniach i w ten sam rytm. Kto pierwszy na mecie, ten wygrywa.|You both ride live, on equal horses and to the same rhythm. First across the line wins.|Dere rir direkte, på like hester og i samme rytme. Førstemann i mål vinner.|Abu jojate gyvai, lygiais žirgais ir tuo pačiu ritmu. Laimi tas, kas pirmas finišuoja.
 Wyścigi potrzebują widoku 3D|Races need the 3D view|Løpene trenger 3D-visning|Lenktynėms reikia 3D vaizdo
-{a} wyzywa cię na wyścig konny!|{a} challenges you to a horse race!|{a} utfordrer deg til hesteløp!|{a} kviečia tave į žirgų lenktynes!
-Wyścig konny, rywal {a}: wygrana|Horse race against {a}: won|Hesteløp mot {a}: seier|Žirgų lenktynės su {a}: pergalė
-Wyścig konny, rywal {a}: przegrana|Horse race against {a}: lost|Hesteløp mot {a}: tap|Žirgų lenktynės su {a}: pralaimėta
-Wyścig konny, rywal {a}: remis|Horse race against {a}: draw|Hesteløp mot {a}: uavgjort|Žirgų lenktynės su {a}: lygiosios
 Tak|Yes|Ja|Taip
 Dobre wieści, wikingu!|Good news, Viking!|Gode nyheter, viking!|Geros naujienos, vikinge!
 Miód robi się szybciej|Mead brews faster|Mjøden brygges raskere|Midus gaminasi greičiau
@@ -1823,4 +1808,31 @@ Kobieta|Woman|Kvinne|Moteris
 Fryzura|Hair style|Frisyre|Šukuosena
 Długa|Long|Langt|Ilga
 Tak samo nazywa się twój bohater.|Your hero has the same name.|Helten din har samme navn.|Taip pat vadinasi ir tavo herojus.
+Wyścig ze znajomymi|Race with friends|Løp med venner|Lenktynės su draugais
+Do sześciu osób na żywo|Up to six people live|Opptil seks personer direkte|Iki šešių žmonių gyvai
+Do sześciu osób jedzie na żywo, na równych koniach i w ten sam rytm.|Up to six people ride live, on equal horses and to the same rhythm.|Opptil seks personer rir direkte, på like hester og i samme rytme.|Iki šešių žmonių joja gyvai, lygiais žirgais ir tuo pačiu ritmu.
+Zaproś znajomych|Invite friends|Inviter venner|Pakviesk draugus
+Każdy w poczekalni może zaprosić swoich znajomych.|Everyone in the waiting room can invite their own friends.|Alle på venterommet kan invitere sine egne venner.|Kiekvienas laukiamajame gali pakviesti savo draugus.
+Zaproszony|Invited|Invitert|Pakviestas
+Dołączył|Joined|Er med|Prisijungė
+Brak wolnych miejsc.|No free places.|Ingen ledige plasser.|Laisvų vietų nėra.
+Za dużo zaproszeń naraz. Odczekaj chwilę.|Too many invitations at once. Wait a moment.|For mange invitasjoner på en gang. Vent litt.|Per daug kvietimų vienu metu. Palauk akimirką.
+To zaproszenie już wygasło|This invitation has expired|Denne invitasjonen er utløpt|Šis kvietimas nebegalioja
+Poczekalnia|Waiting room|Venterom|Laukiamasis
+Gospodarz|Host|Vert|Šeimininkas
+Wolne miejsce|Free place|Ledig plass|Laisva vieta
+Boty na wolnych torach|Bots in empty lanes|Roboter i ledige baner|Botai laisvuose takeliuose
+Startuje gospodarz:|The host starts:|Verten starter:|Startuoja šeimininkas:
+Poczekalnia się zamknęła.|The waiting room has closed.|Venterommet ble stengt.|Laukiamasis užsidarė.
+Czekam, aż dojadą pozostali...|Waiting for the others to finish...|Venter på at de andre kommer i mål...|Laukiu, kol finišuos kiti...
+Nie dojechałeś|You did not finish|Du kom ikke i mål|Nefinišavai
+REMIS NA PIERWSZYM MIEJSCU|TIE FOR FIRST PLACE|DELT FØRSTEPLASS|PIRMA VIETA LYGIOSIOMIS
+Wspólny wyścig konny, miejsce: #|Group horse race, place: #|Felles hesteløp, plass: #|Bendros žirgų lenktynės, vieta: #
+Zaproszenie na wyścig konny!|Horse race invitation!|Invitasjon til hesteløp!|Kvietimas į žirgų lenktynes!
+W poczekalni: # z #|In the waiting room: # of #|På venterommet: # av #|Laukiamajame: # iš #
+Dołączam!|I'm in!|Jeg er med!|Dalyvauju!
+{a} zaprasza cię na wyścig konny!|{a} invites you to a horse race!|{a} inviterer deg til hesteløp!|{a} kviečia tave į žirgų lenktynes!
+Zniszczenia: chata jarla to #%, a brama, każda wieża i każdy skład po #%. Uszkodzone budynki też się liczą.|Destruction: the jarl's hall is #%, and the gate, each tower and each store are #% each. Damaged buildings count too.|Ødeleggelse: jarlens hus er #%, og porten, hvert tårn og hvert lager er #% hver. Skadede bygninger teller også.|Sugriovimas: jarlo troba yra #%, o vartai, kiekvienas bokštas ir kiekvienas sandėlis po #%. Apgadinti pastatai taip pat skaičiuojami.
+Rewanż|Rematch|Omkamp|Revanšas
+Wyścig ze znajomym|Race a friend|Løp mot en venn|Lenktynės su draugu
 `.trim().split('\n').map(l=>l.split('|'));
