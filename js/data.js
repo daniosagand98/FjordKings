@@ -167,6 +167,8 @@ const trOk=T=>Object.keys(T).every(k=>TN[k]&&(!T[k]||trOpen(T,k)));
 /* z niepewnego zapisu zostaje tylko to, co da się kupić za tyle punktów */
 const trFix=(T,pts)=>{const o={};if(!T||typeof T!=='object'||Array.isArray(T))return o;for(const k in TN){const v=Math.min(TN[k].x,Math.max(0,T[k]|0));if(v)o[k]=v}return trAll(o)<=pts&&trOk(o)?o:{}};
 const eco=T=>{const o={};for(const k in T)if(TN[k]?.e)o[TN[k].e]=TN[k].v*T[k];return o};
+/* DROGA TARCZY wzmacnia też osadę: każdy punkt +0,5% obrony, a „Wieże po dziadku” dodatkowo swoje 4% (balans: obr/tal.js) */
+const TRO=.005,trOb=(t,w)=>TRO*t+TN.wieze.v*w;
 const trD=(k,l)=>{const n=TN[k],v=n.v*Math.max(1,l);return n.d(n.raw?v:Math.round(v*100))};
 /* cechy: punkt siły = obrażenia, wytrzymałości = życie, sprytu = zaklęcia i miód */
 const AT={sila:.0035,wytrz:.0035,spryt:.0055,sprytM:17};
@@ -185,5 +187,5 @@ const mods=h=>{const m=M0(),a=h.a||{},e=k=>Math.max(0,(a[k]||0)-5);m.dm+=.012*((
 
 /* ---- wspólne liczenie ciosu dla obu bitew ---- */
 const hitCalc=(u,t,d,kind,A,B)=>{if(u&&!u.tower){d*=t.st?A.bld:A.unit;if(t.fly)d*=A.air;if(!t.st&&t.hp<t.mx*.5)d*=A.exec;if(u.age<6)d*=A.open;if(u.hp<u.mx*.6&&!u.st)d*=A.low}if(!t.st){if(kind==='arrow')d*=B.arrow*(t.arm||1);else if(kind==='aoe')d*=B.aoe;if(t.age<4)d*=B.guard}return d};
-root.HB={MAL,LECZY,klonS,SKORA,WLOSY,ciemn,skOk,itV,IDR,itRoll,BGL,bagN,DIFF,qCh,CARD,SHORT,RARE,GR,WOJ,M0,BRODY,SLOT,SUF,ABL,abV,abD,TREE,TN,TRR,trSum,trAll,trOpen,trOk,trFix,trD,eco,AT,mods,pow,price,hitCalc,FG};
+root.HB={MAL,LECZY,klonS,SKORA,WLOSY,ciemn,skOk,itV,IDR,itRoll,BGL,bagN,DIFF,qCh,CARD,SHORT,RARE,GR,WOJ,M0,BRODY,SLOT,SUF,ABL,abV,abD,TREE,TN,TRR,trSum,trAll,trOpen,trOk,trFix,trD,TRO,trOb,eco,AT,mods,pow,price,hitCalc,FG};
 })(typeof window==='undefined'?globalThis:window);

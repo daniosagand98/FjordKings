@@ -1933,4 +1933,5 @@ Do czterech miejsc|Up to four slots|Opptil fire plasser|Iki keturių vietų
 Pierwsze masz od 4. poziomu chaty, kolejne od 6., 9. i 12.|The first opens at hall level 4, the next at 6, 9 and 12.|Den første åpnes på hallnivå 4, de neste på 6, 9 og 12.|Pirmoji atsiveria nuo 4 trobos lygio, kitos nuo 6, 9 ir 12.
 W kuźni wzmocnisz noszone przedmioty nawet do +10.|In the smithy you can strengthen worn items up to +10.|I smia kan du styrke utstyret du bærer, helt til +10.|Kalvėje gali sustiprinti dėvimus daiktus net iki +10.
 Do obrony|To the defence|Til forsvaret|Į gynybą
+obrona osady #%|village defence #%|landsbyens forsvar #%|gyvenvietės gynyba #%
 `.trim().split('\n').map(l=>l.split('|'));
