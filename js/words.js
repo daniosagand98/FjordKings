@@ -1898,7 +1898,6 @@ Hartowanie ekwipunku|Gear tempering|Herding av utstyr|Įrangos grūdinimas
 Wzmocnij to, co nosisz|Strengthen what you wear|Styrk det du har på deg|Sustiprink tai, ką dėvi
 Poziom hartowania: #|Tempering level: #|Herdenivå: #|Grūdinimo lygis: #
 Obrona osady:|Village defence:|Landsbyens forsvar:|Gyvenvietės gynyba:
-Hartowanie zostaje, gdy zmienisz przedmiot na inny.|Tempering stays when you swap the item.|Herdingen blir værende når du bytter gjenstand.|Grūdinimas lieka, kai pakeiti daiktą.
 Zahartowane do końca|Fully tempered|Ferdig herdet|Visiškai užgrūdinta
 Najpierw kuźnia na poziomie #|Smithy level # first|Først smie på nivå #|Pirma kalvė # lygio
 Hartuj do +#|Temper to +#|Herd til +#|Grūdinti iki +#
@@ -1909,4 +1908,9 @@ Przytrzymaj przedmiot, żeby go porównać.|Hold an item to compare it.|Hold på
 Znajomy wycofał ofertę|Your friend withdrew the offer|Vennen din trakk tilbudet|Draugas atšaukė pasiūlymą
 FOTOFINISZ|PHOTO FINISH|MÅLFOTO|FOTOFINIŠAS
 Zobacz, kto był pierwszy!|See who was first!|Se hvem som var først!|Žiūrėk, kas buvo pirmas!
+Zahartowany: +#|Tempered: +#|Herdet: +#|Užgrūdintas: +#
+Przetop|Melt down|Smelt om|Perlydyti
+Przetop odda połowę hartowania:|Melting returns half the tempering:|Omsmelting gir halve herdingen tilbake:|Perlydžius grįš pusė grūdinimo:
+Magazyn i łódź są pełne, część surowców przepadła|Storage and boat are full, some resources were lost|Lageret og båten er fulle, noen ressurser gikk tapt|Sandėlis ir laivas pilni, dalis išteklių prarasta
+Zahartowanego przedmiotu nie da się wymienić|A tempered item cannot be traded|En herdet gjenstand kan ikke byttes|Užgrūdinto daikto mainyti negalima
 `.trim().split('\n').map(l=>l.split('|'));
