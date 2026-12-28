@@ -1751,4 +1751,8 @@ Gra zamknęła się w trakcie walki, więc liczy się to jak przegrana.|The game
 Przerwana walka, trofea: #|Interrupted fight, trophies: #|Avbrutt kamp, trofeer: #|Nutraukta kova, trofėjai: #
 Zamknięcie gry w trakcie walki liczy się jak przegrana.|Closing the game during a fight counts as a loss.|Å lukke spillet midt i en kamp teller som et tap.|Žaidimo uždarymas kovos metu laikomas pralaimėjimu.
 Aktywność|Activity|Aktivitet|Aktyvumas
+Wolne miejsce|Free space|Ledig plass|Laisva vieta
+Pełny za|Full in|Fullt om|Pilnas po
+Jednym spojrzeniem zamraża wrogów i wieże. Pytaniem też.|Freezes enemies and towers with one look. Or one question.|Fryser fiender og tårn med ett blikk. Eller ett spørsmål.|Vienu žvilgsniu sušaldo priešus ir bokštus. Klausimu taip pat.
+Wypada co najmniej raz na trzy noce, u wszystkich naraz. Podgląd pokazuje ją każdej nocy.|Comes at least once in three nights, for everyone at once. Preview shows it every night.|Kommer minst én av tre netter, for alle samtidig. Forhåndsvisning viser det hver natt.|Pasirodo bent kartą per tris naktis, visiems kartu. Peržiūra rodo ją kasnakt.
 `.trim().split('\n').map(l=>l.split('|'));

@@ -4,8 +4,9 @@ const T=THREE,{Kit,M,rnd,rr,cl,ss,canvas,tex,blot,hsl}=VK,PI=Math.PI,hyp=Math.hy
 /* ---- kalendarz: liczony z daty w Norwegii, więc każdy gracz ma to samo ---- */
 const day=(d=new Date())=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Oslo'}).format(d);
 const hash=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);h^=h>>>15;h=Math.imul(h,2246822507);h^=h>>>13;return(h>>>0)/4294967296};
-const AURORA=.2; /* szansa na zorzę danego dnia */
-const aurora=d=>hash('zorza8 '+day(d))<AURORA,winter=d=>['12','01','02'].includes(day(d).slice(5,7)),flakes=(d=new Date())=>hash('platki'+day(d)+(d.getUTCHours()/3|0))<.45;
+const AURORA=.15; /* szansa na dodatkową zorzę ponad tę jedną w każdych trzech nocach */
+/* noc trwa od południa do południa, więc zorza nie znika o północy */
+const noc=(d=new Date())=>Math.floor(Date.parse(day(new Date(+d-432e5)))/864e5),aurora=d=>{const n=noc(d),b=Math.floor(n/3);return n%3===Math.floor(hash('zorza9 '+b)*3)||hash('zorza9x'+n)<AURORA},winter=d=>['12','01','02'].includes(day(d).slice(5,7)),flakes=(d=new Date())=>hash('platki'+day(d)+(d.getUTCHours()/3|0))<.45;
 /* ---- układ ---- */
 const f=(x,z,X,Z)=>Math.atan2(X-x,Z-z);
 const AT={hala:[12,-13,9.2,-6],targ:[7,-1,7,4],karczma:[16,-1.8,9,0],kuznia:[20,-10.4,14,-5.5],magazyn:[14.4,8.2,8.5,6.6],koszary:[4.500,-20.5,6,-9],stajnia:[23.2,5.4,15,3.6],palisada:[-.5,-11.5,5,-5],tartak:[6.2,15.6,8.5,7],wedzarnia:[10.5,24.6,9.5,17],kopalnia:[29.5,-16.5,23,-7],spichlerz:[31,10.6,26,6]};

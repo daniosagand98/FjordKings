@@ -20,7 +20,7 @@ const CARD={
  troll:{n:'Troll na Diecie',c:6,u:5,g:'obl',hp:2695,dmg:193,as:1.6,r:20,sp:24,bld:1,q:'Ja tylko sałatkę...',d:'Olbrzym, który idzie zjeść najbliższy budynek. Sałatka była mała.'},
  wilki:{n:'Wilki na Diecie Pudełkowej',c:3,u:5,g:'roj',k:2,hp:265,dmg:81,as:.8,r:13,sp:66,hunt:1,q:'Gdzie jest pudełko?!',d:'Najszybsze w fiordzie. Najpierw rzucają się na strzelców i szamanów.'},
  zamiec:{n:'Zamieć z Kominka',c:3,u:6,g:'cza',spell:'ice',rad:66,dmg:164,d:'Zaklęcie. Zamraża wrogów i wieże na 3 sekundy.'},
- ciotka:{n:'Lodowata Ciotka',c:4,u:7,g:'str',hp:675,dmg:133,as:1.9,r:85,sp:31,air:1,frz:.9,q:'A ty kiedy ślub?',d:'Jednym spojrzeniem zamraża cel. Pytaniem też.'},
+ ciotka:{n:'Lodowata Ciotka',c:4,u:7,g:'str',hp:675,dmg:133,as:1.9,r:85,sp:31,air:1,frz:.9,frb:1.6,q:'A ty kiedy ślub?',d:'Jednym spojrzeniem zamraża wrogów i wieże. Pytaniem też.'},
  niedzwiedz:{n:'Niedźwiedź Księgowy',c:5,u:8,g:'sil',hp:1205,dmg:78,as:1,r:18,sp:34,ramp:.4,q:'Tu się nie zgadza!',d:'Każdy kolejny cios w ten sam cel boli bardziej. Tłum go rozprasza.'},
  /* karty z wyższych poziomów chaty. Nowe cechy: szar = szarża, ogl = co który cios ogłusza, zar = podpala, tempo = bije coraz szybciej, kop = idzie pod ziemią,
     prow = wieże strzelają najpierw w niego, odp = odporny na mróz, miód i ogłuszenie, unik = szansa, że cios chybi, dobij = kończy cel poniżej tej części życia,
@@ -170,7 +170,7 @@ const FG={n:5,p:.15};
 /* miejsca w plecaku: 3 na początku, 8 od 25 poziomu */
 const BGL=[1,1,1,5,10,15,20,25],bagN=lv=>BGL.filter(l=>lv>=l).length;
 /* wyprawy: szansa podstawowa i premia za spryt, która maleje, im więcej go masz; na wyższym poziomie potrzeba go więcej */
-const DIFF=[{n:'Spacerek',t:60,m:8,k:.8,x:.9,ch:82,mx:94,it:.08},{n:'Porządna wyprawa',t:180,m:14,k:1.8,x:2.1,ch:60,mx:84,it:.16},{n:'Głupi pomysł',t:480,m:22,k:3.6,x:4.4,ch:38,mx:68,it:.28}],qCh=(d,sp,lv)=>Math.min(DIFF[d].mx,Math.round(DIFF[d].ch+30*sp/(sp+12+4*lv)));
+const DIFF=[{n:'Spacerek',t:60,m:8,k:.8,x:1.1,ch:82,mx:94,it:.16},{n:'Porządna wyprawa',t:180,m:14,k:1.8,x:2.6,ch:60,mx:84,it:.28},{n:'Głupi pomysł',t:480,m:22,k:3.6,x:5.5,ch:38,mx:68,it:.45}],qCh=(d,sp,lv)=>Math.min(DIFF[d].mx,Math.round(DIFF[d].ch+30*sp/(sp+12+4*lv)));
 /* h: {lv, a:{sila,wytrz,spryt} razem z przedmiotami, eq:[przedmioty], tal:{klucz:poziom}} */
 const mods=h=>{const m=M0(),a=h.a||{},e=k=>Math.max(0,(a[k]||0)-5);m.dm+=.012*((h.lv||1)-1)+AT.sila*e('sila');m.hm+=.012*((h.lv||1)-1)+AT.wytrz*e('wytrz');m.sp+=.012*((h.lv||1)-1)+AT.spryt*e('spryt');m.start+=e('spryt')/AT.sprytM;for(const t in h.tal||{}){const n=TN[t];if(n?.f&&h.tal[t])n.f(m,n.v*h.tal[t])}for(const i of h.eq||[]){const v=abV(i);if(v)ABL[i.a].f(m,v)}return m};
 
