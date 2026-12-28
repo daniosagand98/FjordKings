@@ -156,7 +156,7 @@ Jednym spojrzeniem zamraża cel. Pytaniem też.|Freezes a target with one look. 
 Jego talenty|His talents|Talentene hans|Jo talentai
 Jego talia|His deck|Kortstokken hans|Jo kaladė
 Jego śpiew rani grupę wrogów i ich spowalnia.|His singing hurts a group of enemies and slows them.|Sangen hans skader og sinker en gruppe fiender.|Jo dainavimas žeidžia ir lėtina priešų grupę.
-Jej poziom ogranicza, jak bardzo ulepszysz karty w talii.|Its level limits how far you can upgrade your cards.|Nivået bestemmer hvor mye du kan oppgradere kortene.|Jos lygis riboja, kiek gali patobulinti kortas.
+Jej poziom ogranicza, jak bardzo ulepszysz karty i ekwipunek.|Its level limits how far you can upgrade cards and gear.|Nivået begrenser hvor mye du kan oppgradere kort og utstyr.|Jos lygis riboja, kiek patobulinsi kortas ir įrangą.
 Jeszcze nic się nie wydarzyło. Podejrzanie spokojnie.|Nothing has happened yet. Suspiciously quiet.|Ingenting har skjedd ennå. Mistenkelig stille.|Dar nieko nenutiko. Įtartinai ramu.
 Jeszcze raz|Again|En gang til|Dar kartą
 Jeż pod tarczą|Hedgehog Under the Shield|Pinnsvin under skjoldet|Ežys po skydu
@@ -1913,4 +1913,12 @@ Przetop|Melt down|Smelt om|Perlydyti
 Przetop odda połowę hartowania:|Melting returns half the tempering:|Omsmelting gir halve herdingen tilbake:|Perlydžius grįš pusė grūdinimo:
 Magazyn i łódź są pełne, część surowców przepadła|Storage and boat are full, some resources were lost|Lageret og båten er fulle, noen ressurser gikk tapt|Sandėlis ir laivas pilni, dalis išteklių prarasta
 Zahartowanego przedmiotu nie da się wymienić|A tempered item cannot be traded|En herdet gjenstand kan ikke byttes|Užgrūdinto daikto mainyti negalima
+Nowość w kuźni!|New in the smithy!|Nytt i smia!|Naujiena kalvėje!
+Wzmocnij noszone przedmioty nawet do +10. Zawsze się udaje i nie trzeba czekać.|Strengthen worn items up to +10. It always works and there is no waiting.|Styrk utstyret du bærer, helt til +10. Det lykkes alltid, og du slipper å vente.|Sustiprink dėvimus daiktus net iki +10. Visada pavyksta ir laukti nereikia.
+Przetop oddaje surowce|Melting returns resources|Omsmelting gir ressurser tilbake|Perlydymas grąžina išteklius
+Masz coś lepszego? Przetop stary przedmiot i odzyskaj połowę tego, co poszło na hartowanie.|Found something better? Melt the old item and get back half of what you spent on tempering.|Har du noe bedre? Smelt om den gamle gjenstanden og få tilbake halvparten av det herdingen kostet.|Turi ką nors geresnio? Perlydyk seną daiktą ir atgauk pusę to, ką išleidai grūdinimui.
+Porównaj przed wymianą|Compare before trading|Sammenlign før du bytter|Palygink prieš mainus
+Przytrzymaj swój przedmiot, żeby zobaczyć go obok tego, co dostaniesz.|Hold your item to see it next to what you will get.|Hold på gjenstanden din for å se den ved siden av det du får.|Palaikyk savo daiktą, kad pamatytum jį šalia to, ką gausi.
+Nazwij konia, jedź w lidze albo ścigaj się ze znajomymi.|Name your horse, ride in the league or race your friends.|Gi hesten et navn, ri i ligaen eller løp mot venner.|Pavadink žirgą, jok lygoje arba lenktyniauk su draugais.
+Do kuźni|To the smithy|Til smia|Į kalvę
 `.trim().split('\n').map(l=>l.split('|'));
