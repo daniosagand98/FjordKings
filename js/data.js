@@ -64,7 +64,7 @@ const CARD={
 const MAL={pszczola:{rod:'ul',g:'roj',hp:52,dmg:21,as:.8,r:12,sp:56,fly:1,air:1},krasnal:{rod:'krasnale',g:'sil',hp:170,dmg:44,as:.95,r:13,sp:52},ludzik:{rod:'piernik',g:'twa',hp:230,dmg:40,as:1.1,r:14,sp:40}};
 /* zaklęcia dla własnej załogi: liczba na karcie to leczenie */
 /* siła klonów z lustra: część obrażeń oryginału, 70% na 1 poziomie karty i 3 punkty więcej z każdym kolejnym; m = mnożnik poziomu 1,1^(poziom-1) */
-const klonS=m=>.7+.3*Math.log(m)/Math.log(1.1)/10;
+const klonS=m=>Math.round((.7+.3*Math.log(m)/Math.log(1.1)/10)*1e6)/1e6;
 /* WYGLĄD: S.sk = kolor skóry + 10, gdy bohaterem jest kobieta (jedno pole, więc widzą to też inni gracze). Dla kobiety S.beard to fryzura: długa, warkocze, krótka */
 const SKORA=['#ecb089','#c98a5e','#8a5a3c','#f6cbb0','#5f3b29','#3e271c'],WLOSY=['#dd6a20','#e2b648','#5a3a24','#d8dde2','#2f8f9c','#241c1b'],/* 0 = jasna skóra, 1 = bardzo ciemna: rumieniec, nos i usta mają pasować do odcienia, a nie świecić na czerwono */ciemn=h=>{const v=parseInt(h.slice(1),16),l=(.3*(v>>16)+.59*(v>>8&255)+.11*(v&255))/255;return Math.max(0,Math.min(1,(.52-l)/.28))},skOk=v=>{v=Math.floor(+v)||0;return v>=0&&v<20&&v%10<SKORA.length?v:0};
 const LECZY=['rage','heal','fog','wind'];

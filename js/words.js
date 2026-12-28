@@ -1923,4 +1923,5 @@ Nazwij konia, jedź w lidze albo ścigaj się ze znajomymi.|Name your horse, rid
 Do kuźni|To the smithy|Til smia|Į kalvę
 Twój koń: trening i cechy|Your horse: training and stats|Hesten din: trening og egenskaper|Tavo žirgas: treniruotės ir savybės
 Wybierz imię i maść|Choose a name and coat|Velg navn og farge|Išrink vardą ir spalvą
+Nie udało się sprawdzić, czy nie jesteś robotem. Spróbuj jeszcze raz.|We could not check that you are not a robot. Try again.|Vi fikk ikke sjekket at du ikke er en robot. Prøv igjen.|Nepavyko patikrinti, ar nesi robotas. Bandyk dar kartą.
 `.trim().split('\n').map(l=>l.split('|'));
