@@ -1921,4 +1921,6 @@ Porównaj przed wymianą|Compare before trading|Sammenlign før du bytter|Palygi
 Przytrzymaj swój przedmiot, żeby zobaczyć go obok tego, co dostaniesz.|Hold your item to see it next to what you will get.|Hold på gjenstanden din for å se den ved siden av det du får.|Palaikyk savo daiktą, kad pamatytum jį šalia to, ką gausi.
 Nazwij konia, jedź w lidze albo ścigaj się ze znajomymi.|Name your horse, ride in the league or race your friends.|Gi hesten et navn, ri i ligaen eller løp mot venner.|Pavadink žirgą, jok lygoje arba lenktyniauk su draugais.
 Do kuźni|To the smithy|Til smia|Į kalvę
+Twój koń: trening i cechy|Your horse: training and stats|Hesten din: trening og egenskaper|Tavo žirgas: treniruotės ir savybės
+Wybierz imię i maść|Choose a name and coat|Velg navn og farge|Išrink vardą ir spalvą
 `.trim().split('\n').map(l=>l.split('|'));
