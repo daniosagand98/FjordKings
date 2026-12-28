@@ -75,7 +75,6 @@ Cisza|Silent|Stille|Tyla
 Co cię bawiło, a co denerwowało?|What was fun and what was annoying?|Hva var gøy, og hva var irriterende?|Kas linksmino, o kas erzino?
 Co poprawić?|What should be improved?|Hva bør bli bedre?|Ką patobulinti?
 Co trafi, to na chwilę zamarza.|Whatever it hits freezes for a moment.|Det den treffer, fryser et øyeblikk.|Į ką pataiko, tas akimirkai sušąla.
-Cykl dnia i nocy|Day and night cycle|Dag og natt|Dienos ir nakties ciklas
 Czapka z bobra|Beaver Hat|Beverlue|Bebro kepurė
 Czas serwera|Server time|Servertid|Serverio laikas
 Czas:|Time:|Tid:|Laikas:
@@ -190,7 +189,6 @@ Koza wygrała negocjacje.|The goat won the negotiations.|Geita vant forhandlinge
 Koło od wozu|Cart Wheel|Vognhjul|Vežimo ratas
 Kra! Słyszałaś?|Caw! Did you hear?|Kra! Har du hørt?|Kra! Ar girdėjai?
 Kronika osady|Village chronicle|Landsbyens krønike|Kaimo kronika
-Kronika wydarzeń|Event log|Hendelseslogg|Įvykių kronika
 Kruki|Ravens|Ravner|Varnos
 Kruki Plotkarki|Gossip Ravens|Sladreravner|Paskalų varnos
 Krzywy Topór|Crooked-Axe|Skjevøks|Kreivas Kirvis
@@ -334,7 +332,6 @@ Pokonaj wszystkich dziesięciu jarlów|Defeat all ten jarls|Beseir alle ti jarle
 Pokonany wojownik wybucha za #% swojego życia|A fallen warrior explodes for #% of their health|En falt kriger eksploderer for #% av sin helse|Žuvęs karys sprogsta už #% savo gyvybių
 Pokrywka|Pot Lid|Grytelokk|Dangtis
 Popiół|Ash|Aske|Pelenai
-Pora dnia|Time of day|Tid på døgnet|Paros metas
 Pora dnia w najazdach|Time of day in raids|Tid på døgnet i plyndringer|Paros metas antpuoliuose
 Portret bohatera|Hero portrait|Portrett av helten|Herojaus portretas
 Porządna wyprawa|Proper Quest|Skikkelig ferd|Rimtas žygis
@@ -609,7 +606,6 @@ Zimny drań|Cold-Hearted|Iskald type|Šaltakraujis
 Zimą|In winter|Om vinteren|Žiemą
 Zmiana zadziała od następnej bitwy|The change applies from the next battle|Endringen gjelder fra neste kamp|Pakeitimas įsigalios kitame mūšyje
 Zmienia się od razu, bez ponownego uruchamiania.|Changes right away, no restart needed.|Endres med en gang, uten omstart.|Pasikeičia iškart, be paleidimo iš naujo.
-Zmierzch|Dusk|Skumring|Prieblanda
 Zmień|Change|Bytt|Keisti
 Zmień wygląd|Change look|Endre utseende|Keisti išvaizdą
 Zmień obronę|Change defence|Endre forsvaret|Keisti gynybą
@@ -729,7 +725,6 @@ FjordKings · wersja # · #|FjordKings · version # · #|FjordKings · versjon #
 Środek przy plaży|Middle by the beach|Midten ved stranden|Vidurys prie paplūdimio
 Środkowa|Middle|Midten|Vidurinis
 Środkowe rozdroże|Middle crossroads|Midterste veikryss|Vidurinė kryžkelė
-Świt|Dawn|Daggry|Aušra
 środek przy plaży|middle by the beach|midten ved stranden|vidurys prie paplūdimio
 środkowe rozdroże|middle crossroads|midterste veikryss|vidurinė kryžkelė
 Żelazo leży głęboko. Kierownik kopalni też, i to od wtorku.|The iron lies deep. So does the mine manager, since Tuesday.|Jernet ligger dypt. Det gjør gruvesjefen også, siden tirsdag.|Geležis guli giliai. Kasyklos viršininkas irgi, nuo antradienio.
@@ -809,7 +804,6 @@ Gwiazdki: # z #|Stars: # of #|Stjerner: # av #|Žvaigždutės: # iš #
 Następny tytuł:|Next title:|Neste tittel:|Kitas titulas:
 Nowy tytuł:|New title:|Ny tittel:|Naujas titulas:
 Zaliczone na trzy gwiazdki|Completed with three stars|Fullført med tre stjerner|Įvykdyta trimis žvaigždutėmis
-Do osiągnięć liczą się walki z następnym jarlem i z pięcioma ostatnio pokonanymi.|Only battles against the next jarl and the last five you defeated count towards achievements.|Bare slag mot neste jarl og de fem siste du har slått, teller for prestasjoner.|Pasiekimams skaičiuojami tik mūšiai su kitu jarlu ir penkiais paskutiniais nugalėtais.
 Majtek od wioseł|Oar deckhand|Åregutt|Irklų junga
 Pomocnik kucharza|Cook's helper|Kokkens hjelper|Virėjo padėjėjas
 Wiking na okresie próbnym|Viking on probation|Viking på prøvetid|Vikingas bandomuoju laikotarpiu
@@ -1098,11 +1092,9 @@ Osada padła, zniszczenia: #%|The village fell, destruction: #%|Landsbyen falt, 
 Obrona wytrzymała, zniszczenia: #%|The defense held, destruction: #%|Forsvaret holdt, ødeleggelse: #%|Gynyba atlaikė, sugriauta: #%
 Za udaną obronę:|For a successful defense:|For vellykket forsvar:|Už sėkmingą gynybą:
 trofeów|trophies|trofeer|trofėjų
-{a} wyzywa cię na wyścig!|{a} challenges you to a race!|{a} utfordrer deg til kappløp!|{a} kviečia tave lenktyniauti!
 Czekam, aż przyjmie wyzwanie. Ma na to # minuty.|Waiting for them to accept. They have # minutes.|Venter på svar. Vennen har # minutter.|Laukiu, kol priims iššūkį. Tam yra # minutės.
 Nie tym razem. Może właśnie doi kozę.|Not this time. Maybe they're milking a goat.|Ikke denne gangen. Kanskje geita må melkes.|Ne šį kartą. Gal kaip tik melžia ožką.
 Trudno|Oh well|Synd|Gaila
-Wyzwanie na wyścig!|Race challenge!|Utfordring til kappløp!|Iššūkis lenktynėms!
 Obaj atakujecie taką samą osadę, z własną talią i równymi siłami. Kto pierwszy zburzy chatę, ten wygrywa.|You both attack the same village, with your own decks and equal strength. First to destroy the hall wins.|Dere angriper samme landsby, med egne kortstokker og lik styrke. Den som først river hallen, vinner.|Abu puolate tokį patį kaimą savo kaladėmis ir lygiomis jėgomis. Laimi tas, kas pirmas sugriauna namą.
 Nie teraz|Not now|Ikke nå|Ne dabar
 Przyjmuję!|I accept!|Jeg er med!|Priimu!
@@ -1232,7 +1224,6 @@ miejsce na łodzi #%|room on the boat #%|plass på båten #%|vieta laive #%
 szansa na przedmiot z wyprawy większa o #%|chance of a quest item #% higher|sjanse for gjenstand fra oppdrag #% høyere|žygio daikto tikimybė #% didesnė
 Oko Odyna|Odin's Eye|Odins øye|Odino akis
 zaklęcia tańsze o # miodu, co dziesiąta zagrana karta jest za darmo|spells cost # less mead, every tenth card played is free|trylleformler koster # mjød mindre, hvert tiende kort er gratis|burtai # midumi pigesni, kas dešimta korta nemokama
-Ulepszaj przedmioty|Upgrade items|Oppgrader gjenstander|Tobulinti daiktus
 Ulepszanie przedmiotów|Item upgrading|Oppgradering av gjenstander|Daiktų tobulinimas
 Udało się! Nowy przedmiot jest w plecaku.|Success! The new item is in your backpack.|Det gikk! Den nye gjenstanden er i ryggsekken.|Pavyko! Naujas daiktas kuprinėje.
 Nie wyszło. Został złom.|No luck. Only scrap is left.|Det gikk ikke. Bare skrap igjen.|Nepavyko. Liko metalo laužas.
@@ -1410,8 +1401,7 @@ Potem czekają|Waiting after that|Så venter|Toliau laukia
 Rewanże|Rematches|Omkamper|Revanšai
 Jarl # z #|Jarl # of #|Jarl # av #|Jarlas # iš #
 Pierwsza wygrana: # trofeów, cały łup i przedmiot.|First win: # trophies, full loot and an item.|Første seier: # trofeer, fullt bytte og en gjenstand.|Pirma pergalė: # trofėjų, visas grobis ir daiktas.
-Jarlowie, których już pokonałeś. Rewanż daje # trofeów i mniejszy łup. Trofea dziś jeszcze # z # razy.|Jarls you have already beaten. A rematch gives # trophies and less loot. Trophies left today: # of #.|Jarler du allerede har slått. En omkamp gir # trofeer og mindre bytte. Trofeer igjen i dag: # av #.|Jarlai, kuriuos jau nugalėjai. Revanšas duoda # trofėjus ir mažiau grobio. Šiandien trofėjų dar # iš # kartų.
-Widać ośmiu ostatnio pokonanych.|Showing the last eight you beat.|Viser de åtte siste du slo.|Rodomi aštuoni paskutiniai nugalėti.
+Ostatnio pokonani jarlowie. Rewanż daje # trofeów i mniejszy łup. Trofea dziś jeszcze # z # razy.|The jarls you beat last. A rematch gives # trophies and less loot. Trophies left today: # of #.|Jarlene du slo sist. En omkamp gir # trofeer og mindre bytte. Trofeer igjen i dag: # av #.|Paskutiniai nugalėti jarlai. Revanšas duoda # trofėjus ir mažiau grobio. Šiandien trofėjų dar # iš # kartų.
 Handel|Trade|Bytte|Mainai
 Wymiany|Trades|Bytter|Mainai
 Nową ofertę wyślesz przyciskiem „Handel” przy znajomym.|Send a new offer with the “Trade” button next to a friend.|Send et nytt tilbud med knappen «Bytte» ved en venn.|Naują pasiūlymą siųsk mygtuku „Mainai“ prie draugo.
@@ -1456,13 +1446,12 @@ Wymiana udana! Surowce są w magazynie.|Trade complete! The resources are in sto
 Losowy gracz|Random player|Tilfeldig spiller|Atsitiktinis žaidėjas
 Poszukamy prawdziwego gracza na twoim poziomie. Wygrana to #% jego surowców i # trofeów. Przegrana nic nie kosztuje.|We will look for a real player at your level. A win takes #% of their resources and gives # trophies. Losing costs nothing.|Vi leter etter en ekte spiller på ditt nivå. Seier gir #% av ressursene og # trofeer. Tap koster ingenting.|Ieškosime tikro tavo lygio žaidėjo. Pergalė – #% jo išteklių ir # trofėjų. Pralaimėjimas nieko nekainuoja.
 Szukaj przeciwnika|Find an opponent|Finn en motstander|Ieškoti priešininko
-Dziesięć napadów na dobę wystarczy. Załoga musi się wyspać.|Ten attacks a day is enough. The crew needs sleep.|Ti angrep i døgnet holder. Mannskapet må sove.|Dešimties antpuolių per parą užteks. Įgulai reikia miego.
-Nie ma teraz nikogo odpowiedniego. Spróbuj później.|Nobody suitable right now. Try again later.|Ingen passende akkurat nå. Prøv igjen senere.|Šiuo metu nėra nieko tinkamo. Bandyk vėliau.
+Dziesięć napadów dziennie wystarczy. Załoga wyśpi się do północy.|Ten raids a day is enough. The crew will sleep until midnight.|Ti angrep om dagen holder. Mannskapet sover til midnatt.|Dešimt antpuolių per dieną gana. Įgula išsimiegos iki vidurnakčio.
 Poziom #, chata jarla: #. Do wzięcia:|Level #, jarl's hall: #. Up for grabs:|Nivå #, jarlens hall: #. Kan tas:|Lygis #, jarlo namas: #. Galima pagrobti:
 Napady, które ci dziś zostały: #|Attacks left today: #|Angrep igjen i dag: #|Šiandien liko antpuolių: #
 Ten gracz już odpłynął. Poszukaj innego.|This player has sailed off. Look for another one.|Denne spilleren har seilt bort. Finn en annen.|Šis žaidėjas jau išplaukė. Ieškok kito.
 Ukradzione:|Stolen:|Stjålet:|Pavogta:
-Trofea dostajesz za pięć wygranych na dobę.|You get trophies for five wins a day.|Du får trofeer for fem seire i døgnet.|Trofėjus gauni už penkias pergales per parą.
+Trofea dostajesz za pięć wygranych dziennie.|You get trophies for five wins a day.|Du får trofeer for fem seire om dagen.|Trofėjus gauni už penkias pergales per dieną.
 Okradli nas!|We've been robbed!|Vi er ranet!|Mus apvogė!
 Napad odparty!|Attack repelled!|Angrepet ble slått tilbake!|Antpuolis atremtas!
 Inni gracze znaleźli twoją osadę.|Other players found your village.|Andre spillere fant landsbyen din.|Kiti žaidėjai rado tavo gyvenvietę.
@@ -1676,9 +1665,6 @@ Szarżuje|Charges|Stormer|Puolimas įsibėgėjus
 Wyścigi konne|Horse races|Hesteløp|Žirgų lenktynės
 Postaw na konia albo pojedź własnym|Bet on a horse or ride your own|Sats på en hest eller ri din egen|Statyk už žirgą arba jok savo
 Postaw na konia|Bet on a horse|Sats på en hest|Statyk už žirgą
-Wybierz zwycięzcę i oglądaj wyścig|Pick the winner and watch the race|Velg vinneren og se løpet|Pasirink nugalėtoją ir žiūrėk lenktynes
-Zagraj wyścig|Ride a race|Ri et løp|Jok lenktynėse
-Trenuj konia i awansuj w ligach|Train your horse and climb the leagues|Tren hesten og klatre i ligaene|Treniruok žirgą ir kilk lygose
 Grom|Thunder|Torden|Griausmas
 Kluska|Dumpling|Bollen|Kukulis
 Rdza|Rusty|Rusten|Rūdis
@@ -1774,13 +1760,9 @@ Imię konia|Horse name|Hestens navn|Žirgo vardas
 Maść #|Coat #|Farge #|Spalva #
 Imię i maść wybierasz raz, na stałe.|You choose the name and coat once, for good.|Du velger navn og farge én gang, for godt.|Vardą ir spalvą renkiesi vieną kartą, visam laikui.
 Imię musi mieć od # do # znaków.|The name must be # to # characters long.|Navnet må ha # til # tegn.|Vardas turi būti nuo # iki # ženklų.
-Tabele|Standings|Tabeller|Lentelės
-Twoja liga i najlepsze czasy|Your league and the best times|Ligaen din og de beste tidene|Tavo lyga ir geriausi laikai
 Najlepsze czasy|Best times|Beste tider|Geriausi laikai
 Liga #|League #|Liga #|Lyga #
 Jeszcze nikt nie ma czasu. Bądź pierwszy!|No one has a time yet. Be the first!|Ingen har en tid ennå. Bli den første!|Dar niekas neturi laiko. Būk pirmas!
-Koń komputera. Zniknie, gdy przybędzie graczy.|A computer's horse. It will leave as more players join.|En datahest. Den forsvinner når flere spillere kommer til.|Kompiuterio žirgas. Dings, kai atsiras daugiau žaidėjų.
-W wyścigu ligowym jedziesz z końmi z tej tabeli.|In league races you ride against horses from this table.|I ligaløp rir du mot hester fra denne tabellen.|Lygos lenktynėse joji su žirgais iš šios lentelės.
 Liczy się najlepszy czas z wyścigów ligowych.|Your best time from league races counts.|Den beste tiden fra ligaløp teller.|Skaičiuojamas geriausias lygos lenktynių laikas.
 Wygrane z nagrodą dziś: jeszcze #|Rewarded wins left today: #|Seire med belønning igjen i dag: #|Šiandien liko pergalių su prizu: #
 Nagrody za dziś odebrane. Zostaje sława.|Today's rewards are claimed. Only glory is left.|Dagens belønninger er hentet. Bare æren gjenstår.|Šiandienos prizai atsiimti. Lieka tik šlovė.
@@ -1788,12 +1770,6 @@ Nie masz jeszcze znajomych do wyścigu. Zaprosisz ich w oknie Znajomi.|You have 
 Nie udało się. Spróbuj za chwilę.|That did not work. Try again in a moment.|Det gikk ikke. Prøv igjen om litt.|Nepavyko. Pabandyk po akimirkos.
 Wyścig przerwany|Race interrupted|Løpet ble avbrutt|Lenktynės nutrūko
 nie dojechał|did not finish|kom ikke i mål|nefinišavo
-Wpuść graczy do wyścigów|Let players into the races|Slipp spillerne inn i løpene|Įleisti žaidėjus į lenktynes
-Wyścigi są otwarte. Zamknij je|The races are open. Close them|Løpene er åpne. Steng dem|Lenktynės atidarytos. Uždaryti
-Wpuścić graczy?|Let players in?|Slippe spillerne inn?|Įleisti žaidėjus?
-Zamknąć wyścigi?|Close the races?|Stenge løpene?|Uždaryti lenktynes?
-Wszyscy gracze od razu zobaczą wyścigi konne w stajni.|All players will see horse races in the stable right away.|Alle spillere ser hesteløpene i stallen med en gang.|Visi žaidėjai iškart matys žirgų lenktynes arklidėse.
-Wyścigi konne znikną graczom. Zostaną tobie i kontu testowemu.|Horse races will disappear for players. You and the test account keep them.|Hesteløpene forsvinner for spillerne. Du og testkontoen beholder dem.|Žirgų lenktynės žaidėjams dings. Jos liks tau ir testinei paskyrai.
 Wyścigi potrzebują widoku 3D|Races need the 3D view|Løpene trenger 3D-visning|Lenktynėms reikia 3D vaizdo
 Tak|Yes|Ja|Taip
 Dobre wieści, wikingu!|Good news, Viking!|Gode nyheter, viking!|Geros naujienos, vikinge!
@@ -1835,4 +1811,52 @@ Dołączam!|I'm in!|Jeg er med!|Dalyvauju!
 Zniszczenia: chata jarla to #%, a brama, każda wieża i każdy skład po #%. Uszkodzone budynki też się liczą.|Destruction: the jarl's hall is #%, and the gate, each tower and each store are #% each. Damaged buildings count too.|Ødeleggelse: jarlens hus er #%, og porten, hvert tårn og hvert lager er #% hver. Skadede bygninger teller også.|Sugriovimas: jarlo troba yra #%, o vartai, kiekvienas bokštas ir kiekvienas sandėlis po #%. Apgadinti pastatai taip pat skaičiuojami.
 Rewanż|Rematch|Omkamp|Revanšas
 Wyścig ze znajomym|Race a friend|Løp mot en venn|Lenktynės su draugu
+Jedziesz|You ride|Du rir|Joji
+Jedź w lidze|Ride in the league|Ri i ligaen|Jok lygoje
+Trenuj konia i zdobywaj awans|Train your horse and move up|Tren hesten og rykk opp|Treniruok žirgą ir kilk aukštyn
+Jedź ze znajomymi|Ride with friends|Ri med venner|Jok su draugais
+Obstawiasz|You bet|Du satser|Statai
+Nie jedziesz, tylko oglądasz wyścig|You do not ride, you just watch|Du rir ikke, du bare ser på|Nejoji, tik žiūri lenktynes
+Ligi i ranking|Leagues and ranking|Ligaer og rangering|Lygos ir reitingas
+Tabele lig i najlepsze czasy|League tables and best times|Ligatabeller og beste tider|Lygų lentelės ir geriausi laikai
+POSTAW|PLACE BET|SATS|STATYK
+Twój zakład:|Your bet:|Innsatsen din:|Tavo statymas:
+Ligi|Leagues|Ligaer|Lygos
+Niższa liga|Lower league|Lavere liga|Žemesnė lyga
+Wyższa liga|Higher league|Høyere liga|Aukštesnė lyga
+Wszystkie ligi|All leagues|Alle ligaer|Visos lygos
+Najszybsze konie graczy|The fastest horses of all players|Spillernes raskeste hester|Greičiausi žaidėjų žirgai
+Ten gracz nie ma jeszcze wyścigów konnych.|This player does not have horse races yet.|Denne spilleren har ikke hesteløp ennå.|Šis žaidėjas dar neturi žirgų lenktynių.
+Wyzwij|Challenge|Utfordre|Mesti iššūkį
+Wyzwij znajomego|Challenge a friend|Utfordre en venn|Mesk iššūkį draugui
+Wyścig konny|Horse race|Hesteløp|Žirgų lenktynės
+Na żywo, na równych koniach|Live, on equal horses|Direkte, på like hester|Gyvai, lygiais žirgais
+Wyścig najazdów|Raid race|Plyndringskappløp|Antpuolių lenktynės
+Obaj atakujecie taką samą osadę. Wygrywa szybszy.|You both attack the same village. The faster one wins.|Dere angriper samme landsby. Den raskeste vinner.|Abu puolate tokį patį kaimą. Laimi greitesnis.
+Najazd: walczysz z prawdziwą obroną znajomego, a on nic nie traci.|Raid: you fight your friend's real defense and they lose nothing.|Plyndring: du møter vennens ekte forsvar, og vennen mister ingenting.|Antpuolis: kovoji su tikra draugo gynyba, o jis nieko nepraranda.
+Wyścig najazdów: obaj na żywo atakujecie taką samą osadę, z własną talią i równymi siłami. Wygrywa szybszy.|Raid race: you both attack the same village live, with your own decks and equal strength. The faster one wins.|Plyndringskappløp: dere angriper samme landsby samtidig, med egne kortstokker og lik styrke. Den raskeste vinner.|Antpuolių lenktynės: abu vienu metu puolate tokį patį kaimą savo kaladėmis ir lygiomis jėgomis. Laimi greitesnis.
+Przegrany wyścig najazdów to # trofeów. Poniżej # trofeów nic nie tracisz.|A lost raid race is # trophies. Below # trophies you lose nothing.|Et tapt plyndringskappløp gir # trofeer. Under # trofeer mister du ingenting.|Pralaimėtos antpuolių lenktynės: # trofėjai. Turėdamas mažiau nei # trofėjų nieko neprarandi.
+Wyzwanie na wyścig najazdów!|Raid race challenge!|Utfordring til plyndringskappløp!|Iššūkis antpuolių lenktynėms!
+{a} wyzywa cię na wyścig najazdów!|{a} challenges you to a raid race!|{a} utfordrer deg til plyndringskappløp!|{a} meta tau iššūkį antpuolių lenktynėms!
+Wyścig najazdów, rywal {a}: wygrana|Raid race against {a}: won|Plyndringskappløp mot {a}: seier|Antpuolių lenktynės su {a}: pergalė
+Wyścig najazdów, rywal {a}: przegrana|Raid race against {a}: lost|Plyndringskappløp mot {a}: tap|Antpuolių lenktynės su {a}: pralaimėta
+Wyścig najazdów, rywal {a}: remis|Raid race against {a}: draw|Plyndringskappløp mot {a}: uavgjort|Antpuolių lenktynės su {a}: lygiosios
+Jak to działa?|How does it work?|Hvordan fungerer det?|Kaip tai veikia?
+Dotknij nazwy gracza, żeby zobaczyć jego profil i kiedy był ostatnio.|Tap a player's name to see their profile and when they were last here.|Trykk på et spillernavn for å se profilen og når spilleren sist var her.|Bakstelėk žaidėjo vardą, kad pamatytum jo profilį ir kada jis paskutinį kartą žaidė.
+Wyścig z tym samym znajomym liczy się do trofeów raz dziennie.|A race with the same friend counts for trophies once a day.|Et kappløp mot samme venn gir trofeer én gang om dagen.|Lenktynės su tuo pačiu draugu trofėjams skaičiuojamos kartą per dieną.
+Obaj atakujecie taką samą osadę. Dziś już bez trofeów.|You both attack the same village. No more trophies today.|Dere angriper samme landsby. Ingen flere trofeer i dag.|Abu puolate tokį patį kaimą. Šiandien trofėjų nebebus.
+Talia #|Deck #|Kortstokk #|Kaladė #
+Spadek do niższej ligi|Down to a lower league|Nedrykk til lavere liga|Nukritai į žemesnę lygą
+Jeszcze jedna wygrana i awansujesz.|One more win and you move up.|En seier til, så rykker du opp.|Dar viena pergalė ir kilsi aukštyn.
+Uwaga, jeszcze jedna porażka i spadasz.|Careful, one more loss and you drop.|Pass på, ett tap til og du rykker ned.|Atsargiai, dar vienas pralaimėjimas ir nukrisi.
+Najwyższa liga. Dwie porażki z rzędu to spadek.|Top league. Two losses in a row and you drop.|Øverste liga. To tap på rad gir nedrykk.|Aukščiausia lyga. Du pralaimėjimai iš eilės – krenti.
+Dwie wygrane z rzędu to awans, dwie porażki to spadek.|Two wins in a row move you up, two losses move you down.|To seire på rad gir opprykk, to tap gir nedrykk.|Dvi pergalės iš eilės kelia, du pralaimėjimai nuleidžia.
+Dwie wygrane z rzędu to awans.|Two wins in a row move you up.|To seire på rad gir opprykk.|Dvi pergalės iš eilės kelia aukštyn.
+Dwie wygrane z rzędu to awans, dwie porażki (poza podium) to spadek.|Two wins in a row move you up, two losses (off the podium) move you down.|To seire på rad gir opprykk, to tap (utenfor pallen) gir nedrykk.|Dvi pergalės iš eilės kelia, du pralaimėjimai (ne ant pakylos) nuleidžia.
+Twoja liga|Your league|Din liga|Tavo lyga
+to koń komputera.|is a computer horse.|er en datahest.|yra kompiuterio žirgas.
+Wszyscy gracze mają teraz tarczę, więc to osada komputera.|All players are shielded right now, so this is a computer village.|Alle spillere har skjold nå, så dette er en datalandsby.|Visi žaidėjai dabar turi skydą, todėl tai kompiuterio kaimas.
+Nie ma już dziś kogo napaść. Nowi przeciwnicy od północy.|No one left to attack today. New opponents from midnight.|Ingen igjen å angripe i dag. Nye motstandere fra midnatt.|Šiandien nebėra ką pulti. Nauji priešininkai nuo vidurnakčio.
+Napad na osadę komputera: {a}, zniszczenia #%|Attack on a computer village: {a}, destruction #%|Angrep på en datalandsby: {a}, ødeleggelse #%|Antpuolis prieš kompiuterio kaimą: {a}, sugriauta #%
+Zamień kilka przedmiotów na jeden lepszej klasy|Turn a few items into one of a better class|Gjør flere gjenstander om til én av bedre klasse|Paversk kelis daiktus vienu geresnės klasės
 `.trim().split('\n').map(l=>l.split('|'));
