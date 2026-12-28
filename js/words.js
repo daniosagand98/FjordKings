@@ -1782,7 +1782,7 @@ Twoja liga i najlepsze czasy|Your league and the best times|Ligaen din og de bes
 Najlepsze czasy|Best times|Beste tider|Geriausi laikai
 Liga #|League #|Liga #|Lyga #
 Jeszcze nikt nie ma czasu. Bądź pierwszy!|No one has a time yet. Be the first!|Ingen har en tid ennå. Bli den første!|Dar niekas neturi laiko. Būk pirmas!
-W wyścigu ligowym jedziesz z końmi z tej tabeli. Boty znikną, gdy przybędzie graczy.|In league races you ride against horses from this table. The bots will leave as more players join.|I ligaløp rir du mot hester fra denne tabellen. Robotene forsvinner når flere spillere kommer til.|Lygos lenktynėse joji su žirgais iš šios lentelės. Botai dings, kai atsiras daugiau žaidėjų.
+Koń komputera. Zniknie, gdy przybędzie graczy.|A computer's horse. It will leave as more players join.|En datahest. Den forsvinner når flere spillere kommer til.|Kompiuterio žirgas. Dings, kai atsiras daugiau žaidėjų.
 W wyścigu ligowym jedziesz z końmi z tej tabeli.|In league races you ride against horses from this table.|I ligaløp rir du mot hester fra denne tabellen.|Lygos lenktynėse joji su žirgais iš šios lentelės.
 Liczy się najlepszy czas z wyścigów ligowych.|Your best time from league races counts.|Den beste tiden fra ligaløp teller.|Skaičiuojamas geriausias lygos lenktynių laikas.
 Obaj jedziecie na żywo, na równych koniach i w ten sam rytm.|You both ride live, on equal horses and to the same rhythm.|Dere rir direkte, på like hester og i samme rytme.|Abu jojate gyvai, lygiais žirgais ir tuo pačiu ritmu.
@@ -1816,4 +1816,5 @@ Miód robi się szybciej|Mead brews faster|Mjøden brygges raskere|Midus gaminas
 Karczmarz kupił drugą chochlę, więc bohater częściej ruszy na wyprawę.|The innkeeper bought a second ladle, so your hero can go on quests more often.|Kroverten kjøpte en øse til, så helten kan dra på ferd oftere.|Smuklininkas nupirko antrą samtį, todėl herojus dažniau leisis į žygius.
 Z wypraw wypada więcej przedmiotów|Quests drop more items|Ferdene gir flere gjenstander|Žygiuose randama daugiau daiktų
 A gdy długo nic nie wpada, następny masz jak w banku.|And after a long dry spell, the next one is a sure thing.|Og etter en lang tørke er den neste helt sikker.|O jei ilgai nieko nėra, kitas daiktas garantuotas.
+Robot|Robot|Robot|Robotas
 `.trim().split('\n').map(l=>l.split('|'));
