@@ -1982,7 +1982,7 @@ Ostatnie napady|Latest raids|Siste angrep|Paskutiniai antpuoliai
 Zobacz, którędy weszli. Nagrania znikają po 4 dniach.|See how they got in. Recordings vanish after 4 days.|Se hvordan de kom inn. Opptak forsvinner etter 4 dager.|Pažiūrėk, kur jie įsiveržė. Įrašai dingsta po 4 dienų.
 Nikt ostatnio nie napadał. Cisza aż dzwoni.|Nobody has raided lately. The silence is deafening.|Ingen har angrepet i det siste. Stillheten er øredøvende.|Pastaruoju metu niekas nepuolė. Tylu, net spengia.
 Tego nagrania już nie ma.|This recording is gone.|Dette opptaket er borte.|Šio įrašo nebėra.
-Od tego napadu zmieniły się zasady walki, więc nie da się go już odtworzyć.|Battle rules have changed since this raid, so it cannot be replayed.|Kampreglene har endret seg siden dette angrepet, så det kan ikke spilles av.|Nuo šio antpuolio pasikeitė kovos taisyklės, todėl jo nebegalima atkurti.
+Od tej walki zmieniły się zasady, więc nie da się jej już odtworzyć.|The rules have changed since this battle, so it cannot be replayed.|Reglene har endret seg siden denne kampen, så den kan ikke spilles av.|Nuo šios kovos pasikeitė taisyklės, todėl jos nebegalima atkurti.
 Koniec nagrania|End of recording|Slutt på opptaket|Įrašo pabaiga
 Udane wymiany dziś: # z #|Trades done today: # of #|Bytter i dag: # av #|Mainai šiandien: # iš #
 Dźwięki w grze|Game sounds|Lyder i spillet|Žaidimo garsai
@@ -2000,4 +2000,17 @@ Sprzedawaj i kupuj na Placu targowym. To wersja testowa.|Buy and sell at the Mar
 Oglądanie napadów|Watch raids|Se angrep|Antpuolių peržiūra
 W zakładce Obrona zobaczysz, jak ktoś napadł na twoją osadę. To wersja testowa.|In the Defence tab you can see how someone raided your village. This is a test version.|I fanen Forsvar ser du hvordan noen angrep landsbyen din. Dette er en testversjon.|Skirtuke Gynyba pamatysi, kaip kas nors puolė tavo gyvenvietę. Tai bandomoji versija.
 Wersji testowych nie sprawdziliśmy jeszcze z wieloma graczami. Coś nie działa? Napisz: Ustawienia, Zgłoszenia.|We have not tested these with many players yet. Something broken? Write to us: Settings, Reports.|Testversjonene er ikke prøvd med mange spillere ennå. Virker noe ikke? Skriv: Innstillinger, Meldinger.|Bandomųjų versijų dar neišbandėme su daug žaidėjų. Kažkas neveikia? Rašyk: Nustatymai, Pranešimai.
+Twój atak|Your attack|Ditt angrep|Tavo puolimas
+Napad na ciebie|Raid on you|Angrep på deg|Antpuolis prieš tave
+Wygrana|Won|Vunnet|Laimėta
+Przegrana|Lost|Tapt|Pralaimėta
+Wygrana, zniszczenia: #%|Won, destruction: #%|Vunnet, ødeleggelse: #%|Laimėta, sunaikinta: #%
+Przegrana, zniszczenia: #%|Lost, destruction: #%|Tapt, ødeleggelse: #%|Pralaimėta, sunaikinta: #%
+Walki|Battles|Kamper|Kovos
+Wydarzenia|Events|Hendelser|Įvykiai
+Nie ma jeszcze walk do obejrzenia. Zapiszą się same po najbliższej bitwie.|No battles to watch yet. They are saved after your next battle.|Ingen kamper å se ennå. De lagres etter neste kamp.|Kol kas nėra kovų peržiūrai. Jos išsisaugos po artimiausios kovos.
+Wersja testowa. Zostaje # twoich ostatnich ataków i # napadów na ciebie.|Test version. Your last # attacks and # raids on you are kept.|Testversjon. De siste # angrepene dine og # angrep på deg beholdes.|Bandomoji versija. Lieka # paskutinių tavo puolimų ir # antpuolių prieš tave.
+Walki w kronice|Battles in the chronicle|Kamper i krøniken|Kovos kronikoje
+Obejrzysz napady na ciebie i swoje ataki, wygrane i przegrane. Wejdź w Ustawienia, Kronika osady. To wersja testowa.|Watch raids on you and your own attacks, won and lost. Go to Settings, Village chronicle. This is a test version.|Se angrep på deg og dine egne angrep, vunnet og tapt. Gå til Innstillinger, Landsbyens krønike. Dette er en testversjon.|Žiūrėk antpuolius prieš tave ir savo puolimus, laimėtus ir pralaimėtus. Eik į Nustatymai, Kaimo kronika. Tai bandomoji versija.
+Otwórz kronikę|Open chronicle|Åpne krøniken|Atidaryti kroniką
 `.trim().split('\n').map(l=>l.split('|'));
