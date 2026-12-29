@@ -2021,12 +2021,7 @@ Brak odpowiedzi|No answer|Ingen svar|Jokio atsakymo
 Brak odpowiedzi: {a}|No answer: {a}|Ingen svar: {a}|Jokio atsakymo: {a}
 Brama chroni chatę!|The gate protects the hall!|Porten beskytter hallen!|Vartai saugo menę!
 Spichlerz jest pełny. Wydaj trochę łososi.|The granary is full. Spend some salmon.|Kornlageret er fullt. Bruk litt laks.|Klėtis pilna. Išleisk šiek tiek lašišų.
-Bohater i przedmioty|Hero and items|Helt og gjenstander|Herojus ir daiktai
-Karty i najazdy|Cards and raids|Kort og plyndring|Kortos ir antpuoliai
-Karczma, wyścigi i rynek|Tavern, races and market|Vertshus, løp og marked|Smuklė, lenktynės ir turgus
-Znajomi i reszta|Friends and the rest|Venner og resten|Draugai ir visa kita
 Witaj w osadzie!|Welcome to your village!|Velkommen til landsbyen!|Sveikas atvykęs į kaimą!
-Jestem Helga. Oprowadzę cię po fiordzie i pokażę, co gdzie stoi. Potrwa to kilka minut.|I'm Helga. I'll show you around the fjord and tell you what is where. It takes a few minutes.|Jeg er Helga. Jeg viser deg rundt i fjorden og forteller hva som er hvor. Det tar noen minutter.|Aš Helga. Aprodysiu tau fiordą ir parodysiu, kas kur yra. Tai užtruks kelias minutes.
 Drewno, żelazo i łososie. Dotknij któregoś, a zobaczysz, ile jeszcze zmieścisz i kiedy będzie pełno.|Wood, iron and salmon. Tap one to see how much more fits and when it will be full.|Tre, jern og laks. Trykk på en av dem for å se hvor mye mer du har plass til og når det blir fullt.|Mediena, geležis ir lašišos. Paliesk vieną ir pamatysi, kiek dar telpa ir kada bus pilna.
 Dotknij budynku albo jego tarczki, żeby go otworzyć. Liczba to poziom, a zielona tarczka znaczy, że stać cię na rozbudowę.|Tap a building or its shield to open it. The number is its level, and a green shield means you can afford to upgrade it.|Trykk på en bygning eller skjoldet dens for å åpne den. Tallet er nivået, og et grønt skjold betyr at du har råd til å bygge ut.|Paliesk pastatą arba jo skydelį, kad jį atidarytum. Skaičius yra lygis, o žalias skydelis reiškia, kad gali jį patobulinti.
 Dymki nad budynkami|Bubbles over buildings|Bobler over bygningene|Burbulai virš pastatų
@@ -2035,7 +2030,6 @@ Rozbudowa|Upgrading|Utbygging|Tobulinimas
 Tym przyciskiem rozbudujesz budynek. Pilnuj chaty jarla, bo inne budynki mogą wyprzedzić ją tylko o jeden poziom.|This button upgrades the building. Keep an eye on the jarl's hall, because other buildings can only be one level ahead of it.|Med denne knappen bygger du ut. Følg med på jarlens hall, for andre bygninger kan bare ligge ett nivå foran den.|Šiuo mygtuku patobulinsi pastatą. Prižiūrėk jarlo trobą, nes kiti pastatai gali ją lenkti tik vienu lygiu.
 Łup, który nie mieści się w magazynie, czeka na łodzi. Rozładujesz go, gdy zrobisz miejsce.|Loot that doesn't fit in storage waits on the boat. Unload it once you make room.|Bytte som ikke får plass på lageret, venter i båten. Du losser det når du har fått plass.|Grobis, kuris netelpa sandėlyje, laukia valtyje. Iškrausi jį, kai atsilaisvins vietos.
 Moje prośby|My requests|Oppdragene mine|Mano prašymai
-Tu czekam z kolejnym zadaniem. Za każde dostaniesz surowce. Dotknij mnie, żeby zwinąć albo rozwinąć zadanie.|I wait here with your next task. Each one pays in resources. Tap me to fold or unfold the task.|Her venter jeg med neste oppgave. Du får ressurser for hver av dem. Trykk på meg for å skjule eller vise oppgaven.|Čia laukiu su kita užduotimi. Už kiekvieną gausi išteklių. Paliesk mane, kad suskleistum arba išskleistum užduotį.
 Rozejrzyj się|Look around|Se deg rundt|Apsidairyk
 Przesuwaj wioskę jednym palcem. Dwoma palcami ją przybliżysz, obrócisz i przechylisz. Na komputerze użyj myszki i kółka.|Drag the village with one finger. Use two fingers to zoom, turn and tilt it. On a computer, use the mouse and wheel.|Flytt landsbyen med én finger. Med to fingre kan du zoome, snu og vippe den. På datamaskin bruker du mus og hjul.|Stumdyk kaimą vienu pirštu. Dviem pirštais jį priartinsi, pasuksi ir pakreipsi. Kompiuteryje naudok pelę ir ratuką.
 Ekwipunek|Gear|Utstyr|Ekipuotė
@@ -2066,8 +2060,6 @@ Dodaj znajomego po nazwie. Możecie na siebie napadać, wymieniać się rzeczami
 Za swoje wyczyny zbierasz gwiazdki i nagrody. Czerwona kropka znaczy, że coś na ciebie czeka.|Your deeds earn you stars and rewards. A red dot means something is waiting for you.|Du samler stjerner og belønninger for bragdene dine. En rød prikk betyr at noe venter på deg.|Už savo žygdarbius renki žvaigždutes ir apdovanojimus. Raudonas taškas reiškia, kad kažkas tavęs laukia.
 Za wygrane najazdy dostajesz trofea. Dotknij pucharu, żeby zobaczyć, kto rządzi na fiordzie.|Winning raids gives you trophies. Tap the cup to see who rules the fjord.|Du får trofeer for vunne plyndringer. Trykk på pokalen for å se hvem som styrer fjorden.|Už laimėtus antpuolius gauni trofėjų. Paliesk taurę ir pamatysi, kas valdo fiordą.
 Tu zmienisz język, grafikę, dźwięk i powiadomienia. Tu też możesz włączyć samouczek jeszcze raz.|Here you change language, graphics, sound and notifications. You can also start the tutorial again here.|Her endrer du språk, grafikk, lyd og varsler. Her kan du også starte veiledningen på nytt.|Čia pakeisi kalbą, grafiką, garsą ir pranešimus. Čia taip pat gali vėl įjungti mokymą.
-To już wszystko!|That's everything!|Det var alt!|Tai viskas!
-Fiord jest twój. Rozbuduj tartak, wyślij bohatera na wyprawę i daj jarlom popalić.|The fjord is yours. Upgrade the sawmill, send your hero on a quest and give the jarls a hard time.|Fjorden er din. Bygg ut sagbruket, send helten på ferd og gjør livet surt for jarlene.|Fiordas tavo. Patobulink lentpjūvę, išsiųsk herojų į žygį ir užduok jarlams garo.
 Samouczek|Tutorial|Veiledning|Mokymas
 Przerwij samouczek|Stop the tutorial|Avbryt veiledningen|Nutraukti mokymą
 Przerwać samouczek?|Stop the tutorial?|Avbryte veiledningen?|Nutraukti mokymą?
@@ -2078,9 +2070,26 @@ Zostaję|I'll stay|Jeg blir|Lieku
 Wstecz|Back|Tilbake|Atgal
 Od początku|From the start|Fra begynnelsen|Nuo pradžių
 Włączony|On|På|Įjungtas
-Babcia Helga pokaże ci grę krok po kroku. Nowe funkcje pokaże sama, gdy samouczek jest włączony.|Granny Helga shows you the game step by step. She'll show new features by herself while the tutorial is on.|Bestemor Helga viser deg spillet steg for steg. Nye funksjoner viser hun av seg selv når veiledningen er på.|Močiutė Helga parodys žaidimą žingsnis po žingsnio. Naujas funkcijas ji parodys pati, kai mokymas įjungtas.
 Wymiany i wspólne najazdy|Trades and shared raids|Bytter og felles plyndringer|Mainai ir bendri antpuoliai
 Przy znajomym znajdziesz najazd na jego osadę i wyścig, kto szybciej złupi jarla. W zakładce Wymiany dasz mu przedmioty i surowce.|Next to a friend you can raid their village or race to see who plunders a jarl faster. In the Trades tab you can give them items and resources.|Ved en venn kan du angripe landsbyen deres eller kappes om hvem som plyndrer en jarl raskest. I fanen Bytter kan du gi dem gjenstander og ressurser.|Prie draugo gali užpulti jo kaimą arba varžytis, kas greičiau apiplėš jarlą. Skirtuke Mainai duosi jam daiktų ir išteklių.
 Zorza|Aurora|Nordlys|Pašvaistė
 Czasem nad fiordem pojawia się zorza. Załoga bije wtedy jarlów mocniej, więc warto wtedy płynąć na najazd.|Sometimes an aurora appears over the fjord. Your crew then hits jarls harder, so it's a good time to raid.|Noen ganger kommer det nordlys over fjorden. Da slår mannskapet hardere mot jarlene, så det er en god tid for plyndring.|Kartais virš fiordo pasirodo pašvaistė. Tada įgula jarlus muša stipriau, todėl verta plaukti į antpuolį.
+Jestem Helga. Pokażę ci najpierw kilka najważniejszych rzeczy. Zajmie to minutę.|I'm Helga. First I'll show you a few of the most important things. It takes a minute.|Jeg er Helga. Først viser jeg deg noen av de viktigste tingene. Det tar et minutt.|Aš Helga. Pirmiausia parodysiu kelis svarbiausius dalykus. Tai užtruks minutę.
+Tu czekam z zadaniami i płacę surowcami. Na początek wystarczy! Resztę pokażę po trochu, gdy gdzieś zajrzysz.|I wait here with tasks and pay in resources. That's enough to start with! I'll show you the rest bit by bit as you look around.|Her venter jeg med oppgaver og betaler i ressurser. Det holder til å begynne med! Resten viser jeg litt etter litt når du ser deg rundt.|Čia laukiu su užduotimis ir moku ištekliais. Pradžiai užteks! Visa kita parodysiu po truputį, kai kur nors užsuksi.
+Pierwsze kroki|First steps|De første stegene|Pirmieji žingsniai
+Nagrody|Rewards|Belønninger|Prizai
+Dobrze wiedzieć|Good to know|Greit å vite|Verta žinoti
+Bohater się nudzi. Wyślemy go na wyprawę?|Your hero is bored. Shall we send him on a quest?|Helten kjeder seg. Skal vi sende ham på ferd?|Herojus nuobodžiauja. Išsiųsime jį į žygį?
+Chcesz zobaczyć, kto popłynie z tobą na najazd?|Want to see who will sail with you on a raid?|Vil du se hvem som blir med deg på plyndring?|Nori pamatyti, kas plauks su tavimi į antpuolį?
+Jarlowie sami się nie złupią. Pokazać ci, jak to się robi?|Jarls won't plunder themselves. Shall I show you how it's done?|Jarlene plyndrer ikke seg selv. Skal jeg vise deg hvordan det gjøres?|Jarlai patys savęs neapiplėš. Parodyti, kaip tai daroma?
+Masz chwilę? Pokażę ci, jak wzmocnić bohatera.|Got a moment? I'll show you how to make your hero stronger.|Har du et øyeblikk? Jeg viser deg hvordan du gjør helten sterkere.|Turi minutėlę? Parodysiu, kaip sustiprinti herojų.
+Wiesz, że przedmioty można ulepszać?|Did you know that items can be upgraded?|Visste du at gjenstander kan oppgraderes?|Ar žinai, kad daiktus galima tobulinti?
+Floki siedzi w karczmie i szuka kogoś do gry w kości.|Floki is sitting in the tavern, looking for someone to play dice with.|Floki sitter på vertshuset og leter etter noen å spille terning med.|Flokis sėdi smuklėje ir ieško, su kuo pažaisti kauliukais.
+Konie w stajni aż rwą się do wyścigu. Zajrzysz?|The horses in the stable are itching to race. Want to take a look?|Hestene i stallen er ivrige etter å løpe. Vil du ta en titt?|Žirgai arklidėje nekantrauja lenktyniauti. Užsuksi?
+Brakuje ci żelaza albo drewna? Pokażę ci targ.|Short of iron or wood? I'll show you the market.|Mangler du jern eller tre? Jeg viser deg torget.|Trūksta geležies ar medienos? Parodysiu tau turgų.
+Ktoś w końcu nas napadnie. Przygotujemy osadę?|Someone will raid us sooner or later. Shall we get the village ready?|Noen angriper oss før eller siden. Skal vi gjøre landsbyen klar?|Kas nors anksčiau ar vėliau mus užpuls. Paruošime kaimą?
+We dwóch łupi się raźniej. Pokazać ci znajomych?|Plundering is more fun with company. Shall I show you the friends list?|Det er morsommere å plyndre sammen. Skal jeg vise deg vennelisten?|Plėšti smagiau kartu. Parodyti tau draugų sąrašą?
+Chcesz zobaczyć, gdzie czekają nagrody?|Want to see where your rewards are waiting?|Vil du se hvor belønningene venter?|Nori pamatyti, kur laukia apdovanojimai?
+Mam jeszcze parę drobnych rad. Posłuchasz?|I have a few more small tips. Will you listen?|Jeg har noen små råd til. Vil du høre?|Turiu dar kelis mažus patarimus. Paklausysi?
+Babcia Helga pokazuje grę po trochu, gdy pierwszy raz gdzieś zajrzysz.|Granny Helga shows you the game bit by bit, the first time you look somewhere.|Bestemor Helga viser deg spillet litt etter litt, første gang du ser innom et sted.|Močiutė Helga rodo žaidimą po truputį, kai kur nors užsuki pirmą kartą.
 `.trim().split('\n').map(l=>l.split('|'));
