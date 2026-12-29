@@ -19,7 +19,7 @@ window.SAM0=E=>{const R=[
 ['Najazdy','Jarlowie sami się nie złupią. Pokazać ci, jak to się robi?',[
  ['jar','Jarlowie','Jarlowie stoją w kolejce do lania. Za pierwszą wygraną z każdym dostajesz trofea, łup i przedmiot.','#v-najazd .foe.nx','atk'],
  ['bit','Jak wygląda bitwa','Przeciągasz karty na plażę, a załoga rusza sama. Miód na kolejne karty dostajesz za zburzone budynki. Zaklęcia zranią chatę dopiero, gdy padnie brama.','#v-najazd .foe.nx [data-f]','atk'],
- ['los','Losowy gracz','Tu napadniesz na osadę prawdziwego gracza i zabierzesz część jego surowców. Im silniejszy rywal, tym więcej trofeów. Nowe napady dostajesz rano i w południe.','#los','atk']]],
+ ['los','Losowy gracz','Tu napadniesz na osadę prawdziwego gracza i zabierzesz część jego surowców. Im silniejszy rywal, tym więcej trofeów. Nowe napady dostajesz rano i w południe. Przeciwnika możesz kilka razy zmienić.','#los','atk']]],
 ['Bohater','Masz chwilę? Pokażę ci, jak wzmocnić bohatera.',[
  ['ekw','Ekwipunek','Masz sześć miejsc na przedmioty. Dotknij miejsca, żeby zobaczyć, co nosisz i na co możesz to wymienić.','#v-hero .hw','hero'],
  ['ple','Plecak','Tu trafiają znaleziska. Dotknij przedmiotu, żeby porównać go z noszonym, założyć albo przetopić na surowce.','#bag','hero'],
@@ -40,7 +40,7 @@ window.SAM0=E=>{const R=[
  ['kob','Karty w obronie','Wybrane karty pilnują osady i same biją napastników, ale nie płyną wtedy na najazdy. Miejsca odblokowuje chata jarla.','#v-najazd .card:has(.kr4)','def']]],
 ['Znajomi','We dwóch łupi się raźniej. Pokazać ci znajomych?',[
  ['zna','Znajomi','Dodaj znajomego po nazwie. Możecie na siebie napadać, wymieniać się rzeczami i ścigać.','#v-znajomi input','znajomi'],
- ['wym','Wymiany i wspólne najazdy','Przy znajomym znajdziesz najazd na jego osadę i wyścig, kto szybciej złupi jarla. W zakładce Wymiany dasz mu przedmioty i surowce.','#v-znajomi .seg','znajomi']]],
+ ['wym','Wymiany i wspólne najazdy','Przy znajomym znajdziesz najazd na jego osadę i wyścig, kto szybciej złupi jarla. W zakładce Wymiany dasz mu przedmioty i surowce, a w jego profilu odwiedzisz osadę.','#v-znajomi .seg','znajomi']]],
 ['Nagrody','Chcesz zobaczyć, gdzie czekają nagrody?',[
  ['osi','Osiągnięcia','Za swoje wyczyny zbierasz gwiazdki i nagrody. Czerwona kropka znaczy, że coś na ciebie czeka.','#s-ach','osada'],
  ['ran','Trofea i ranking','Za wygrane najazdy dostajesz trofea. Dotknij pucharu, żeby zobaczyć, kto rządzi na fiordzie.','#trb','osada'],
