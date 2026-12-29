@@ -10,13 +10,14 @@ const WR={owca:{k:'owce',hp:22,d:8,v:3.52,r:.42,w:1,a:'goni'},zboj:{k:'guard',hp
  baran:{k:'owce',n:'Baran Wódz',hp:330,d:11,v:1.87,r:.8,w:6,a:'szef',boss:1,sk:2.05,ru:['szarza','stado','szarza','kolo']},niedzwiedz:{k:'niedzwiedz',n:'Niedźwiedź Księgowy',hp:560,d:14,v:1.87,r:.85,w:10,a:'szef',boss:1,ru:['szarza','kolo','strefy']},troll:{k:'troll',n:'Troll na Diecie',hp:740,d:15,v:1.65,r:1,w:15,a:'szef',boss:1,ru:['szarza','strefy','kolo','stado']}};
 /* trzy długości wyprawy: ile polan i ile jest ognisk po drodze */
 const TR=[{n:5,ob:0},{n:7,ob:1},{n:9,ob:1}];
-/* POZIOM WYPRAWY (o.p, od 1): rośnie po wygranej, spada po przegranej. Od niego zależy siła wrogów, ich liczba, rodzaje i szef */
-const KTO=[['owca',1],['zboj',1],['kruk',1],['lucznik',3],['wilk',4],['losos',6],['szaman',8]],poz=(p,R)=>({s:.9*(1+.055*(p-1)),kto:KTO.filter(k=>k[1]<=p).map(k=>k[0]),b0:Math.min(10,4.4+.42*(p-1)),b1:Math.min(1.9,1.1+.08*(p-1)),szef:p<3?'baran':p<6?(R()<.4?'baran':'niedzwiedz'):['baran','niedzwiedz','troll'][R()*3|0]});
+/* POZIOM WYPRAWY (o.p, od 1): rośnie po wygranej, spada po przegranej. Tylko od niego zależy siła wrogów, ich liczba, rodzaje i szef.
+   Poziom i ekwipunek bohatera wrogów nie wzmacniają, więc jego rozwój naprawdę przesuwa gracza dalej (pomiar: analiza/dni.js) */
+const KTO=[['owca',1],['zboj',1],['kruk',1],['lucznik',4],['wilk',7],['losos',11],['szaman',15]],poz=(p,R)=>({/* na początku trudność rośnie szybciej, potem wolniej, bo wolniej rośnie też bohater */s:.95+PK*(p-1)**.75,kto:KTO.filter(k=>k[1]<=p).map(k=>k[0]),b0:4.4+5.6*(1-Math.exp((1-p)/12)),b1:Math.min(1.9,1.1+.05*(p-1)),szef:p<6?'baran':p<12?(R()<.35?'baran':'niedzwiedz'):['baran','niedzwiedz','troll'][R()*3|0]}),PK=.105;
 /* kierunki wyjść: 0 góra, 1 prawo, 2 dół, 3 lewo */
 const KI=[[0,-1],[1,0],[0,1],[-1,0]],SILA=12.5,TEMPO=.4,WBIEGU=1.75,ZAS=8,GAP=.85;
 class Gra{
  /* o: d długość, p poziom wyprawy, lv poziom bohatera, m {dm,hm,sp} premie bohatera, lup {w,z,s} surowce na całą wyprawę, item, poz: polany szerokie (ekran poziomo), rnd */
- constructor(o){this.o=o;this.R=o.rnd||Math.random;const T=this.T={...TR[o.d],...poz(Math.max(1,o.p||1),this.R)},q=1+.04*(o.lv-1);this.A=o.A||(o.poz?8.8:5.7);this.B=o.B||(o.poz?5.1:8);this.eh=q*T.s;this.ed=q*T.s*1.4;const mx=100*(o.m.hm||1);this.h={x:0,z:0,hp:mx,mx,dir:PI,mv:0,cd:.2,inv:0,at:0,r:.36,v:5.7,ut:0,uc:0};this.lup={w:0,z:0,s:0};this.item=0;this.xp=0;this.zab=0;this.t=0;this.noc=0;this.poch=1;this.mrok=0;this.over=null;this.ev=[];this.P=[];this.E=[];this.Z=[];
+ constructor(o){this.o=o;this.R=o.rnd||Math.random;const T=this.T={...TR[o.d],...poz(Math.max(1,o.p||1),this.R)};this.A=o.A||(o.poz?8.8:5.7);this.B=o.B||(o.poz?5.1:8);this.eh=T.s;this.ed=T.s*1.4;const mx=100*(o.m.hm||1);this.h={x:0,z:0,hp:mx,mx,dir:PI,mv:0,cd:.2,inv:0,at:0,r:.36,v:5.7,ut:0,uc:0};this.lup={w:0,z:0,s:0};this.item=0;this.xp=0;this.zab=0;this.t=0;this.noc=0;this.poch=1;this.mrok=0;this.over=null;this.ev=[];this.P=[];this.E=[];this.Z=[];
   this.mapa();/* ile czego jest razem, żeby zebranie wszystkiego dało dokładnie zapowiedziany łup */let d=0,z=0,s=0,w=0;for(const p of this.M){d+=p.nd;z+=p.nz;s+=p.ns;w+=p.bud}this.wd=o.lup.w/d;this.zd=o.lup.z/z;this.sd=o.lup.s/(s*2+4);this.wx=w+WR[T.szef].w;/* ognisko: ósma część drewna wyprawy */this.kosz=Math.max(1,Math.round(o.lup.w*.12));this.wejdz(this.M[0],-1)}
  /* ---- mapa ---- */
  sas(p,k){return this.M.find(q=>q.x===p.x+KI[k][0]&&q.y===p.y+KI[k][1])}
