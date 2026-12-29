@@ -1991,4 +1991,13 @@ Wyłączone|Off|Av|Išjungta
 Muzyka w tle|Background music|Bakgrunnsmusikk|Foninė muzika
 Włączona|On|På|Įjungta
 Wyłączona|Off|Av|Išjungta
+Wersja testowa. Kupuj od innych i wystawiaj swoje rzeczy|Test version. Buy from others and sell your own things|Testversjon. Kjøp fra andre og selg dine egne ting|Bandomoji versija. Pirk iš kitų ir parduok savo daiktus
+wersja testowa|test version|testversjon|bandomoji versija
+Nowości w osadzie|News in the village|Nytt i landsbyen|Naujienos gyvenvietėje
+Nowe dźwięki i muzyka|New sounds and music|Nye lyder og musikk|Nauji garsai ir muzika
+Prawdziwe instrumenty, odgłosy osady i głosy kart. Głośność zmienisz w ustawieniach.|Real instruments, village sounds and card voices. Change the volume in settings.|Ekte instrumenter, landsbylyder og kortstemmer. Volumet endrer du i innstillingene.|Tikri instrumentai, gyvenvietės garsai ir kortų balsai. Garsumą keisi nustatymuose.
+Sprzedawaj i kupuj na Placu targowym. To wersja testowa.|Buy and sell at the Market square. This is a test version.|Kjøp og selg på torget. Dette er en testversjon.|Pirk ir parduok turgaus aikštėje. Tai bandomoji versija.
+Oglądanie napadów|Watch raids|Se angrep|Antpuolių peržiūra
+W zakładce Obrona zobaczysz, jak ktoś napadł na twoją osadę. To wersja testowa.|In the Defence tab you can see how someone raided your village. This is a test version.|I fanen Forsvar ser du hvordan noen angrep landsbyen din. Dette er en testversjon.|Skirtuke Gynyba pamatysi, kaip kas nors puolė tavo gyvenvietę. Tai bandomoji versija.
+Wersji testowych nie sprawdziliśmy jeszcze z wieloma graczami. Coś nie działa? Napisz: Ustawienia, Zgłoszenia.|We have not tested these with many players yet. Something broken? Write to us: Settings, Reports.|Testversjonene er ikke prøvd med mange spillere ennå. Virker noe ikke? Skriv: Innstillinger, Meldinger.|Bandomųjų versijų dar neišbandėme su daug žaidėjų. Kažkas neveikia? Rašyk: Nustatymai, Pranešimai.
 `.trim().split('\n').map(l=>l.split('|'));
