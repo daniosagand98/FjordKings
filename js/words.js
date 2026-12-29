@@ -2101,4 +2101,48 @@ Silniejszy od ciebie|Stronger than you|Sterkere enn deg|Stipresnis už tave
 Słabszy od ciebie|Weaker than you|Svakere enn deg|Silpnesnis už tave
 Równy przeciwnik|An even match|Jevnbyrdig motstander|Lygus varžovas
 Trofea za wygraną:|Trophies for a win:|Trofeer for seier:|Trofėjai už pergalę:
+Drugi topór|Second axe|Ekstra øks|Antras kirvis
+Rzucasz jeden topór więcej, każdy trochę słabszy.|You throw one more axe, each a little weaker.|Du kaster én øks til, hver litt svakere.|Meti vienu kirviu daugiau, kiekvienas truputį silpnesnis.
+Topory na boki|Side axes|Økser til sidene|Kirviai į šonus
+Dwa dodatkowe topory lecą ukosem.|Two extra axes fly at an angle.|To ekstra økser flyr på skrå.|Du papildomi kirviai skrieja įstrižai.
+Rykoszet|Ricochet|Rikosjett|Rikošetas
+Topór odbija się do następnego wroga.|The axe bounces to the next enemy.|Øksa spretter til neste fiende.|Kirvis atšoka į kitą priešą.
+Szybka ręka|Quick hand|Rask hånd|Greita ranka
+Rzucasz szybciej.|You throw faster.|Du kaster raskere.|Meti greičiau.
+Ostrzejszy topór|Sharper axe|Skarpere øks|Aštresnis kirvis
+Mocniejsze ciosy.|Stronger hits.|Hardere slag.|Stipresni smūgiai.
+Więcej życia, od razu trochę leczy.|More health, and heals a bit right away.|Mer liv, og leger litt med en gang.|Daugiau gyvybės, iškart truputį gydo.
+Rosół od Helgi|Helga's broth|Helgas buljong|Helgos sultinys
+Leczy połowę życia.|Heals half your health.|Leger halvparten av livet.|Atstato pusę gyvybės.
+Płonące ostrze|Burning blade|Brennende egg|Liepsnojanti geležtė
+Trafiony wróg płonie.|A hit enemy burns.|En truffet fiende brenner.|Pataikytas priešas dega.
+Zimny trzonek|Cold handle|Kaldt skaft|Šaltas kotas
+Trafiony wróg chodzi wolniej.|A hit enemy walks slower.|En truffet fiende går saktere.|Pataikytas priešas juda lėčiau.
+Lekkie buty|Light boots|Lette støvler|Lengvi batai
+Biegasz szybciej.|You run faster.|Du løper raskere.|Bėgi greičiau.
+Latająca tarcza|Flying shield|Flyvende skjold|Skraidantis skydas
+Krąży wokół ciebie i uderza wrogów.|It circles around you and hits enemies.|Den svever rundt deg og treffer fiender.|Sukasi aplink tave ir smogia priešams.
+Szczęśliwa ręka|Lucky hand|Heldig hånd|Laiminga ranka
+Czasem cios jest dwa razy mocniejszy.|Sometimes a hit is twice as strong.|Noen ganger er slaget dobbelt så hardt.|Kartais smūgis dvigubai stipresnis.
+Wybierz dar|Choose a gift|Velg en gave|Pasirink dovaną
+Wracasz do domu?|Going home?|Vil du dra hjem?|Grįžti namo?
+Zabierzesz wszystko, co już masz. Gdy padniesz w walce, stracisz połowę.|You keep everything you have so far. If you fall in battle, you lose half.|Du beholder alt du har nå. Faller du i kamp, mister du halvparten.|Pasiimsi viską, ką jau turi. Jei krisi kovoje, prarasi pusę.
+Wracam|Go home|Dra hjem|Grįžtu
+Gram dalej|Keep playing|Spill videre|Žaidžiu toliau
+Przerwij wyprawę|Stop the quest|Avbryt ferden|Nutraukti žygį
+Zwycięstwo! Otwórz skrzynię i wyjdź bramą.|Victory! Open the chest and leave through the gate.|Seier! Åpne kisten og gå ut gjennom porten.|Pergalė! Atidaryk skrynią ir išeik pro vartus.
+Przeciągnij palcem, żeby iść. Zatrzymaj się, a bohater sam zaatakuje.|Drag your finger to walk. Stop, and the hero attacks on his own.|Dra fingeren for å gå. Stopp, så angriper helten selv.|Brauk pirštu, kad eitum. Sustok, ir herojus pats puls.
+Przedmiot!|An item!|En gjenstand!|Daiktas!
+Pokonany|Defeated|Beseiret|Nugalėtas
+Powrót do domu|Back home|Hjem igjen|Grįžimas namo
+Załoga przyniosła cię do domu. Połowa łupu została w lesie.|The crew carried you home. Half the loot stayed in the forest.|Mannskapet bar deg hjem. Halve byttet ble igjen i skogen.|Įgula parnešė tave namo. Pusė grobio liko miške.
+Wracasz z tym, co udało się zebrać.|You return with what you managed to gather.|Du kommer hjem med det du fikk samlet.|Grįžti su tuo, ką pavyko surinkti.
+Wyprawa została przerwana, ale łup czeka.|The quest was cut short, but the loot is waiting.|Ferden ble avbrutt, men byttet venter.|Žygis buvo nutrauktas, bet grobis laukia.
+W grze zbierzesz do:|In the game you can gather up to:|I spillet kan du samle opptil:|Žaidime surinksi iki:
+Zagraj sam i zbieraj łup albo wyślij bohatera, a wróci bez ciebie.|Play yourself and gather loot, or send the hero and he'll manage without you.|Spill selv og samle bytte, eller send helten, så klarer han seg uten deg.|Žaisk pats ir rink grobį arba išsiųsk herojų, jis susitvarkys be tavęs.
+Poziom łatwy|Easy level|Lett nivå|Lengvas lygis
+Poziom średni|Medium level|Middels nivå|Vidutinis lygis
+Poziom trudny|Hard level|Vanskelig nivå|Sunkus lygis
+Zagraj w wyprawę|Play a quest|Spill en ferd|Žaisk žygį
+Możesz też pójść sam. Idziesz palcem, a gdy staniesz, bohater rzuca toporem. Rąb drzewa, zbieraj żelazo i otwieraj skrzynie. Im trudniejszy poziom, tym większy łup.|You can also go yourself. Walk with your finger, and when you stop, the hero throws his axe. Chop trees, gather iron and open chests. The harder the level, the bigger the loot.|Du kan også gå selv. Gå med fingeren, og når du stopper, kaster helten øksa. Hogg trær, samle jern og åpne kister. Jo vanskeligere nivå, desto større bytte.|Gali eiti ir pats. Eik pirštu, o kai sustoji, herojus meta kirvį. Kirsk medžius, rink geležį ir atidaryk skrynias. Kuo sunkesnis lygis, tuo didesnis grobis.
 `.trim().split('\n').map(l=>l.split('|'));

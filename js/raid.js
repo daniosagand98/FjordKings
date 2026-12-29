@@ -255,5 +255,5 @@ const SCG=new T.PlaneGeometry(1,1).rotateX(-PI/2),BO=new T.Object3D(),AUC=new T.
 /* plansza powstaje już przy oknie przed bitwą, żeby start był szybki */
 const prep=(W3,map)=>{const o=BD;BD=BDS['raid'+map];build(W3);BD=o};
 /* przybory do figurek dla toru wyścigowego (js/tor.js) */const F={X,DK,cap,lathe,bl,lk,cy,sph,con,tor,dome,mini,O,W,armG,weld,TM,TW,Kit};
-return{__g:()=>geos(),F,start,pic,H,setHero,/* figurka innego gracza: ten sam bohater w jego kolorach */look:h=>({...O.hero,...lookH(h)}),prep,tier}
+return{__g:()=>geos(),DEF,F,start,pic,H,setHero,/* figurka innego gracza: ten sam bohater w jego kolorach */look:h=>({...O.hero,...lookH(h)}),prep,tier}
 })();
