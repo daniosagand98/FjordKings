@@ -2114,9 +2114,6 @@ Wracasz z tym, co udało się zebrać.|You return with what you managed to gathe
 Wyprawa została przerwana, ale łup czeka.|The quest was cut short, but the loot is waiting.|Ferden ble avbrutt, men byttet venter.|Žygis buvo nutrauktas, bet grobis laukia.
 W grze zbierzesz do:|In the game you can gather up to:|I spillet kan du samle opptil:|Žaidime surinksi iki:
 Zagraj sam i zbieraj łup albo wyślij bohatera, a wróci bez ciebie.|Play yourself and gather loot, or send the hero and he'll manage without you.|Spill selv og samle bytte, eller send helten, så klarer han seg uten deg.|Žaisk pats ir rink grobį arba išsiųsk herojų, jis susitvarkys be tavęs.
-Poziom łatwy|Easy level|Lett nivå|Lengvas lygis
-Poziom średni|Medium level|Middels nivå|Vidutinis lygis
-Poziom trudny|Hard level|Vanskelig nivå|Sunkus lygis
 Zagraj w wyprawę|Play a quest|Spill en ferd|Žaisk žygį
 Możesz też pójść sam w dziki las. Szukaj drogi do szefa, zbieraj drewno, rudę i skrzynie. Gdy zapadnie noc, pilnuj pochodni i rozpalaj ogniska.|You can also go into the wild forest yourself. Find the way to the boss, gather wood, ore and chests. When night falls, watch your torch and light campfires.|Du kan også gå inn i villskogen selv. Finn veien til sjefen, samle ved, malm og kister. Når natten kommer, pass på fakkelen og tenn bål.|Gali ir pats eiti į laukinį mišką. Rask kelią pas vadą, rink medieną, rūdą ir skrynias. Kai sutemsta, saugok deglą ir kurk laužus.
 Rozpal ognisko|Light a campfire|Tenn bål|Užkurti laužą
@@ -2132,4 +2129,10 @@ Robi się ciemno. Drewno podsyca pochodnię, a ognisko leczy.|It's getting dark.
 Pochodnia gaśnie! Zetnij drzewo albo rozpal ognisko.|Your torch is dying! Chop a tree or light a campfire.|Fakkelen slukner! Hogg et tre eller tenn bål.|Deglas gęsta! Nukirsk medį arba užkurk laužą.
 Coś cię gryzie w ciemności! Potrzebujesz ognia.|Something is biting you in the dark! You need fire.|Noe biter deg i mørket! Du trenger ild.|Kažkas tau kanda tamsoje! Tau reikia ugnies.
 Zwycięstwo! Otwórz skrzynię, a potem stań w kręgu runicznym.|Victory! Open the chest, then stand in the rune circle.|Seier! Åpne kisten, og stå så i runesirkelen.|Pergalė! Atidaryk skrynią, tada stok į runų ratą.
+polan: #|glades: #|lysninger: #|laukymių: #
+Poziom wyprawy|Quest level|Ferdnivå|Žygio lygis
+Poziom wyprawy #|Quest level #|Ferdnivå #|Žygio lygis #
+Rośnie z każdą wygraną, a po przegranej spada.|It goes up with every win and drops after a loss.|Det øker med hver seier og synker etter et tap.|Jis kyla su kiekviena pergale ir krenta po pralaimėjimo.
+Poziom wyprawy rośnie:|Quest level goes up:|Ferdnivået øker:|Žygio lygis kyla:
+Poziom wyprawy spada:|Quest level goes down:|Ferdnivået synker:|Žygio lygis krenta:
 `.trim().split('\n').map(l=>l.split('|'));
