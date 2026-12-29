@@ -1949,4 +1949,46 @@ Gramy tylko online|Online only|Bare på nett|Tik prisijungus
 Bez internetu możesz oglądać osadę. Dzięki temu trudniej oszukiwać.|Without internet you can look at your village. This makes cheating harder.|Uten internett kan du se på landsbyen. Da blir det vanskeligere å jukse.|Be interneto gali apžiūrėti gyvenvietę. Taip sunkiau sukčiauti.
 Karty bronią osady|Cards defend your village|Kort forsvarer landsbyen|Kortos gina gyvenvietę
 Od 4. poziomu chaty wybrane karty same biją napastników.|From hall level 4, chosen cards fight attackers on their own.|Fra hallnivå 4 slåss utvalgte kort mot angripere selv.|Nuo 4 menės lygio pasirinktos kortos pačios muša užpuolikus.
+Na rynku handlują gracze od 5. poziomu, z kontem starszym niż trzy dni.|The market is for players from level 5 with an account older than three days.|Markedet er for spillere fra nivå 5 med en konto eldre enn tre dager.|Turguje prekiauja žaidėjai nuo 5 lygio, kurių paskyra senesnė nei trys dienos.
+Z tym graczem już dziś handlowałeś. Wróć jutro.|You already traded with this player today. Come back tomorrow.|Du har alt handlet med denne spilleren i dag. Kom tilbake i morgen.|Su šiuo žaidėju šiandien jau prekiavai. Grįžk rytoj.
+Rynek graczy|Player market|Spillermarkedet|Žaidėjų turgus
+Kupuj od innych i wystawiaj swoje rzeczy|Buy from others and sell your own things|Kjøp fra andre og selg dine egne ting|Pirk iš kitų ir parduok savo daiktus
+Oferty|Offers|Tilbud|Pasiūlymai
+Moje: # z #|Mine: # of #|Mine: # av #|Mano: # iš #
+Wszystko|All|Alt|Viskas
+Surowce|Resources|Ressurser|Ištekliai
+Czeka na kupca|Waiting for a buyer|Venter på en kjøper|Laukia pirkėjo
+Nic teraz nie sprzedajesz.|You are not selling anything now.|Du selger ingenting nå.|Dabar nieko neparduodi.
+Pusto na straganach. Zajrzyj później.|The stalls are empty. Look in later.|Bodene er tomme. Titt innom senere.|Prekystaliai tušti. Užsuk vėliau.
+Wystaw coś|Sell something|Selg noe|Parduok ką nors
+Twoja oferta|Your offer|Ditt tilbud|Tavo pasiūlymas
+Oferta|Offer|Tilbud|Pasiūlymas
+Cena:|Price:|Pris:|Kaina:
+Cena|Price|Pris|Kaina
+Masz za mało surowców.|You do not have enough resources.|Du har for få ressurser.|Tau trūksta išteklių.
+Zdejmij z rynku|Take it back|Ta det tilbake|Atsiimti
+Kup|Buy|Kjøp|Pirkti
+Rzecz wróciła do ciebie.|You have it back.|Du har fått den tilbake.|Daiktas grįžo tau.
+Co sprzedajesz?|What are you selling?|Hva selger du?|Ką parduodi?
+Wybierz jedną rzecz.|Choose one thing.|Velg én ting.|Pasirink vieną daiktą.
+Jaka cena?|What price?|Hvilken pris?|Kokia kaina?
+Chcę dostać|I want|Jeg vil ha|Noriu gauti
+Cena musi być bliska wartości rzeczy, od # do #. Oferta czeka # dni, potem rzecz wraca do ciebie.|The price must be close to the value, from # to #. The offer waits # days, then you get the thing back.|Prisen må være nær verdien, fra # til #. Tilbudet venter i # dager, så får du tingen tilbake.|Kaina turi būti artima vertei, nuo # iki #. Pasiūlymas laukia # dienas, paskui daiktas grįžta tau.
+Wystaw|Sell|Selg|Parduoti
+Wystawione na rynku!|It is on the market!|Det er på markedet!|Jau turguje!
+Nagranie napadu|Raid recording|Opptak av angrepet|Antpuolio įrašas
+Obejrzyj|Watch|Se|Žiūrėti
+Ostatnie napady|Latest raids|Siste angrep|Paskutiniai antpuoliai
+Zobacz, którędy weszli. Nagrania znikają po 4 dniach.|See how they got in. Recordings vanish after 4 days.|Se hvordan de kom inn. Opptak forsvinner etter 4 dager.|Pažiūrėk, kur jie įsiveržė. Įrašai dingsta po 4 dienų.
+Nikt ostatnio nie napadał. Cisza aż dzwoni.|Nobody has raided lately. The silence is deafening.|Ingen har angrepet i det siste. Stillheten er øredøvende.|Pastaruoju metu niekas nepuolė. Tylu, net spengia.
+Tego nagrania już nie ma.|This recording is gone.|Dette opptaket er borte.|Šio įrašo nebėra.
+Od tego napadu zmieniły się zasady walki, więc nie da się go już odtworzyć.|Battle rules have changed since this raid, so it cannot be replayed.|Kampreglene har endret seg siden dette angrepet, så det kan ikke spilles av.|Nuo šio antpuolio pasikeitė kovos taisyklės, todėl jo nebegalima atkurti.
+Koniec nagrania|End of recording|Slutt på opptaket|Įrašo pabaiga
+Udane wymiany dziś: # z #|Trades done today: # of #|Bytter i dag: # av #|Mainai šiandien: # iš #
+Dźwięki w grze|Game sounds|Lyder i spillet|Žaidimo garsai
+Włączone|On|På|Įjungta
+Wyłączone|Off|Av|Išjungta
+Muzyka w tle|Background music|Bakgrunnsmusikk|Foninė muzika
+Włączona|On|På|Įjungta
+Wyłączona|Off|Av|Išjungta
 `.trim().split('\n').map(l=>l.split('|'));

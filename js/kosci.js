@@ -61,6 +61,6 @@ function roll(){if(rolling||E.S.kos.p)return;const p=start(sel.r,sel.t,sel.z);if
   w.animate([{transform:`translate(${-150*e}%,-90%) scale(1.25)`,easing:'ease-in'},{transform:`translate(${-70*e}%,28%) scale(1)`,offset:.2,easing:'ease-out'},{transform:`translate(${-24*e}%,-46%) scale(1.08)`,offset:.42,easing:'ease-in'},{transform:`translate(${14*e}%,16%)`,offset:.62,easing:'ease-out'},{transform:`translate(${10*e}%,-14%)`,offset:.76,easing:'ease-in'},{transform:'none',offset:.9},{transform:'none'}],{duration:D})});
  setTimeout(()=>{const o=settle();rolling=0;top_();if(!o||document.querySelector('#kos')!==box)return;
   kt.classList.add(cls(o.w));K.innerHTML=`<b data-nt>${o.a} + ${o.b} = ${o.a+o.b}</b><strong>${WN[o.w]}</strong><span class="cost">${ico('i-'+o.r)}<span data-nt>${o.w>0?'+':o.w<0?'−':''}${num(o.st)}</span></span>`;
-  say(o.w>0?'win':o.w<0?'lose':'draw');sfx(o.w>0?'dobrze':o.w<0?'zle':'klik');if(o.w>0)sfx('zbierz');if(o.bo&&Object.keys(o.bo.b).length)toast('Część wygranej czeka na łodzi');
+  say(o.w>0?'win':o.w<0?'lose':'draw');sfx(window.SND?.nowe?o.w>0?'koscW':o.w<0?'koscP':'koscR':o.w>0?'dobrze':o.w<0?'zle':'klik');if(o.w>0)sfx('zbierz');if(o.bo&&Object.keys(o.bo.b).length)toast('Część wygranej czeka na łodzi');
   $q('#khb').innerHTML=chips();document.querySelectorAll('#kf button,#kf input,#khb').forEach(b=>b.disabled=false);ref()},D+60)}
 return{ui,start,settle,check,wynik,die,max,get rolling(){return rolling}}};
