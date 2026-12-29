@@ -18,7 +18,7 @@ window.SAM0=E=>{const R=[
 ['Najazdy','Jarlowie sami się nie złupią. Pokazać ci, jak to się robi?',[
  ['jar','Jarlowie','Jarlowie stoją w kolejce do lania. Za pierwszą wygraną z każdym dostajesz trofea, łup i przedmiot.','#v-najazd .foe.nx','atk'],
  ['bit','Jak wygląda bitwa','Przeciągasz karty na plażę, a załoga rusza sama. Miód na kolejne karty dostajesz za zburzone budynki. Zaklęcia zranią chatę dopiero, gdy padnie brama.','#v-najazd .foe.nx [data-f]','atk'],
- ['los','Losowy gracz','Tu napadniesz na osadę prawdziwego gracza i zabierzesz część jego surowców. Pamiętaj, że inni mogą napaść na ciebie.','#los','atk']]],
+ ['los','Losowy gracz','Tu napadniesz na osadę prawdziwego gracza i zabierzesz część jego surowców. Im silniejszy rywal, tym więcej trofeów. Nowe napady dostajesz rano i w południe.','#los','atk']]],
 ['Bohater','Masz chwilę? Pokażę ci, jak wzmocnić bohatera.',[
  ['ekw','Ekwipunek','Masz sześć miejsc na przedmioty. Dotknij miejsca, żeby zobaczyć, co nosisz i na co możesz to wymienić.','#v-hero .hw','hero'],
  ['ple','Plecak','Tu trafiają znaleziska. Dotknij przedmiotu, żeby porównać go z noszonym, założyć albo przetopić na surowce.','#bag','hero'],

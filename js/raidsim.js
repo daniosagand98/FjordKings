@@ -20,16 +20,16 @@ const land=(x,z)=>[Math.max(-BEACH.x,Math.min(BEACH.x,x)),Math.max(BEACH.z0,Math
 const TOWER={
  luk:{n:'Łucznicza',c:2,d:'Szybkie strzały w jeden cel. Trafia też latających.',hp:1250,dmg:64,as:.85,r:5.900,air:1},
  kat:{n:'Katapulta z łososiami',c:3,d:'Rzadko, daleko i w całą grupę. Nie trafia latających.',hp:1350,dmg:125,as:2.700,r:7.400,spl:1.800},
- lod:{n:'Lodowa',c:3,d:'Co trafi, to na chwilę zamarza.',hp:1350,dmg:82,as:2.100,r:5.700,air:1,frz:1.600},
+ lod:{n:'Lodowa',c:3,d:'Co trafi, to na chwilę zamarza.',hp:1400,dmg:108,as:1.900,r:5.700,air:1,frz:1.600},
  mio:{n:'Miodowa',c:2,d:'Oblewa grupę miodem i mocno ją spowalnia. Obrażenia małe.',hp:1350,dmg:62,as:1.600,r:5.500,spl:1.900,slow:2.200},
- kru:{n:'Gniazdo kruków',c:4,d:'Trzy kruki naraz, każdy na inny cel. Bardzo daleki zasięg.',hp:1050,dmg:44,as:2,r:8.200,air:1,n3:3}};
+ kru:{n:'Gniazdo kruków',c:4,d:'Trzy kruki naraz, każdy na inny cel. Bardzo daleki zasięg.',hp:1150,dmg:54,as:2,r:8.200,air:1,n3:3}};
 const PERK={
  zasieg:{n:'Sokole oko',c:2,plus:'zasięg +30%',minus:'strzela o 20% wolniej'},
  ogien:{n:'Podpalenie',c:2,plus:'cel płonie przez 3 sekundy',minus:'trafienie słabsze o 15%'},
  odlamki:{n:'Odłamki',c:2,plus:'rani też wrogów obok celu',minus:'trafienie słabsze o 25%'},
  mur:{n:'Gruby mur',c:2,plus:'wytrzymałość +60%',minus:'zasięg mniejszy o 7%'},
- niebo:{n:'Pogromca ptactwa',c:1,plus:'trafia latających z siłą +60%',minus:'naziemnych rani o 15% słabiej'},
- zlodziej:{n:'Złodziej miodu',c:2,plus:'każdy pokonany wróg kradnie atakującemu miód',minus:'wytrzymałość −20%'}};
+ niebo:{n:'Pogromca ptactwa',c:1,plus:'trafia latających z siłą +80%',minus:'naziemnych rani o 5% słabiej'},
+ zlodziej:{n:'Złodziej miodu',c:2,plus:'każdy pokonany wróg kradnie atakującemu miód',minus:'wytrzymałość −10%'}};
 const SKILL={
  strzaly:{n:'Deszcz strzał',c:2,d:'Gdy w zasięgu jest czterech wrogów, spada na nich grad strzał.'},
  mroz:{n:'Zamrożenie',c:2,d:'Przy połowie wytrzymałości zamraża wszystkich w zasięgu na 3 sekundy.'},
@@ -39,7 +39,7 @@ const TRAP={los:{n:'Śliskie łososie',c:2,d:'Grupa przewraca się i leży 3 sek
 const cost=d=>(d.tw||[]).reduce((s,w)=>s+(w?TOWER[w.t].c+(w.p?PERK[w.p].c:0)+(w.s?SKILL[w.s].c:0):0),0)+(d.tr||[]).reduce((s,q)=>s+(q?TRAP[q.t].c:0),0);
 /* tyle spadają łososie i strzały; obrażenia wchodzą dopiero przy uderzeniu w ziemię */
 const FALL=.55;
-const K=1/17,SP=1/31,DH=1.9,DD=1.75,hyp=(a,b)=>Math.sqrt(a*a+b*b);
+const K=1/17,SP=1/31,DH=1.9,DD=1.58,hyp=(a,b)=>Math.sqrt(a*a+b*b);
 /* własny sinus i arcus tangens: przeglądarki różnią się na ostatnich miejscach, a serwer odtwarza walkę co do ułamka (js/walka.js) */
 const PI_=3.141592653589793,sin_=x=>{x-=Math.round(x/(2*PI_))*2*PI_;if(x>PI_/2)x=PI_-x;else if(x<-PI_/2)x=-PI_-x;const q=x*x;return x*(1-q/6*(1-q/20*(1-q/42*(1-q/72*(1-q/110*(1-q/156*(1-q/210)))))))},cos_=x=>sin_(x+PI_/2),
  at0=x=>{/* |x| <= 1 */const k=Math.abs(x)>.4142135623730951,y=k?(Math.abs(x)-1)/(Math.abs(x)+1):x,q=y*y;let s=0;for(let n=25;n>0;n-=2)s=1/n-q*s;const a=y*s;return k?(x<0?-1:1)*(PI_/4+a):a},
@@ -58,7 +58,7 @@ class Raid{
  constructor({cards,woj,att,def,rnd,map=0}){this.map=map;const MP=this.M=MAPS[map]||MAPS[0];this.R=rnd||Math.random;this.C=cards;this.W=woj;this.a=att;this.d=def;this.m=[att.m||HB.M0(),def.m||HB.M0()];this.pl=0;this.e=[];this.p=[];this.ev=[];this.t=180;this.id=0;this.honey=(att.honey||24)+Math.round(this.m[0].start);this.horn=0;this.left={};for(const k of att.deck)this.left[k]=2;this.cry=1;this.loot=0;this.over=null;this.boat=0;this.used=0;this.z=[];this.zo=[];
   const m=(def.mul||1)*MP.mul,b=(k,[x,z],hp,r,o)=>this.add({k,s:1,st:1,x,z,hp:hp*m*DH*(def.bhp||1),rad:r,...o});
   b('hala',HALL,3400,2.500,{r:6.200,dmg:62*m*DD,as:1.100,air:1,loot:.35});b('brama',GATE,1700,1.300,{loot:.05});MP.store.forEach((p,i)=>b('sklad',p,950,1.450,{i,loot:.2}));
-  (def.tw||[]).forEach((w,i)=>{if(!w)return;const T=TOWER[w.t],q=w.p,o={i,t:w.t,pk:q,sk:w.s,tower:1,r:T.r,dmg:T.dmg*m*DD,as:T.as,air:T.air,spl:T.spl||0,frz:T.frz,slw:T.slow,n3:T.n3,loot:.05,ga:1,aa:1};let hp=T.hp;if(q==='zasieg'){o.r*=1.300;o.as*=1.250}if(q==='ogien'){o.burn=1;o.dmg*=.85}if(q==='odlamki'){o.spl=Math.max(o.spl+.7,1.800);o.dmg*=.75}if(q==='mur'){hp*=1.600;o.r*=.93}if(q==='niebo'){o.air=1;o.aa=1.600;o.ga=.85}if(q==='zlodziej'){o.steal=1;hp*=.8}b('wieza',MP.slots[i],hp,1.150,o)});this.bud=this.e.filter(e=>WAGA[e.k]);
+  (def.tw||[]).forEach((w,i)=>{if(!w)return;const T=TOWER[w.t],q=w.p,o={i,t:w.t,pk:q,sk:w.s,tower:1,r:T.r,dmg:T.dmg*m*DD,as:T.as,air:T.air,spl:T.spl||0,frz:T.frz,slw:T.slow,n3:T.n3,loot:.05,ga:1,aa:1};let hp=T.hp;if(q==='zasieg'){o.r*=1.300;o.as*=1.250}if(q==='ogien'){o.burn=1;o.dmg*=.85}if(q==='odlamki'){o.spl=Math.max(o.spl+.7,1.800);o.dmg*=.75}if(q==='mur'){hp*=1.600;o.r*=.93}if(q==='niebo'){o.air=1;o.aa=1.800;o.ga=.95}if(q==='zlodziej'){o.steal=1;hp*=.9}b('wieza',MP.slots[i],hp,1.150,o)});this.bud=this.e.filter(e=>WAGA[e.k]);
   this.tr=(def.tr||[]).filter(Boolean).map(q=>({...q,x:MP.N[q.n][0],z:MP.N[q.n][1],on:1}));for(const q of this.tr)if(q.t==='chata')b('atrapa',[q.x+(q.x>0?1.300:-1.300),q.z-.5],1100,1.500,{loot:0,tq:q});
   for(let i=0;i<(def.guards||0);i++)this.unit(1,'woj',woj,(i%2?1:-1)*(1.500+(i>>1)*1.200),-6.700+(i%3)*.6,m*1.100);this.kr=(def.kr||[]).slice(0,KR.max).map((q,i)=>({...q,i,on:0}));this.krS(0)}
  /* KARTY W OBRONIE: def.kr = [{k: karta, m: siła}]. Pierwsza czeka przy bramie od początku, każda następna wybiega po kolejnym zburzonym budynku albo po KR.t sekundach.
@@ -89,7 +89,7 @@ class Raid{
   if(e.rozp){const[k,n]=e.rozp;for(let i=0;i<n;i++){const a=i/n*6.283;this.unit(e.s,k,HB.MAL[k],e.x+cos_(a)*.6,e.z+sin_(a)*.6,e.m,{to:e.to,off:1})}}
   if(e.s&&e.st&&by&&by.napiw){this.honey++;this.ev.push({k:'word',x:by.x,z:by.z,txt:'+miód'})}
   if(e.s){if(e.loot){this.loot+=e.loot;this.honey+=e.tower?2:3;this.ev.push({k:'honey',x:e.x,z:e.z,n:e.tower?2:3})}if(e.sk==='wybuch'){this.ev.push({k:'boom',x:e.x,z:e.z,r:2.800});for(const q of[...this.e])if(!q.s&&hyp(q.x-e.x,q.z-e.z)<2.800)this.hit(q,300*(this.d.mul||1))}}else if(by&&by.steal&&this.honey>0){this.honey=Math.max(0,this.honey-1);this.ev.push({k:'word',x:by.x,z:by.z,txt:'−miód'})}}
-  else if(e.tower&&!e.skd){if(e.sk==='mroz'&&e.hp<e.mx*.5){e.skd=1;this.ev.push({k:'frost',x:e.x,z:e.z,r:e.r});for(const q of this.e)if(!q.s&&hyp(q.x-e.x,q.z-e.z)<e.r)q.frzT=3}if(e.sk==='helga'&&e.hp<e.mx*.6){e.skd=1;const h=this.unit(1,'helga',this.C.helga,e.x,e.z+1.800,(this.d.mul||1)*1.050);this.ev.push({k:'say',x:h.x,z:h.z,txt:'Kto depcze mi grządki?!'})}}}
+  else if(e.tower&&!e.skd){if(e.sk==='mroz'&&e.hp<e.mx*.5){e.skd=1;this.ev.push({k:'frost',x:e.x,z:e.z,r:e.r});for(const q of this.e)if(!q.s&&hyp(q.x-e.x,q.z-e.z)<e.r)q.frzT=3}if(e.sk==='helga'&&e.hp<e.mx*.6){e.skd=1;const h=this.unit(1,'helga',this.C.helga,e.x,e.z+1.800,(this.d.mul||1)*.62);this.ev.push({k:'say',x:h.x,z:h.z,txt:'Kto depcze mi grządki?!'})}}}
  strike(u,t,x=t.x,z=t.z){if(u.miss&&this.R()<u.miss){this.ev.push({k:'word',x,z,txt:'pudło'});return}const A=this.m[u.s],kd=u.tower?(u.spl&&u.t!=='luk'&&u.t!=='kru'?'aoe':'arrow'):u.k==='hala'?'arrow':u.spl?'aoe':u.far?'arrow':'melee';
   const f=(e,q)=>{if(e.unik&&this.R()<e.unik){if(this.R()<.35)this.ev.push({k:'word',x:e.x,z:e.z,txt:'pudło'});return}const B=this.m[e.s],d=HB.hitCalc(u,e,q*(u.tower?(e.fly?u.aa:u.ga):u.bld?.82:u.k==='skald'&&e.st?1.250:1),kd,A,B);this.hit(e,d,u);if(u.dobij&&e.hp>0&&e.hp<e.mx*(e.k==='hala'?u.dobij*.3:u.dobij)){this.ev.push({k:'word',x:e.x,z:e.z,txt:'Ciach!'});this.hit(e,e.hp+1,u)}if(u.zar&&e.hp>0){e.burnT=3;e.burnD=u.dmg*u.zar*(e.st?1:B.aoe)}if(!u.st&&A.ls&&u.hp>0)u.hp=Math.min(u.mx,u.hp+d*A.ls);if(!u.st&&!u.far&&!e.st&&B.thorn)this.hit(u,d*B.thorn);if(e.st){/* zamrażający wojownik (Ciotka) zatrzymuje też wieże i chatę; po odmrożeniu budynek ma chwilę odporności */if(u.frz&&!u.s&&(e.tower||e.k==='hala')&&!(e.imm>0)){const q=u.frz*(u.frb||1)*A.ctrl;e.frzT=Math.max(e.frzT,q);e.imm=q+1.2}return}const k=A.ctrl*B.tough;if(u.frz&&!(e.imm>0)){e.frzT=Math.max(e.frzT,u.frz*k);e.imm=u.frz*k+(u.tower?0:1.400)}if(u.slw)e.slow=Math.max(e.slow,u.slw*k);if(u.burn){e.burnT=3;e.burnD=u.dmg*.22}};
   if(u.szar&&u.bieg>1.6){u.bieg=0;this.ev.push({k:'szarza',x:t.x,z:t.z});f(t,u.dmg*u.szar);return}u.bieg=0;
@@ -132,7 +132,7 @@ class Raid{
   if(!this.e.some(e=>e.k==='hala')){this.loot=1;this.over='win'}else if(this.t<=0)this.over='end';else if(this.used&&!this.e.some(e=>!e.s)&&!this.p.length&&!this.z.length&&!this.zo.length&&!this.a.deck.some(k=>this.can(k)&&!this.C[k].spell))this.over='end'}
 }
 /* losowa, ale zawsze ta sama obrona przeciwnika numer i */
-const foeDef=(i,name)=>{let s=(i===6?36:i)*7919+13;const r=()=>(s=s*16807%2147483647)/2147483647,pk=o=>Object.keys(o)[r()*Object.keys(o).length|0],n=Math.min(4,2+(i>0)+(i>2)),tw=[null,null,null,null],ord=[2,0,1,3];for(let j=0;j<n;j++)tw[ord[j]]={t:i<1?'luk':pk(TOWER),p:i>1&&r()<.2+i*.07?pk(PERK):null,s:i>2&&r()<.05+i*.065?pk(SKILL):null};const tr=[];if(i>1)tr.push({t:pk(TRAP),n:SPOTS[r()*8|0]});if(i>6)tr.push({t:'dol',n:['u1','u2'][r()*2|0]});return{tw,tr,mul:.74*1.125**i*(i>9?1.0133**(i-9):1)*(i>26?1+.02*(i-25):1)*([1.05,1,1,1,1,.97,.89,1.02,1.03,1][i]||1),guards:Math.min(5,i/2.500|0)}};
+const foeDef=(i,name)=>{let s=(i===6?36:i)*7919+13;const r=()=>(s=s*16807%2147483647)/2147483647,pk=o=>Object.keys(o)[r()*Object.keys(o).length|0],n=Math.min(4,2+(i>0)+(i>2)),tw=[null,null,null,null],ord=[2,0,1,3];for(let j=0;j<n;j++)tw[ord[j]]={t:i<1?'luk':pk(TOWER),p:i>1&&r()<.2+i*.07?pk(PERK):null,s:i>2&&r()<.05+i*.065?pk(SKILL):null};const tr=[];if(i>1)tr.push({t:pk(TRAP),n:SPOTS[r()*8|0]});if(i>6)tr.push({t:'dol',n:['u1','u2'][r()*2|0]});return{tw,tr,mul:.74*1.125**i*(i>9?1.0133**(i-9):1)*(i>26?1+.02*(i-25):1)*([1.05,1,1,1,1,.97,.935,.97,1,.97,1,.97][i]||1),guards:Math.min(5,i/2.500|0)}};
 /* wyścig na żywo: z tego samego ziarna obaj gracze dostają tę samą mapę, obronę i los. Siły są wyrównane: karty obu mają poziom RLV, bez premii bohatera */
 const RLV=6,rng=s=>{let a=s>>>0||1;return()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}};
 const raceDef=seed=>{const r=rng(seed*7919+11),pk=o=>{const K=Object.keys(o);return K[r()*K.length|0]},tw=[null,null,null,null];tw[2]={t:pk(TOWER),p:pk(PERK),s:null};tw[0]={t:pk(TOWER),p:null,s:pk(SKILL)};tw[r()<.5?1:3]={t:pk(TOWER),p:null,s:null};return{map:r()*MAPS.length|0,def:{tw,tr:[{t:pk(TRAP),n:SPOTS[r()*8|0]}],mul:RMUL,guards:1}}},RMUL=1.1;

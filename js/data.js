@@ -5,10 +5,10 @@ const CARD={
  berserk:{n:'Berserk w Gaciach',c:3,u:1,g:'sil',hp:640,dmg:147,as:1,r:16,sp:46,q:'Kto mi zabrał spodnie?!',d:'Szybki i groźny. Zapomniał o zbroi, i o reszcie.'},
  helga:{n:'Babcia Helga',c:4,u:1,g:'twa',hp:1225,dmg:108,as:1.4,r:18,sp:30,spl:33,q:'Jadłeś coś dzisiaj?!',d:'Twarda jak jej pierniki. Wałkiem trafia kilku naraz.'},
  olaf:{n:'Łucznicy Prawie Trafili',c:3,u:1,g:'str',k:2,hp:175,dmg:56,as:1,r:95,sp:36,air:1,miss:.15,q:'Celowałem w drugiego!',d:'Dwóch strzelców. Co siódma strzała leci w krzaki. Trafiają latające cele.'},
- owce:{n:'Wściekłe Owce',c:2,u:1,g:'roj',k:5,hp:88,dmg:32,as:.8,r:12,sp:56,q:'BEEE!',d:'Pięć owiec, zero litości.'},
+ owce:{n:'Wściekłe Owce',c:2,u:1,g:'roj',k:5,hp:106,dmg:39,as:.8,r:12,sp:56,q:'BEEE!',d:'Pięć owiec, zero litości.'},
  taran:{n:'Kłoda i Dwóch Kolegów',c:4,u:1,g:'obl',hp:1025,dmg:275,as:1.5,r:18,sp:43,bld:1,q:'Trzymasz? Ja nie trzymam.',d:'Rozbija budynki i ignoruje resztę.'},
  kruki:{n:'Kruki Plotkarki',c:3,u:1,g:'lot',k:3,hp:112,dmg:44,as:.9,r:14,sp:58,fly:1,air:1,q:'Kra! Słyszałaś?',d:'Latają, więc większość piechoty może tylko krzyczeć.'},
- sledzie:{n:'Deszcz Łososi',c:4,u:1,g:'cza',spell:'dmg',rad:58,dmg:410,d:'Zaklęcie. Śmierdzący ostrzał całej okolicy. Nie rani chaty, dopóki stoi brama.'},
+ sledzie:{n:'Deszcz Łososi',c:4,u:1,g:'cza',spell:'dmg',rad:58,dmg:350,d:'Zaklęcie. Śmierdzący ostrzał całej okolicy. Nie rani chaty, dopóki stoi brama.'},
  miod:{n:'Beczka Miodu',c:2,u:1,g:'cza',spell:'rage',rad:62,dmg:325,d:'Zaklęcie. Leczy twoich i na 6 sekund mocno ich przyspiesza.'},
  skald:{n:'Skald Fałszujący',c:4,u:2,g:'str',hp:495,dmg:84,as:1.5,r:80,sp:32,air:1,spl:42,slow:1,q:'Teraz moja nowa ballada!',d:'Jego śpiew rani grupę wrogów i ich spowalnia.'},
  bomba:{n:'Wybuchowy Łosoś',c:2,u:2,g:'obl',hp:500,dmg:635,as:.5,r:12,sp:54,spl:48,boom:1,q:'Nie ściskaj mnie!',d:'Biegnie, wybucha i zabiera ze sobą całą okolicę. Jednorazowy.'},
@@ -26,7 +26,7 @@ const CARD={
     prow = wieże strzelają najpierw w niego, odp = odporny na mróz, miód i ogłuszenie, unik = szansa, że cios chybi, dobij = kończy cel poniżej tej części życia,
     lan = na ile celów przeskakuje, napiw = miód za zburzony budynek, jajo = wybucha po śmierci, rozp = w co się rozpada [kto, ilu], aur + ar = działanie na okolicę */
  myszy:{n:'Myszy ze Spichlerza',c:1,u:5,g:'roj',k:4,hp:96,dmg:33,as:.8,r:12,sp:58,q:'Pip!',d:'Kosztują jeden miód. Tyle samo, ile zjadły w drodze.'},
- procarz:{n:'Dziadek z Procą',c:2,u:6,g:'str',hp:104,dmg:31,as:1.25,r:98,sp:30,air:1,dal:1,q:'Dawniej mury były grubsze!',d:'Strzela najdalej z całej piechoty. Bliżej nie podejdzie, bo kolana.'},
+ procarz:{n:'Dziadek z Procą',c:2,u:6,g:'str',hp:135,dmg:39,as:1.25,r:98,sp:30,air:1,dal:1,q:'Dawniej mury były grubsze!',d:'Strzela najdalej z całej piechoty. Bliżej nie podejdzie, bo kolana.'},
  dzik:{n:'Dzik w Kapuście',c:3,u:7,g:'sil',hp:705,dmg:108,as:1.1,r:15,sp:44,szar:3,q:'Chrum!',d:'Gdy się rozpędzi, pierwsze uderzenie jest trzy razy mocniejsze.'},
  kozy:{n:'Kozy Rozbiórkowe',c:3,u:8,g:'obl',k:3,hp:330,dmg:90,as:1,r:13,sp:48,bld:1,q:'Meee!',d:'Interesują je tylko budynki. Zaczynają od drzwi.'},
  rosol:{n:'Rosół z Nieba',c:2,u:8,g:'cza',spell:'heal',rad:75,dmg:275,d:'Zaklęcie. Mocno leczy załogę i na 5 sekund osłania ją przed jedną czwartą obrażeń.'},
@@ -46,19 +46,19 @@ const CARD={
  kowal:{n:'Kowal po Godzinach',c:5,u:15,g:'twa',hp:1475,dmg:117,as:1.4,r:17,sp:33,aur:'osl',ar:80,q:'Na jutro będzie. Albo nie.',d:'Kto idzie obok niego, dostaje o 20% mniej obrażeń. Blachy starczy dla wszystkich.'},
  wiatr:{n:'Wiatr w Gaciach',c:2,u:15,g:'cza',spell:'wind',rad:100,dmg:295,d:'Zaklęcie. Na 5 sekund rozpędza załogę prawie dwukrotnie i zdejmuje z niej mróz i miód. Do tego trochę leczy.'},
  sowa:{n:'Sowa po Nocce',c:4,u:16,g:'lot',hp:188,dmg:70,as:2,r:105,sp:30,fly:1,air:1,dal:1,q:'Ciszej, ja śpię.',d:'Lata i strzela z tak daleka, że większość wież jej nie dosięga.'},
- katapulta:{n:'Katapulta na Kółkach',c:5,u:16,g:'obl',hp:375,dmg:155,as:2.9,r:104,sp:25,bld:1,spl:38,dal:1,q:'Kółko odpadło!',d:'Z daleka rzuca w budynki tym, co leży obok. Zwykle kółkiem.'},
+ katapulta:{n:'Katapulta na Kółkach',c:5,u:16,g:'obl',hp:470,dmg:195,as:2.9,r:104,sp:25,bld:1,spl:38,dal:1,q:'Kółko odpadło!',d:'Z daleka rzuca w budynki tym, co leży obok. Zwykle kółkiem.'},
  elektryk:{n:'Elektryk od Thora',c:5,u:17,g:'str',hp:425,dmg:136,as:1.7,r:78,sp:32,air:1,lan:3,q:'Kto ruszał bezpieczniki?',d:'Prąd przeskakuje z celu na cel, do trzech naraz.'},
  duchy:{n:'Duchy Przodków',c:4,u:17,g:'sil',k:4,hp:177,dmg:45,as:1,r:14,sp:44,unik:.45,q:'Za moich czasów...',d:'Cztery sztuki. Prawie połowa ciosów przelatuje przez nie na wylot.'},
  tesciowa:{n:'Teściowa Jarla',c:5,u:18,g:'twa',hp:970,dmg:106,as:1.4,r:17,sp:32,aur:'strach',ar:115,q:'A ręce umyte?',d:'Wieże w jej pobliżu strzelają o 30% wolniej. Ze strachu.'},
  mlot:{n:'Młot z Wypożyczalni',c:4,u:18,g:'cza',spell:'mlot',rad:34,dmg:450,d:'Zaklęcie. Jeden potężny cios w jeden budynek. Kaucja przepadła. Nie rani chaty, dopóki stoi brama.'},
  piernik:{n:'Piernikowy Olbrzym',c:6,u:19,g:'twa',hp:1480,dmg:129,as:1.5,r:20,sp:27,rozp:['ludzik',4],q:'Kto mnie ugryzł?!',d:'Gdy się pokruszy, zostają po nim cztery mniejsze pierniki. Też złe.'},
- kraken:{n:'Kraken z Wanny',c:5,u:19,g:'cza',spell:'krak',rad:78,dmg:895,d:'Zaklęcie. Macki przez 5 sekund okładają okolicę, a trafione wieże na chwilę zastygają. Nie rani chaty, dopóki stoi brama.'},
+ kraken:{n:'Kraken z Wanny',c:5,u:19,g:'cza',spell:'krak',rad:78,dmg:670,d:'Zaklęcie. Macki przez 5 sekund okładają okolicę, a trafione wieże na chwilę zastygają. Nie rani chaty, dopóki stoi brama.'},
  norna:{n:'Norna z Nożyczkami',c:5,u:20,g:'str',hp:505,dmg:161,as:1.6,r:85,sp:31,air:1,dobij:.2,q:'Ciach!',d:'Przecina nić losu. Cel, któremu została jedna piąta życia, pada od razu.'},
  smok:{n:'Smok z Katarem',c:7,u:20,g:'lot',hp:1180,dmg:99,as:2,r:56,sp:27,fly:1,air:1,spl:40,zar:.2,q:'A... a... APSIK!',d:'Kicha ogniem na całą grupę. Chusteczki spłonęły.'},
  /* POSTACIE, KTÓRE COŚ ZOSTAWIAJĄ. zost: [co, siła]: beczka = wybuch po chwili, ziola = pole leczące załogę, smola = płonące pole raniące wieże i wrogów */
- prochownik:{n:'Prochownik z Fajką',c:3,u:6,g:'sil',hp:640,dmg:104,as:1.2,r:16,sp:40,zost:['beczka',430],q:'Kto tu iskrzy?',d:'Nosi beczkę prochu na plecach. Gdy padnie, beczka wybucha.'},
+ prochownik:{n:'Prochownik z Fajką',c:3,u:6,g:'sil',hp:740,dmg:128,as:1.2,r:16,sp:40,zost:['beczka',430],q:'Kto tu iskrzy?',d:'Nosi beczkę prochu na plecach. Gdy padnie, beczka wybucha.'},
  zielarka:{n:'Zielarka z Ogródkiem',c:3,u:9,g:'str',hp:440,dmg:86,as:1.3,r:72,sp:34,air:1,zost:['ziola',62],q:'Nie deptać mięty!',d:'Gdy padnie, wyrasta po niej ogródek, który leczy załogę.'},
- lustro:{n:'Zwierciadło Lokiego',c:3,u:10,g:'cza',spell:'klon',rad:62,dmg:0,d:'Zaklęcie. Klonuje twoich wojowników w okolicy. Każdy klon ma tylko 1 punkt życia.'},
+ lustro:{n:'Zwierciadło Lokiego',c:2,u:10,g:'cza',spell:'klon',rad:62,dmg:0,d:'Zaklęcie. Klonuje twoich wojowników w okolicy. Każdy klon ma tylko 1 punkt życia.'},
  smolarz:{n:'Smolarz bez Rękawic',c:4,u:12,g:'sil',hp:980,dmg:132,as:1.3,r:16,sp:36,zost:['smola',58],q:'Gorące! Gorące!',d:'Gdy padnie, rozlewa płonącą smołę. Rani wieże i wrogów.'}};
 /* małe stworki, które wychodzą z kart powyżej (rod = z której karty biorą premie) */
 const MAL={pszczola:{rod:'ul',g:'roj',hp:52,dmg:21,as:.8,r:12,sp:56,fly:1,air:1},krasnal:{rod:'krasnale',g:'sil',hp:170,dmg:44,as:.95,r:13,sp:52},ludzik:{rod:'piernik',g:'twa',hp:230,dmg:40,as:1.1,r:14,sp:40}};
@@ -187,5 +187,6 @@ const mods=h=>{const m=M0(),a=h.a||{},e=k=>Math.max(0,(a[k]||0)-5);m.dm+=.012*((
 
 /* ---- wspólne liczenie ciosu dla obu bitew ---- */
 const hitCalc=(u,t,d,kind,A,B)=>{if(u&&!u.tower){d*=t.st?A.bld:A.unit;if(t.fly)d*=A.air;if(!t.st&&t.hp<t.mx*.5)d*=A.exec;if(u.age<6)d*=A.open;if(u.hp<u.mx*.6&&!u.st)d*=A.low}if(!t.st){if(kind==='arrow')d*=B.arrow*(t.arm||1);else if(kind==='aoe')d*=B.aoe;if(t.age<4)d*=B.guard}return d};
-root.HB={MAL,LECZY,klonS,SKORA,WLOSY,ciemn,skOk,itV,IDR,itRoll,BGL,bagN,DIFF,qCh,CARD,SHORT,RARE,GR,WOJ,M0,BRODY,SLOT,SUF,ABL,abV,abD,TREE,TN,TRR,trSum,trAll,trOpen,trOk,trFix,trD,TRO,trOb,eco,AT,mods,pow,price,hitCalc,FG};
+/* pojemność magazynu i spichlerza: na pierwszych poziomach większa, żeby produkcja nie przepadała po godzinie. Te same liczby są w bazie (los_pojemnosc w baza/ataki.sql) */const CAPX=[3,2.7,2.35,2,1.7,1.45,1.25,1.1],capL=l=>Math.round(600*1.6**(l-1)*(CAPX[l-1]||1)/10)*10;
+root.HB={capL,MAL,LECZY,klonS,SKORA,WLOSY,ciemn,skOk,itV,IDR,itRoll,BGL,bagN,DIFF,qCh,CARD,SHORT,RARE,GR,WOJ,M0,BRODY,SLOT,SUF,ABL,abV,abD,TREE,TN,TRR,trSum,trAll,trOpen,trOk,trFix,trD,TRO,trOb,eco,AT,mods,pow,price,hitCalc,FG};
 })(typeof window==='undefined'?globalThis:window);
