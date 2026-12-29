@@ -255,5 +255,6 @@ const SCG=new T.PlaneGeometry(1,1).rotateX(-PI/2),BO=new T.Object3D(),AUC=new T.
 /* plansza powstaje już przy oknie przed bitwą, żeby start był szybki */
 const prep=(W3,map)=>{const o=BD;BD=BDS['raid'+map];build(W3);BD=o};
 /* przybory do figurek dla toru wyścigowego (js/tor.js) */const F={X,DK,cap,lathe,bl,lk,cy,sph,con,tor,dome,mini,O,W,armG,weld,TM,TW,Kit};
-return{__g:()=>geos(),DEF,F,start,pic,H,setHero,/* figurka innego gracza: ten sam bohater w jego kolorach */look:h=>({...O.hero,...lookH(h)}),prep,tier}
+/* figurka drugiego gracza na wspólnej wyprawie */const postac=h=>{const D=hum({...O.hero,...lookH(h)},W.axe(1.3),1.3),mk=f=>{const k=new Kit();f(k);const g=k.build();if(g.children.length>1){g.traverse(o=>{if(o.isMesh&&o.material===M.skin){o.geometry=weld(o.geometry);o.material=TM}});return g}const o=weld(g.children[0].geometry);g.children[0].geometry.dispose();return o};return{D,G:{b:mk(D.b),a:mk(D.a),l:mk(k=>{cap(k,.095,.26,0,-.2,0,D.leg);k.geo('skin',new T.SphereGeometry(1,16,10).scale(.105,.08,.17),0,-.4,.05,0,0,0,X('#3a2616',{sm:1}))})}}};
+return{__g:()=>geos(),DEF,F,postac,start,pic,H,setHero,/* figurka innego gracza: ten sam bohater w jego kolorach */look:h=>({...O.hero,...lookH(h)}),prep,tier}
 })();

@@ -2135,4 +2135,29 @@ Poziom wyprawy #|Quest level #|Ferdnivå #|Žygio lygis #
 Rośnie z każdą wygraną, a po przegranej spada.|It goes up with every win and drops after a loss.|Det øker med hver seier og synker etter et tap.|Jis kyla su kiekviena pergale ir krenta po pralaimėjimo.
 Poziom wyprawy rośnie:|Quest level goes up:|Ferdnivået øker:|Žygio lygis kyla:
 Poziom wyprawy spada:|Quest level goes down:|Ferdnivået synker:|Žygio lygis krenta:
+Zagraj ze znajomym|Play with a friend|Spill med en venn|Žaisti su draugu
+Z kim idziesz?|Who are you taking?|Hvem tar du med?|Su kuo keliausi?
+Teraz gra|Playing now|Spiller nå|Dabar žaidžia
+Nie ma go w grze|Not in the game|Ikke i spillet|Nėra žaidime
+Nie masz jeszcze znajomych. Dodaj kogoś w zakładce Znajomi.|You have no friends yet. Add someone in the Friends tab.|Du har ingen venner ennå. Legg til noen under Venner.|Dar neturi draugų. Pridėk ką nors skiltyje Draugai.
+Ta osoba nie może jeszcze grać we dwóch.|This person can't play together yet.|Denne personen kan ikke spille sammen ennå.|Šis žmogus dar negali žaisti dviese.
+Wspólna wyprawa|Quest together|Ferd sammen|Bendras žygis
+Czekam na odpowiedź. Zaproszenie jest ważne 3 minuty.|Waiting for an answer. The invitation is valid for 3 minutes.|Venter på svar. Invitasjonen gjelder i 3 minutter.|Laukiu atsakymo. Kvietimas galioja 3 minutes.
+Zaproszenie odrzucone.|Invitation declined.|Invitasjonen ble avslått.|Kvietimas atmestas.
+Brak odpowiedzi. Spróbuj później.|No answer. Try again later.|Ingen svar. Prøv igjen senere.|Nėra atsakymo. Pabandyk vėliau.
+Zaproszenie na wyprawę!|Quest invitation!|Invitasjon til ferd!|Kvietimas į žygį!
+Idziecie razem na żywo. Łup i doświadczenie dostaje każdy z was w całości.|You go together, live. Each of you gets the full loot and experience.|Dere går sammen, direkte. Hver av dere får hele byttet og all erfaring.|Einate kartu, tiesiogiai. Kiekvienas gauna visą grobį ir patirtį.
+Idę!|I'm in!|Jeg er med!|Einu!
+To zaproszenie już wygasło.|This invitation has expired.|Denne invitasjonen er utløpt.|Šis kvietimas jau nebegalioja.
+Łączę telefony...|Connecting the phones...|Kobler telefonene...|Jungiu telefonus...
+Druga osoba zrezygnowała.|The other person backed out.|Den andre trakk seg.|Kitas žaidėjas atsisakė.
+Nie udało się połączyć. Spróbujcie jeszcze raz.|Couldn't connect. Try again.|Kunne ikke koble til. Prøv igjen.|Nepavyko prisijungti. Pabandykite dar kartą.
+Czekam, aż druga osoba dołączy...|Waiting for the other person to join...|Venter på at den andre skal bli med...|Laukiu, kol prisijungs kitas žaidėjas...
+Padłeś! Druga osoba może cię podnieść, gdy stanie obok.|You're down! The other person can lift you by standing next to you.|Du er nede! Den andre kan hjelpe deg opp ved å stå ved siden av.|Tu kritai! Kitas žaidėjas gali tave pakelti atsistojęs šalia.
+Druga osoba padła! Stań obok niej, żeby ją podnieść.|The other person is down! Stand next to them to lift them.|Den andre er nede! Stå ved siden av for å hjelpe opp.|Kitas žaidėjas krito! Atsistok šalia, kad jį pakeltum.
+Druga osoba wyszła. Grasz dalej sam.|The other person left. You play on alone.|Den andre dro. Du spiller videre alene.|Kitas žaidėjas išėjo. Žaidi toliau vienas.
+Zwycięstwo! Otwórzcie skrzynię, a potem oboje stańcie w kręgu runicznym.|Victory! Open the chest, then both stand in the rune circle.|Seier! Åpne kisten, og stå så begge i runesirkelen.|Pergalė! Atidarykite skrynią, tada abu stokite į runų ratą.
+Dziś już bez trofeów|No more trophies today|Ingen flere trofeer i dag|Šiandien trofėjų nebebus
+Masz komplet: # wygranych. Następne od|You have the full set: # wins. More from|Du har fullt sett: # seire. Flere fra|Surinkai visas: # pergales. Kiti nuo
+Ten gracz ma tarczę, więc surowców mu nie zabierzesz. Dostaniesz tylko doświadczenie.|This player has a shield, so you can't take their resources. You'll only get experience.|Denne spilleren har skjold, så du kan ikke ta ressursene. Du får bare erfaring.|Šis žaidėjas turi skydą, todėl jo išteklių neatimsi. Gausi tik patirties.
 `.trim().split('\n').map(l=>l.split('|'));
