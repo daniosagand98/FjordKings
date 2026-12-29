@@ -852,13 +852,13 @@ Handlarz na pół etatu|Part-time trader|Handelsmann på deltid|Prekeivis puse e
 Wymieniaj surowce na placu targowym.|Trade resources at the market square.|Bytt ressurser på torget.|Mainyk išteklius turgaus aikštėje.
 Spełniaj prośby Babci Helgi.|Fulfil Granny Helga's requests.|Oppfyll bestemor Helgas ønsker.|Vykdyk močiutės Helgos prašymus.
 Stały bywalec|Regular|Stamgjest|Nuolatinis svečias
-Zaglądaj do osady w różne dni.|Visit the village on different days.|Besøk bosetningen på ulike dager.|Užsuk į gyvenvietę skirtingomis dienomis.
+Zaglądaj do osady w różne dni.|Visit the village on different days.|Besøk landsbyen på ulike dager.|Užsuk į kaimą skirtingomis dienomis.
 Coraz mądrzejsza broda|A wiser and wiser beard|Stadig klokere skjegg|Vis išmintingesnė barzda
 Zdobywaj poziomy bohatera.|Level up your hero.|Øk heltens nivå.|Kelk herojaus lygį.
 Zawsze w drodze|Always on the road|Alltid på farten|Visada kelyje
-Kończ wyprawy sukcesem.|Complete expeditions successfully.|Fullfør ekspedisjoner med hell.|Sėkmingai užbaik žygius.
+Kończ wyprawy sukcesem.|Complete quests successfully.|Fullfør ferder med hell.|Sėkmingai užbaik žygius.
 Głupi, ale skuteczny|Stupid but effective|Dum, men effektiv|Kvaila, bet veikia
-Kończ sukcesem wyprawy „Głupi pomysł”.|Succeed on the hardest expeditions.|Lykkes med de vanskeligste ekspedisjonene.|Sėkmingai užbaik sunkiausius žygius.
+Kończ sukcesem wyprawy „Głupi pomysł”.|Succeed on the hardest quests.|Lykkes med de vanskeligste ferdene.|Sėkmingai užbaik sunkiausius žygius.
 Nos do skarbów|A nose for treasure|Nese for skatter|Uoslė lobiams
 Znajduj legendarne przedmioty.|Find legendary items.|Finn legendariske gjenstander.|Rask legendinius daiktus.
 Od stóp do głów|From head to toe|Fra topp til tå|Nuo galvos iki kojų
@@ -1441,7 +1441,7 @@ Wymiana udana! Przedmiot czeka przy plecaku.|Trade complete! The item is waiting
 Wymiana udana! Przedmiot jest w plecaku.|Trade complete! The item is in your backpack.|Byttet er i boks! Gjenstanden er i sekken.|Mainai pavyko! Daiktas kuprinėje.
 Wymiana udana! Surowce są w magazynie.|Trade complete! The resources are in storage.|Byttet er i boks! Ressursene er på lageret.|Mainai pavyko! Ištekliai sandėlyje.
 Śnieg|Snow|Snø|Sniegas
-Śnieg i zorza są takie same jak w osadzie.|Snow and aurora match your village.|Snø og nordlys er som i landsbyen din.|Sniegas ir pašvaistė tokie patys kaip gyvenvietėje.
+Śnieg i zorza są takie same jak w osadzie.|Snow and aurora match your village.|Snø og nordlys er som i landsbyen din.|Sniegas ir pašvaistė tokie patys kaip kaime.
 Losowy gracz|Random player|Tilfeldig spiller|Atsitiktinis žaidėjas
 Poszukamy prawdziwego gracza na twoim poziomie. Wygrana to #% jego surowców i # trofeów. Przegrana nic nie kosztuje.|We will look for a real player at your level. A win takes #% of their resources and gives # trophies. Losing costs nothing.|Vi leter etter en ekte spiller på ditt nivå. Seier gir #% av ressursene og # trofeer. Tap koster ingenting.|Ieškosime tikro tavo lygio žaidėjo. Pergalė – #% jo išteklių ir # trofėjų. Pralaimėjimas nieko nekainuoja.
 Szukaj przeciwnika|Find an opponent|Finn en motstander|Ieškoti priešininko
@@ -1452,7 +1452,7 @@ Ukradzione:|Stolen:|Stjålet:|Pavogta:
 Trofea dostajesz za pięć wygranych dziennie.|You get trophies for five wins a day.|Du får trofeer for fem seire om dagen.|Trofėjus gauni už penkias pergales per dieną.
 Okradli nas!|We've been robbed!|Vi er ranet!|Mus apvogė!
 Napad odparty!|Attack repelled!|Angrepet ble slått tilbake!|Antpuolis atremtas!
-Inni gracze znaleźli twoją osadę.|Other players found your village.|Andre spillere fant landsbyen din.|Kiti žaidėjai rado tavo gyvenvietę.
+Inni gracze znaleźli twoją osadę.|Other players found your village.|Andre spillere fant landsbyen din.|Kiti žaidėjai rado tavo kaimą.
 Straty:|Losses:|Tap:|Nuostoliai:
 Przez dwie godziny nikt cię nie okradnie. Mocniejsza obrona pomoże na dłużej.|Nobody can rob you for two hours. A stronger defence helps for longer.|Ingen kan rane deg på to timer. Et sterkere forsvar hjelper lenger.|Dvi valandas niekas tavęs neapvogs. Stipresnė gynyba padės ilgiau.
 Znajomi, napady i wymiany|Friends, attacks and trades|Venner, angrep og bytter|Draugai, antpuoliai ir mainai
@@ -1472,7 +1472,7 @@ Kontrola|Check|Kontroll|Patikra
 Polityka prywatności|Privacy policy|Personvern|Privatumo politika
 Usuń konto|Delete account|Slett konto|Ištrinti paskyrą
 Usunąć konto?|Delete your account?|Slette kontoen?|Ištrinti paskyrą?
-Zniknie osada, bohater, znajomi, wymiany i miejsce w rankingu.|Your village, hero, friends, trades and place in the ranking will be gone.|Bygda, helten, vennene, byttehandlene og plassen på rankingen forsvinner.|Dings kaimas, herojus, draugai, mainai ir vieta reitinge.
+Zniknie osada, bohater, znajomi, wymiany i miejsce w rankingu.|Your village, hero, friends, trades and place in the ranking will be gone.|Landsbyen, helten, vennene, byttehandlene og plassen på rankingen forsvinner.|Dings kaimas, herojus, draugai, mainai ir vieta reitinge.
 Tego nie da się cofnąć.|This cannot be undone.|Dette kan ikke angres.|To atšaukti negalima.
 Wpisz hasło, żeby potwierdzić|Enter your password to confirm|Skriv passordet for å bekrefte|Įvesk slaptažodį, kad patvirtintum
 Usuń na zawsze|Delete forever|Slett for alltid|Ištrinti visam laikui
@@ -1482,7 +1482,7 @@ Konto usunięte. Dzięki za wspólne pływanie!|Account deleted. Thanks for sail
 Tego jeszcze nie da się zrobić w grze. Napisz na game@fjordkings.com.|This is not available in the game yet. Write to game@fjordkings.com.|Dette går ikke i spillet ennå. Skriv til game@fjordkings.com.|Žaidime to dar padaryti negalima. Rašyk game@fjordkings.com.
 Zbierz dziesięć dymków z surowcami|Collect ten resource bubbles|Samle ti ressursbobler|Surink dešimt išteklių burbulų
 Ukończ pięć wypraw|Finish five quests|Fullfør fem ferder|Užbaik penkis žygius
-Ustaw trzy wieże w obronie osady|Place three towers in your village defence|Sett ut tre tårn i forsvaret av bygda|Pastatyk tris bokštus kaimo gynyboje
+Ustaw trzy wieże w obronie osady|Place three towers in your village defence|Sett ut tre tårn i forsvaret av landsbyen|Pastatyk tris bokštus kaimo gynyboje
 Rozbuduj magazyn do poziomu #|Upgrade the storehouse to level #|Bygg ut lageret til nivå #|Patobulink sandėlį iki # lygio
 Wymień surowce na placu targowym|Trade resources at the market square|Bytt ressurser på markedsplassen|Iškeisk išteklius turgaus aikštėje
 Wydaj pięć punktów w drzewku talentów|Spend five points in the talent tree|Bruk fem poeng i talenttreet|Panaudok penkis taškus talentų medyje
@@ -1499,7 +1499,7 @@ Ulepsz dowolną kartę do poziomu #|Upgrade any card to level #|Oppgrader et val
 Wygraj bitwę bez zagrania zaklęcia|Win a battle without playing a spell|Vinn et slag uten å spille trylleformler|Laimėk mūšį nepanaudojęs burtų
 Zburz sto wrogich budynków|Destroy a hundred enemy buildings|Riv hundre fiendebygninger|Sugriauk šimtą priešo pastatų
 Rozbuduj kuźnię do poziomu #|Upgrade the forge to level #|Bygg ut smia til nivå #|Patobulink kalvę iki # lygio
-Zajrzyj do osady w dziesięć różnych dni|Visit your village on ten different days|Besøk bygda på ti forskjellige dager|Aplankyk kaimą dešimt skirtingų dienų
+Zajrzyj do osady w dziesięć różnych dni|Visit your village on ten different days|Besøk landsbyen på ti forskjellige dager|Aplankyk kaimą dešimt skirtingų dienų
 Ulepsz dziesięć kart do poziomu #|Upgrade ten cards to level #|Oppgrader ti kort til nivå #|Patobulink dešimt kortų iki # lygio
 Wygraj pięćdziesiąt bitew|Win fifty battles|Vinn femti slag|Laimėk penkiasdešimt mūšių
 Pokonaj piętnastu jarlów|Defeat fifteen jarls|Beseir femten jarler|Nugalėk penkiolika jarlų
@@ -1880,14 +1880,14 @@ Karty w obronie|Cards on defence|Kort i forsvar|Gynybos kortos
 Karty w obronie:|Cards on defence:|Kort i forsvar:|Gynybos kortos:
 W obronie|Defending|I forsvar|Gynyboje
 Dodaj kartę|Add a card|Legg til kort|Pridėti kortą
-Biją się za ciebie, gdy ktoś napadnie osadę, ale nie płyną na najazdy. Pierwsza stoi przy bramie, następne wybiegają, kiedy padają budynki.|They fight for you when someone attacks your village, but they do not sail on raids. The first stands by the gate, the next ones run out as buildings fall.|De slåss for deg når noen angriper bygda, men de blir ikke med på plyndring. Den første står ved porten, de neste løper ut når bygninger faller.|Jos kovoja už tave, kai kas nors užpuola gyvenvietę, bet neplaukia į antpuolius. Pirmoji stovi prie vartų, kitos išbėga, kai griūva pastatai.
-Kto zostaje w osadzie?|Who stays in the village?|Hvem blir igjen i bygda?|Kas lieka gyvenvietėje?
+Biją się za ciebie, gdy ktoś napadnie osadę, ale nie płyną na najazdy. Pierwsza stoi przy bramie, następne wybiegają, kiedy padają budynki.|They fight for you when someone attacks your village, but they do not sail on raids. The first stands by the gate, the next ones run out as buildings fall.|De slåss for deg når noen angriper landsbyen, men de blir ikke med på plyndring. Den første står ved porten, de neste løper ut når bygninger faller.|Jos kovoja už tave, kai kas nors užpuola kaimą, bet neplaukia į antpuolius. Pirmoji stovi prie vartų, kitos išbėga, kai griūva pastatai.
+Kto zostaje w osadzie?|Who stays in the village?|Hvem blir igjen i landsbyen?|Kas lieka kaime?
 Im wyższy poziom karty i im więcej kosztuje miodu, tym lepiej broni.|The higher the card level and the more mead it costs, the better it defends.|Jo høyere nivå og jo mer mjød kortet koster, desto bedre forsvarer det.|Kuo aukštesnis kortos lygis ir kuo daugiau midaus ji kainuoja, tuo geriau gina.
 Zdejmij z obrony|Remove from defence|Ta ut av forsvaret|Pašalinti iš gynybos
 w talii, #|in deck, #|i kortstokk, #|kaladėje, #
-Szare karty bronią twojej osady i nie płyną.|Grey cards defend your village and stay home.|Grå kort forsvarer bygda og blir hjemme.|Pilkos kortos gina gyvenvietę ir neplaukia.
-Karty z tarczą bronią osady i nie płyną na najazdy. Wymień je albo zdejmij z obrony.|Cards with a shield defend the village and do not sail on raids. Swap them or remove them from defence.|Kort med skjold forsvarer bygda og blir ikke med på plyndring. Bytt dem ut eller ta dem ut av forsvaret.|Kortos su skydu gina gyvenvietę ir neplaukia į antpuolius. Pakeisk jas arba pašalink iš gynybos.
-Ta karta broni osady, więc nie płynie na najazdy.|This card defends the village, so it does not sail on raids.|Dette kortet forsvarer bygda, så det blir ikke med på plyndring.|Ši korta gina gyvenvietę, todėl neplaukia į antpuolius.
+Szare karty bronią twojej osady i nie płyną.|Grey cards defend your village and stay home.|Grå kort forsvarer landsbyen og blir hjemme.|Pilkos kortos gina kaimą ir neplaukia.
+Karty z tarczą bronią osady i nie płyną na najazdy. Wymień je albo zdejmij z obrony.|Cards with a shield defend the village and do not sail on raids. Swap them or remove them from defence.|Kort med skjold forsvarer landsbyen og blir ikke med på plyndring. Bytt dem ut eller ta dem ut av forsvaret.|Kortos su skydu gina kaimą ir neplaukia į antpuolius. Pakeisk jas arba pašalink iš gynybos.
+Ta karta broni osady, więc nie płynie na najazdy.|This card defends the village, so it does not sail on raids.|Dette kortet forsvarer landsbyen, så det blir ikke med på plyndring.|Ši korta gina kaimą, todėl neplaukia į antpuolius.
 Uwaga, porażka oznacza teraz spadek.|Careful, a loss now means dropping down.|Pass på, et tap nå betyr nedrykk.|Atsargiai, pralaimėjimas dabar reiškia kritimą.
 Najwyższa liga. Wyżej jest już tylko Asgard.|Top league. Only Asgard is higher.|Øverste liga. Bare Åsgard er høyere.|Aukščiausia lyga. Aukščiau tik Asgardas.
 Wygrana dodaje gwiazdkę, miejsce poza podium zabiera.|A win adds a star, finishing off the podium takes one.|Seier gir en stjerne, plass utenfor pallen tar en.|Pergalė prideda žvaigždę, vieta ne ant pakylos atima.
@@ -1897,7 +1897,7 @@ Spacja|Space|Mellomrom|Tarpas
 Hartowanie ekwipunku|Gear tempering|Herding av utstyr|Įrangos grūdinimas
 Wzmocnij to, co nosisz|Strengthen what you wear|Styrk det du har på deg|Sustiprink tai, ką dėvi
 Poziom hartowania: #|Tempering level: #|Herdenivå: #|Grūdinimo lygis: #
-Obrona osady:|Village defence:|Landsbyens forsvar:|Gyvenvietės gynyba:
+Obrona osady:|Village defence:|Landsbyens forsvar:|Kaimo gynyba:
 Zahartowane do końca|Fully tempered|Ferdig herdet|Visiškai užgrūdinta
 Najpierw kuźnia na poziomie #|Smithy level # first|Først smie på nivå #|Pirma kalvė # lygio
 Hartuj do +#|Temper to +#|Herd til +#|Grūdinti iki +#
@@ -1913,29 +1913,29 @@ Przetop|Melt down|Smelt om|Perlydyti
 Przetop odda połowę hartowania:|Melting returns half the tempering:|Omsmelting gir halve herdingen tilbake:|Perlydžius grįš pusė grūdinimo:
 Magazyn i łódź są pełne, część surowców przepadła|Storage and boat are full, some resources were lost|Lageret og båten er fulle, noen ressurser gikk tapt|Sandėlis ir laivas pilni, dalis išteklių prarasta
 Zahartowanego przedmiotu nie da się wymienić|A tempered item cannot be traded|En herdet gjenstand kan ikke byttes|Užgrūdinto daikto mainyti negalima
-Nowość w kuźni!|New in the smithy!|Nytt i smia!|Naujiena kalvėje!
+Nowość w kuźni!|New in the forge!|Nytt i smia!|Naujiena kalvėje!
 Wzmocnij noszone przedmioty nawet do +10. Zawsze się udaje i nie trzeba czekać.|Strengthen worn items up to +10. It always works and there is no waiting.|Styrk utstyret du bærer, helt til +10. Det lykkes alltid, og du slipper å vente.|Sustiprink dėvimus daiktus net iki +10. Visada pavyksta ir laukti nereikia.
 Przetop oddaje surowce|Melting returns resources|Omsmelting gir ressurser tilbake|Perlydymas grąžina išteklius
 Masz coś lepszego? Przetop stary przedmiot i odzyskaj połowę tego, co poszło na hartowanie.|Found something better? Melt the old item and get back half of what you spent on tempering.|Har du noe bedre? Smelt om den gamle gjenstanden og få tilbake halvparten av det herdingen kostet.|Turi ką nors geresnio? Perlydyk seną daiktą ir atgauk pusę to, ką išleidai grūdinimui.
 Porównaj przed wymianą|Compare before trading|Sammenlign før du bytter|Palygink prieš mainus
 Przytrzymaj swój przedmiot, żeby zobaczyć go obok tego, co dostaniesz.|Hold your item to see it next to what you will get.|Hold på gjenstanden din for å se den ved siden av det du får.|Palaikyk savo daiktą, kad pamatytum jį šalia to, ką gausi.
 Nazwij konia, jedź w lidze albo ścigaj się ze znajomymi.|Name your horse, ride in the league or race your friends.|Gi hesten et navn, ri i ligaen eller løp mot venner.|Pavadink žirgą, jok lygoje arba lenktyniauk su draugais.
-Do kuźni|To the smithy|Til smia|Į kalvę
+Do kuźni|To the forge|Til smia|Į kalvę
 Twój koń: trening i cechy|Your horse: training and stats|Hesten din: trening og egenskaper|Tavo žirgas: treniruotės ir savybės
 Wybierz imię i maść|Choose a name and coat|Velg navn og farge|Išrink vardą ir spalvą
 Nie udało się sprawdzić, czy nie jesteś robotem. Spróbuj jeszcze raz.|We could not check that you are not a robot. Try again.|Vi fikk ikke sjekket at du ikke er en robot. Prøv igjen.|Nepavyko patikrinti, ar nesi robotas. Bandyk dar kartą.
-Karty bronią osady!|Cards defend your village!|Kort forsvarer landsbyen!|Kortos gina gyvenvietę!
+Karty bronią osady!|Cards defend your village!|Kort forsvarer landsbyen!|Kortos gina kaimą!
 Wystaw obrońców|Post defenders|Sett ut forsvarere|Pastatyk gynėjus
-Wybrane karty same biegną na każdego, kto napadnie twoją osadę.|The cards you pick charge at anyone who raids your village.|Kortene du velger, stormer mot alle som angriper landsbyen din.|Pasirinktos kortos pačios puola kiekvieną, kas užpuola tavo gyvenvietę.
+Wybrane karty same biegną na każdego, kto napadnie twoją osadę.|The cards you pick charge at anyone who raids your village.|Kortene du velger, stormer mot alle som angriper landsbyen din.|Pasirinktos kortos pačios puola kiekvieną, kas užpuola tavo kaimą.
 Coś za coś|Give and take|Noe for noe|Kažkas už kažką
-Karta, która broni, nie płynie na najazdy, dopóki jej nie zdejmiesz.|A defending card does not sail on raids until you take it off.|Et kort som forsvarer, blir ikke med på tokt før du tar det av.|Ginanti korta neplaukia į žygius, kol jos nenuimi.
+Karta, która broni, nie płynie na najazdy, dopóki jej nie zdejmiesz.|A defending card does not sail on raids until you take it off.|Et kort som forsvarer, blir ikke med på plyndring før du tar det av.|Ginanti korta neplaukia į antpuolius, kol jos nenuimi.
 Do czterech miejsc|Up to four slots|Opptil fire plasser|Iki keturių vietų
 Pierwsze masz od 4. poziomu chaty, kolejne od 6., 9. i 12.|The first opens at hall level 4, the next at 6, 9 and 12.|Den første åpnes på hallnivå 4, de neste på 6, 9 og 12.|Pirmoji atsiveria nuo 4 trobos lygio, kitos nuo 6, 9 ir 12.
-W kuźni wzmocnisz noszone przedmioty nawet do +10.|In the smithy you can strengthen worn items up to +10.|I smia kan du styrke utstyret du bærer, helt til +10.|Kalvėje gali sustiprinti dėvimus daiktus net iki +10.
+W kuźni wzmocnisz noszone przedmioty nawet do +10.|In the forge you can strengthen worn items up to +10.|I smia kan du styrke utstyret du bærer, helt til +10.|Kalvėje gali sustiprinti dėvimus daiktus net iki +10.
 Do obrony|To the defence|Til forsvaret|Į gynybą
-obrona osady #%|village defence #%|landsbyens forsvar #%|gyvenvietės gynyba #%
+obrona osady #%|village defence #%|landsbyens forsvar #%|kaimo gynyba #%
 Jesteś offline|You are offline|Du er frakoblet|Esi neprisijungęs
-Możesz tylko oglądać osadę.|You can only look at your village.|Du kan bare se på landsbyen.|Gali tik apžiūrėti gyvenvietę.
+Możesz tylko oglądać osadę.|You can only look at your village.|Du kan bare se på landsbyen.|Gali tik apžiūrėti kaimą.
 Połącz się z internetem, żeby grać.|Connect to the internet to play.|Koble til internett for å spille.|Prisijunk prie interneto, kad žaistum.
 Znowu online!|Back online!|Tilkoblet igjen!|Vėl prisijungta!
 Zorza nad fiordem: #% do ataku na jarlów|Aurora over the fjord: #% attack on jarls|Nordlys over fjorden: #% angrep på jarler|Pašvaistė virš fjordo: #% puolimui prieš jarlus
@@ -1946,8 +1946,8 @@ Zorza sprzyja odważnym!|The aurora favours the brave!|Nordlyset er med de modig
 Zorza daje #% do ataku|Aurora gives #% attack|Nordlys gir #% angrep|Pašvaistė duoda #% puolimui
 Gdy zorza jest nad fiordem, twoja załoga bije jarlów mocniej. Damy ci znać powiadomieniem.|When the aurora is over the fjord, your crew hits jarls harder. We will notify you.|Når nordlyset er over fjorden, slår mannskapet jarler hardere. Du får et varsel.|Kai pašvaistė virš fjordo, tavo įgula stipriau muša jarlus. Pranešime tau.
 Gramy tylko online|Online only|Bare på nett|Tik prisijungus
-Bez internetu możesz oglądać osadę. Dzięki temu trudniej oszukiwać.|Without internet you can look at your village. This makes cheating harder.|Uten internett kan du se på landsbyen. Da blir det vanskeligere å jukse.|Be interneto gali apžiūrėti gyvenvietę. Taip sunkiau sukčiauti.
-Karty bronią osady|Cards defend your village|Kort forsvarer landsbyen|Kortos gina gyvenvietę
+Bez internetu możesz oglądać osadę. Dzięki temu trudniej oszukiwać.|Without internet you can look at your village. This makes cheating harder.|Uten internett kan du se på landsbyen. Da blir det vanskeligere å jukse.|Be interneto gali apžiūrėti kaimą. Taip sunkiau sukčiauti.
+Karty bronią osady|Cards defend your village|Kort forsvarer landsbyen|Kortos gina kaimą
 Od 4. poziomu chaty wybrane karty same biją napastników.|From hall level 4, chosen cards fight attackers on their own.|Fra hallnivå 4 slåss utvalgte kort mot angripere selv.|Nuo 4 menės lygio pasirinktos kortos pačios muša užpuolikus.
 Na rynku handlują gracze od 5. poziomu, z kontem starszym niż trzy dni.|The market is for players from level 5 with an account older than three days.|Markedet er for spillere fra nivå 5 med en konto eldre enn tre dager.|Turguje prekiauja žaidėjai nuo 5 lygio, kurių paskyra senesnė nei trys dienos.
 Z tym graczem już dziś handlowałeś. Wróć jutro.|You already traded with this player today. Come back tomorrow.|Du har alt handlet med denne spilleren i dag. Kom tilbake i morgen.|Su šiuo žaidėju šiandien jau prekiavai. Grįžk rytoj.
@@ -1993,12 +1993,12 @@ Włączona|On|På|Įjungta
 Wyłączona|Off|Av|Išjungta
 Wersja testowa. Kupuj od innych i wystawiaj swoje rzeczy|Test version. Buy from others and sell your own things|Testversjon. Kjøp fra andre og selg dine egne ting|Bandomoji versija. Pirk iš kitų ir parduok savo daiktus
 wersja testowa|test version|testversjon|bandomoji versija
-Nowości w osadzie|News in the village|Nytt i landsbyen|Naujienos gyvenvietėje
+Nowości w osadzie|News in the village|Nytt i landsbyen|Naujienos kaime
 Nowe dźwięki i muzyka|New sounds and music|Nye lyder og musikk|Nauji garsai ir muzika
-Prawdziwe instrumenty, odgłosy osady i głosy kart. Głośność zmienisz w ustawieniach.|Real instruments, village sounds and card voices. Change the volume in settings.|Ekte instrumenter, landsbylyder og kortstemmer. Volumet endrer du i innstillingene.|Tikri instrumentai, gyvenvietės garsai ir kortų balsai. Garsumą keisi nustatymuose.
+Prawdziwe instrumenty, odgłosy osady i głosy kart. Głośność zmienisz w ustawieniach.|Real instruments, village sounds and card voices. Change the volume in settings.|Ekte instrumenter, landsbylyder og kortstemmer. Volumet endrer du i innstillingene.|Tikri instrumentai, kaimo garsai ir kortų balsai. Garsumą keisi nustatymuose.
 Sprzedawaj i kupuj na Placu targowym. To wersja testowa.|Buy and sell at the Market square. This is a test version.|Kjøp og selg på torget. Dette er en testversjon.|Pirk ir parduok turgaus aikštėje. Tai bandomoji versija.
 Oglądanie napadów|Watch raids|Se angrep|Antpuolių peržiūra
-W zakładce Obrona zobaczysz, jak ktoś napadł na twoją osadę. To wersja testowa.|In the Defence tab you can see how someone raided your village. This is a test version.|I fanen Forsvar ser du hvordan noen angrep landsbyen din. Dette er en testversjon.|Skirtuke Gynyba pamatysi, kaip kas nors puolė tavo gyvenvietę. Tai bandomoji versija.
+W zakładce Obrona zobaczysz, jak ktoś napadł na twoją osadę. To wersja testowa.|In the Defence tab you can see how someone raided your village. This is a test version.|I fanen Forsvar ser du hvordan noen angrep landsbyen din. Dette er en testversjon.|Skirtuke Gynyba pamatysi, kaip kas nors puolė tavo kaimą. Tai bandomoji versija.
 Wersji testowych nie sprawdziliśmy jeszcze z wieloma graczami. Coś nie działa? Napisz: Ustawienia, Zgłoszenia.|We have not tested these with many players yet. Something broken? Write to us: Settings, Reports.|Testversjonene er ikke prøvd med mange spillere ennå. Virker noe ikke? Skriv: Innstillinger, Meldinger.|Bandomųjų versijų dar neišbandėme su daug žaidėjų. Kažkas neveikia? Rašyk: Nustatymai, Pranešimai.
 Twój atak|Your attack|Ditt angrep|Tavo puolimas
 Napad na ciebie|Raid on you|Angrep på deg|Antpuolis prieš tave
@@ -2028,7 +2028,7 @@ Dymki nad budynkami|Bubbles over buildings|Bobler over bygningene|Burbulai virš
 Tartak, kopalnia i wędzarnia pracują same. Gdy pojawi się dymek, dotknij go i zabierz surowce. Czerwony dymek znaczy, że nie masz na nie miejsca.|The sawmill, the mine and the smokehouse work on their own. When a bubble appears, tap it and take the resources. A red bubble means you have no room for them.|Sagbruket, gruven og røykeriet jobber av seg selv. Når en boble dukker opp, trykker du på den og tar ressursene. En rød boble betyr at du ikke har plass.|Lentpjūvė, kasykla ir rūkykla dirba pačios. Pasirodžius burbului, paliesk jį ir pasiimk išteklius. Raudonas burbulas reiškia, kad neturi jiems vietos.
 Rozbudowa|Upgrading|Utbygging|Tobulinimas
 Tym przyciskiem rozbudujesz budynek. Pilnuj chaty jarla, bo inne budynki mogą wyprzedzić ją tylko o jeden poziom.|This button upgrades the building. Keep an eye on the jarl's hall, because other buildings can only be one level ahead of it.|Med denne knappen bygger du ut. Følg med på jarlens hall, for andre bygninger kan bare ligge ett nivå foran den.|Šiuo mygtuku patobulinsi pastatą. Prižiūrėk jarlo trobą, nes kiti pastatai gali ją lenkti tik vienu lygiu.
-Łup, który nie mieści się w magazynie, czeka na łodzi. Rozładujesz go, gdy zrobisz miejsce.|Loot that doesn't fit in storage waits on the boat. Unload it once you make room.|Bytte som ikke får plass på lageret, venter i båten. Du losser det når du har fått plass.|Grobis, kuris netelpa sandėlyje, laukia valtyje. Iškrausi jį, kai atsilaisvins vietos.
+Łup, który nie mieści się w magazynie, czeka na łodzi. Rozładujesz go, gdy zrobisz miejsce.|Loot that doesn't fit in storage waits on the boat. Unload it once you make room.|Bytte som ikke får plass på lageret, venter i båten. Du losser det når du har plass.|Grobis, kuris netelpa sandėlyje, laukia laive. Iškrausi jį, kai atsiras vietos.
 Moje prośby|My requests|Oppdragene mine|Mano prašymai
 Rozejrzyj się|Look around|Se deg rundt|Apsidairyk
 Przesuwaj wioskę jednym palcem. Dwoma palcami ją przybliżysz, obrócisz i przechylisz. Na komputerze użyj myszki i kółka.|Drag the village with one finger. Use two fingers to zoom, turn and tilt it. On a computer, use the mouse and wheel.|Flytt landsbyen med én finger. Med to fingre kan du zoome, snu og vippe den. På datamaskin bruker du mus og hjul.|Stumdyk kaimą vienu pirštu. Dviem pirštais jį priartinsi, pasuksi ir pakreipsi. Kompiuteryje naudok pelę ir ratuką.
@@ -2073,7 +2073,7 @@ Włączony|On|På|Įjungtas
 Wymiany i wspólne najazdy|Trades and shared raids|Bytter og felles plyndringer|Mainai ir bendri antpuoliai
 Przy znajomym znajdziesz najazd na jego osadę i wyścig, kto szybciej złupi jarla. W zakładce Wymiany dasz mu przedmioty i surowce.|Next to a friend you can raid their village or race to see who plunders a jarl faster. In the Trades tab you can give them items and resources.|Ved en venn kan du angripe landsbyen deres eller kappes om hvem som plyndrer en jarl raskest. I fanen Bytter kan du gi dem gjenstander og ressurser.|Prie draugo gali užpulti jo kaimą arba varžytis, kas greičiau apiplėš jarlą. Skirtuke Mainai duosi jam daiktų ir išteklių.
 Zorza|Aurora|Nordlys|Pašvaistė
-Czasem nad fiordem pojawia się zorza. Załoga bije wtedy jarlów mocniej, więc warto wtedy płynąć na najazd.|Sometimes an aurora appears over the fjord. Your crew then hits jarls harder, so it's a good time to raid.|Noen ganger kommer det nordlys over fjorden. Da slår mannskapet hardere mot jarlene, så det er en god tid for plyndring.|Kartais virš fiordo pasirodo pašvaistė. Tada įgula jarlus muša stipriau, todėl verta plaukti į antpuolį.
+Czasem nad fiordem pojawia się zorza. Załoga bije wtedy jarlów mocniej, więc warto wtedy płynąć na najazd.|Sometimes an aurora appears over the fjord. Your crew then hits jarls harder, so it's a good time to raid.|Noen ganger kommer det nordlys over fjorden. Da slår mannskapet hardere mot jarlene, så da er det lurt å dra på plyndring.|Kartais virš fiordo pasirodo pašvaistė. Tada įgula jarlus muša stipriau, todėl verta plaukti į antpuolį.
 Jestem Helga. Pokażę ci najpierw kilka najważniejszych rzeczy. Zajmie to minutę.|I'm Helga. First I'll show you a few of the most important things. It takes a minute.|Jeg er Helga. Først viser jeg deg noen av de viktigste tingene. Det tar et minutt.|Aš Helga. Pirmiausia parodysiu kelis svarbiausius dalykus. Tai užtruks minutę.
 Tu czekam z zadaniami i płacę surowcami. Na początek wystarczy! Złota kropka pokaże ci, gdzie mam jeszcze coś do pokazania.|I wait here with tasks and pay in resources. That's enough to start with! A golden dot marks the places where I have more to show you.|Her venter jeg med oppgaver og betaler i ressurser. Det holder til å begynne med! En gyllen prikk viser hvor jeg har mer å vise deg.|Čia laukiu su užduotimis ir moku ištekliais. Pradžiai užteks! Auksinis taškas parodys, kur dar turiu ką tau parodyti.
 Pierwsze kroki|First steps|De første stegene|Pirmieji žingsniai

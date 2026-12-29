@@ -1,4 +1,4 @@
-/* SAMOUCZEK: Babcia Helga pokazuje grę w krótkich lekcjach. Na razie tylko konto testowe (samOn w index.html).
+/* SAMOUCZEK: Babcia Helga pokazuje grę w krótkich lekcjach. Dla wszystkich graczy.
    Kiedy: 1) pierwsza lekcja przy wejściu do gry, 2) kroki danego miejsca, gdy gracz pierwszy raz tam zajrzy, 3) raz na parę minut w wiosce Helga pyta, czy pokazać kolejną.
    KAŻDA NOWA FUNKCJA W GRZE DOSTAJE TU KROK. Wystarczy dopisać wiersz do R: gracz, który resztę już widział, zobaczy tylko ten nowy.
    Lekcja: [nazwa, zaproszenie Helgi, [kroki]]. Krok: [stały identyfikator, tytuł, tekst, co podświetlić (pierwszy widoczny selektor), dokąd przejść]. Identyfikatorów nie zmieniamy.
