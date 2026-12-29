@@ -354,7 +354,6 @@ Prawo ►|Right ►|Høyre ►|Dešinėn ►
 ◄ Lewo|◄ Left|◄ Venstre|◄ Kairėn
 Proca na wrony|Crow Slingshot|Kråkesprettert|Laidynė varnoms
 Produkcja na godzinę ({a}): # → #|Production per hour ({a}): # → #|Produksjon per time ({a}): # → #|Gamyba per valandą ({a}): # → #
-Dziś było już # najazdów, więc łup jest mniejszy. Jutro znowu będzie pełny.|You have already done # raids today, so the loot is smaller. It will be full again tomorrow.|Du har allerede gjort # plyndringer i dag, så byttet er mindre. I morgen er det fullt igjen.|Šiandien jau buvo # antpuolių, todėl grobis mažesnis. Rytoj jis vėl bus pilnas.
 Pozwala dalej rozbudowywać osadę|Lets you keep expanding the village|Lar deg bygge landsbyen videre|Leidžia toliau plėsti kaimą
 Przeciągnij kartę|Drag a card|Dra et kort|Nutempk kortą
 Przegoń niedźwiedzia|Chase the bear away|Jag bort bjørnen|Išvyk lokį
@@ -2093,7 +2092,6 @@ Mam jeszcze parę drobnych rad. Posłuchasz?|I have a few more small tips. Will 
 Babcia Helga pokazuje grę po trochu, gdy pierwszy raz gdzieś zajrzysz.|Granny Helga shows you the game bit by bit, the first time you look somewhere.|Bestemor Helga viser deg spillet litt etter litt, første gang du ser innom et sted.|Močiutė Helga rodo žaidimą po truputį, kai kur nors užsuki pirmą kartą.
 Zostało napadów: #|Raids left: #|Angrep igjen: #|Liko antpuolių: #
 Załoga odpoczywa|The crew is resting|Mannskapet hviler|Įgula ilsisi
-Kolejne o|More at|Flere klokka|Kiti nuo
 Załoga odpoczywa. Nowe napady otwierają się dwa razy dziennie.|The crew is resting. New raids open twice a day.|Mannskapet hviler. Nye angrep åpner to ganger om dagen.|Įgula ilsisi. Nauji antpuoliai atsiveria du kartus per dieną.
 Tu napadniesz na osadę prawdziwego gracza i zabierzesz część jego surowców. Im silniejszy rywal, tym więcej trofeów. Nowe napady dostajesz rano i w południe. Przeciwnika możesz kilka razy zmienić.|Here you raid a real player's village and take some of their resources. The stronger the rival, the more trophies you get. New raids open in the morning and at noon. You can change the opponent a few times.|Her angriper du landsbyen til en ekte spiller og tar noen av ressursene. Jo sterkere motstander, desto flere trofeer. Nye angrep åpner om morgenen og midt på dagen. Du kan bytte motstander noen ganger.|Čia užpulsi tikro žaidėjo kaimą ir pasiimsi dalį jo išteklių. Kuo stipresnis varžovas, tuo daugiau trofėjų. Nauji antpuoliai atsiveria ryte ir vidurdienį. Priešininką gali kelis kartus pakeisti.
 Poszukamy prawdziwego gracza. Wygrana to #% jego surowców i trofea: im silniejszy rywal, tym więcej. Przegrana to # trofeów.|We'll look for a real player. A win gives #% of their resources and trophies: the stronger the rival, the more. A loss costs # trophies.|Vi leter etter en ekte spiller. Seier gir #% av ressursene og trofeer: jo sterkere motstander, desto flere. Tap gir # trofeer.|Ieškosime tikro žaidėjo. Pergalė duoda #% jo išteklių ir trofėjų: kuo stipresnis varžovas, tuo daugiau. Pralaimėjus: # trofėjai.
@@ -2158,10 +2156,8 @@ Druga osoba padła! Stań obok niej, żeby ją podnieść.|The other person is d
 Druga osoba wyszła. Grasz dalej sam.|The other person left. You play on alone.|Den andre dro. Du spiller videre alene.|Kitas žaidėjas išėjo. Žaidi toliau vienas.
 Zwycięstwo! Otwórzcie skrzynię, a potem oboje stańcie w kręgu runicznym.|Victory! Open the chest, then both stand in the rune circle.|Seier! Åpne kisten, og stå så begge i runesirkelen.|Pergalė! Atidarykite skrynią, tada abu stokite į runų ratą.
 Dziś już bez trofeów|No more trophies today|Ingen flere trofeer i dag|Šiandien trofėjų nebebus
-Masz komplet: # wygranych. Następne od|You have the full set: # wins. More from|Du har fullt sett: # seire. Flere fra|Surinkai visas: # pergales. Kiti nuo
 Ten gracz ma tarczę, więc surowców mu nie zabierzesz. Dostaniesz tylko doświadczenie.|This player has a shield, so you can't take their resources. You'll only get experience.|Denne spilleren har skjold, så du kan ikke ta ressursene. Du får bare erfaring.|Šis žaidėjas turi skydą, todėl jo išteklių neatimsi. Gausi tik patirties.
 Inny przeciwnik (zostało: #)|Another opponent (# left)|En annen motstander (# igjen)|Kitas priešininkas (liko: #)
-Zmiany przeciwnika wrócą o 6:00|Opponent changes return at 6:00|Bytte av motstander kommer tilbake kl. 6:00|Priešininko keitimai grįš 6:00
 Zmiany przeciwnika na dziś się skończyły.|No more opponent changes today.|Ingen flere bytter av motstander i dag.|Šiandien priešininko keitimų nebeliko.
 Nie ma teraz nikogo innego.|There's no one else right now.|Det er ingen andre akkurat nå.|Šiuo metu nieko kito nėra.
 Odwiedziny potrzebują widoku 3D|Visits need the 3D view|Besøk krever 3D-visning|Lankymuisi reikia 3D vaizdo
@@ -2169,4 +2165,14 @@ Do tej osady nie masz wstępu.|You can't enter this village.|Du har ikke adgang 
 Wróć do siebie|Back to mine|Hjem til meg|Grįžti pas save
 Odwiedź osadę|Visit village|Besøk landsbyen|Aplankyti kaimą
 Poziom #, chata jarla: #|Level #, Jarl's hall: #|Nivå #, jarlens hall: #|Lygis #, jarlo troba: #
+Kolejne za|More in|Flere om|Kiti po
+Masz komplet: # wygranych. Następne za|You have the full set: # wins. More in|Du har fullt sett: # seire. Flere om|Surinkai visas: # pergales. Kiti po
+Kolejne zmiany za|More changes in|Flere bytter om|Kiti keitimai po
+Łup z rewanżu: #%|Rematch loot: #%|Bytte fra omkamp: #%|Revanšo grobis: #%
+Cały wróci za|Full again in|Fullt igjen om|Vėl visas po
+Każdy kolejny dziś da o #% mniej|Each next one today gives #% less|Hver neste i dag gir #% mindre|Kiekvienas kitas šiandien duos #% mažiau
+To kolejny rewanż dzisiaj, więc łup był mniejszy: #%. O północy znowu będzie cały.|Another rematch today, so the loot was smaller: #%. At midnight it will be full again.|Enda en omkamp i dag, så byttet var mindre: #%. Ved midnatt er det fullt igjen.|Dar vienas revanšas šiandien, todėl grobis buvo mažesnis: #%. Vidurnaktį jis vėl bus visas.
+Następny rewanż dziś da trochę mniejszy łup. O północy znowu będzie cały.|The next rematch today will give slightly less loot. At midnight it will be full again.|Neste omkamp i dag gir litt mindre bytte. Ved midnatt er det fullt igjen.|Kitas revanšas šiandien duos truputį mažiau grobio. Vidurnaktį jis vėl bus visas.
+około # min|about # min|omtrent # min|apie # min
+Pokonanego jarla możesz złupić jeszcze raz. Każdy kolejny rewanż tego dnia daje trochę mniej łupu, a o północy łup znowu jest cały.|You can loot a beaten jarl again. Each further rematch that day gives a little less loot, and at midnight the loot is full again.|Du kan plyndre en slått jarl en gang til. Hver ny omkamp samme dag gir litt mindre bytte, og ved midnatt er byttet fullt igjen.|Nugalėtą jarlą gali apiplėšti dar kartą. Kiekvienas kitas revanšas tą dieną duoda truputį mažiau grobio, o vidurnaktį grobis vėl visas.
 `.trim().split('\n').map(l=>l.split('|'));
