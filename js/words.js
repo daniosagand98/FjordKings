@@ -1934,4 +1934,19 @@ Pierwsze masz od 4. poziomu chaty, kolejne od 6., 9. i 12.|The first opens at ha
 W kuźni wzmocnisz noszone przedmioty nawet do +10.|In the smithy you can strengthen worn items up to +10.|I smia kan du styrke utstyret du bærer, helt til +10.|Kalvėje gali sustiprinti dėvimus daiktus net iki +10.
 Do obrony|To the defence|Til forsvaret|Į gynybą
 obrona osady #%|village defence #%|landsbyens forsvar #%|gyvenvietės gynyba #%
+Jesteś offline|You are offline|Du er frakoblet|Esi neprisijungęs
+Możesz tylko oglądać osadę.|You can only look at your village.|Du kan bare se på landsbyen.|Gali tik apžiūrėti gyvenvietę.
+Połącz się z internetem, żeby grać.|Connect to the internet to play.|Koble til internett for å spille.|Prisijunk prie interneto, kad žaistum.
+Znowu online!|Back online!|Tilkoblet igjen!|Vėl prisijungta!
+Zorza nad fiordem: #% do ataku na jarlów|Aurora over the fjord: #% attack on jarls|Nordlys over fjorden: #% angrep på jarler|Pašvaistė virš fjordo: #% puolimui prieš jarlus
+Zorza nad fiordem! #% do ataku na jarlów|Aurora over the fjord! #% attack on jarls|Nordlys over fjorden! #% angrep på jarler|Pašvaistė virš fjordo! #% puolimui prieš jarlus
+Do jutra masz #% do ataku na jarlów.|You have #% attack on jarls until tomorrow.|Du har #% angrep på jarler til i morgen.|Iki rytojaus turi #% puolimui prieš jarlus.
+Zorza i premia do ataku|Aurora and attack bonus|Nordlys og angrepsbonus|Pašvaistė ir puolimo premija
+Zorza sprzyja odważnym!|The aurora favours the brave!|Nordlyset er med de modige!|Pašvaistė palanki drąsiems!
+Zorza daje #% do ataku|Aurora gives #% attack|Nordlys gir #% angrep|Pašvaistė duoda #% puolimui
+Gdy zorza jest nad fiordem, twoja załoga bije jarlów mocniej. Damy ci znać powiadomieniem.|When the aurora is over the fjord, your crew hits jarls harder. We will notify you.|Når nordlyset er over fjorden, slår mannskapet jarler hardere. Du får et varsel.|Kai pašvaistė virš fjordo, tavo įgula stipriau muša jarlus. Pranešime tau.
+Gramy tylko online|Online only|Bare på nett|Tik prisijungus
+Bez internetu możesz oglądać osadę. Dzięki temu trudniej oszukiwać.|Without internet you can look at your village. This makes cheating harder.|Uten internett kan du se på landsbyen. Da blir det vanskeligere å jukse.|Be interneto gali apžiūrėti gyvenvietę. Taip sunkiau sukčiauti.
+Karty bronią osady|Cards defend your village|Kort forsvarer landsbyen|Kortos gina gyvenvietę
+Od 4. poziomu chaty wybrane karty same biją napastników.|From hall level 4, chosen cards fight attackers on their own.|Fra hallnivå 4 slåss utvalgte kort mot angripere selv.|Nuo 4 menės lygio pasirinktos kortos pačios muša užpuolikus.
 `.trim().split('\n').map(l=>l.split('|'));
