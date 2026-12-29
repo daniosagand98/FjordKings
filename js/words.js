@@ -570,9 +570,9 @@ Zajęte!|Occupied!|Opptatt!|Užimta!
 Zaklęcia|Spells|Trylleformler|Burtai
 Zaklęcia silniejsze o #%|Spells #% stronger|Trylleformler #% sterkere|Burtai #% stipresni
 Zaklęcie. Leczy twoich i na # sekund mocno ich przyspiesza.|A spell. Heals your units and speeds them up a lot for # seconds.|Trylleformel. Helbreder dine og gir dem mye fart i # sekunder.|Burtas. Gydo saviškius ir # sekundėms stipriai pagreitina.
-Zaklęcie. Trafia trzy najtwardsze cele w okolicy i na chwilę je ogłusza.|A spell. Hits the three toughest targets nearby and briefly stuns them.|Trylleformel. Treffer de tre tøffeste målene i området og lammer dem et øyeblikk.|Burtas. Pataiko į tris kiečiausius taikinius apylinkėje ir trumpam apsvaigina.
-Zaklęcie. Zamraża wrogów i wieże na # sekundy.|A spell. Freezes enemies and towers for # seconds.|Trylleformel. Fryser fiender og tårn i # sekunder.|Burtas. Sušaldo priešus ir bokštus # sekundėms.
-Zaklęcie. Śmierdzący ostrzał całej okolicy.|A spell. A smelly bombardment of the whole area.|Trylleformel. Stinkende bombardement av hele området.|Burtas. Dvokiantis visos apylinkės apšaudymas.
+Zaklęcie. Trafia trzy najtwardsze cele w okolicy i na chwilę je ogłusza. Nie rani chaty, dopóki stoi brama.|A spell. Hits the three toughest targets nearby and briefly stuns them. Cannot hurt the hall while the gate stands.|Trylleformel. Treffer de tre tøffeste målene i området og lammer dem et øyeblikk. Skader ikke hallen så lenge porten står.|Burtas. Pataiko į tris kiečiausius taikinius apylinkėje ir trumpam apsvaigina. Nežaloja menės, kol stovi vartai.
+Zaklęcie. Zamraża wrogów i wieże na # sekundy. Nie rani chaty, dopóki stoi brama.|A spell. Freezes enemies and towers for # seconds. Cannot hurt the hall while the gate stands.|Trylleformel. Fryser fiender og tårn i # sekunder. Skader ikke hallen så lenge porten står.|Burtas. Sušaldo priešus ir bokštus # sekundėms. Nežaloja menės, kol stovi vartai.
+Zaklęcie. Śmierdzący ostrzał całej okolicy. Nie rani chaty, dopóki stoi brama.|A spell. A smelly bombardment of the whole area. Cannot hurt the hall while the gate stands.|Trylleformel. Stinkende bombardement av hele området. Skader ikke hallen så lenge porten står.|Burtas. Dvokiantis visos apylinkės apšaudymas. Nežaloja menės, kol stovi vartai.
 Zakład z karczmy. Regulaminu brak.|A tavern bet. There are no rules.|Et veddemål fra vertshuset. Ingen regler.|Smuklės lažybos. Taisyklių nėra.
 Zamieć|Blizzard|Snøstorm|Pūga
 Zamieć z Kominka|Fireplace Blizzard|Snøstorm fra peisen|Pūga iš židinio
@@ -667,7 +667,7 @@ poziom #|level #|nivå #|# lygis
 prawa ścieżka|right path|høyre sti|dešinysis takas
 prawa ścieżka przy plaży|right path by the beach|høyre sti ved stranden|dešinysis takas prie paplūdimio
 prawe podejście do bramy|right approach to the gate|høyre vei mot porten|dešinysis kelias prie vartų
-przeciągasz w dowolne miejsce na wyspie.|can be dragged anywhere on the island.|kan dras hvor som helst på øya.|gali nutempti bet kur saloje.
+przeciągasz w dowolne miejsce na wyspie. Głównej chaty nie zranią, dopóki stoi brama.|can be dragged anywhere on the island. They cannot hurt the main hall while the gate stands.|kan dras hvor som helst på øya. De skader ikke hovedhallen så lenge porten står.|gali nutempti bet kur saloje. Pagrindinės menės jie nežaloja, kol stovi vartai.
 przez # sekundy po wejściu o #% mniej obrażeń|for # seconds after entering #% less damage|i # sekunder etter ankomst #% mindre skade|# sekundes po pasirodymo #% mažiau žalos
 pusto|empty|tomt|tuščia
 północnego przeciągu|of the Northern Draught|fra nordlig trekk|šiaurinio skersvėjo
@@ -1093,7 +1093,7 @@ Obrona wytrzymała, zniszczenia: #%|The defense held, destruction: #%|Forsvaret 
 Za udaną obronę:|For a successful defense:|For vellykket forsvar:|Už sėkmingą gynybą:
 trofeów|trophies|trofeer|trofėjų
 Czekam, aż przyjmie wyzwanie. Ma na to # minuty.|Waiting for them to accept. They have # minutes.|Venter på svar. Vennen har # minutter.|Laukiu, kol priims iššūkį. Tam yra # minutės.
-Nie tym razem. Może właśnie doi kozę.|Not this time. Maybe they're milking a goat.|Ikke denne gangen. Kanskje geita må melkes.|Ne šį kartą. Gal kaip tik melžia ožką.
+Brak odpowiedzi. Może właśnie doi kozę.|No answer. Maybe they're milking a goat.|Ingen svar. Kanskje geita må melkes.|Jokio atsakymo. Gal kaip tik melžia ožką.
 Trudno|Oh well|Synd|Gaila
 Obaj atakujecie taką samą osadę, z własną talią i równymi siłami. Kto pierwszy zburzy chatę, ten wygrywa.|You both attack the same village, with your own decks and equal strength. First to destroy the hall wins.|Dere angriper samme landsby, med egne kortstokker og lik styrke. Den som først river hallen, vinner.|Abu puolate tokį patį kaimą savo kaladėmis ir lygiomis jėgomis. Laimi tas, kas pirmas sugriauna namą.
 Nie teraz|Not now|Ikke nå|Ne dabar
@@ -1573,7 +1573,7 @@ Z każdym ciosem macha szybciej. Stań z boku.|Swings faster with every hit. Sta
 Płacą od sztuki!|They pay per piece!|Jeg får betalt per stykk!|Moka už vienetą!
 Drwal|Lumberjack|Tømmerhugger|Medkirtys
 Kiszonka Wujka|Uncle's Pickles|Onkels sylteagurker|Dėdės raugintos daržovės
-Zaklęcie. Przez # sekund rani okolicę, a wieże strzelają o połowę wolniej, bo zatykają nosy.|Spell. Hurts the area for # seconds, and towers shoot half as fast because they hold their noses.|Trylleformel. Skader området i # sekunder, og tårnene skyter halvparten så fort fordi de holder seg for nesen.|Burtas. # sekundes žaloja aplinką, o bokštai šaudo perpus lėčiau, nes užsikimšę nosis.
+Zaklęcie. Przez # sekund rani okolicę, a wieże strzelają o połowę wolniej, bo zatykają nosy. Nie rani chaty, dopóki stoi brama.|Spell. Hurts the area for # seconds, and towers shoot half as fast because they hold their noses. Cannot hurt the hall while the gate stands.|Trylleformel. Skader området i # sekunder, og tårnene skyter halvparten så fort fordi de holder seg for nesen. Skader ikke hallen så lenge porten står.|Burtas. # sekundes žaloja aplinką, o bokštai šaudo perpus lėčiau, nes užsikimšę nosis. Nežaloja menės, kol stovi vartai.
 Kiszonka|Pickles|Sylteagurk|Raugas
 Ul na Patyku|Beehive on a Stick|Bikube på pinne|Avilys ant pagalio
 Budynek. Co # sekund wylatują z niego dwie pszczoły.|Building. Two bees fly out of it every # seconds.|Bygning. Hvert #. sekund flyr det ut to bier.|Pastatas. Kas # sekundes iš jo išskrenda dvi bitės.
@@ -1623,14 +1623,14 @@ Wieże w jej pobliżu strzelają o #% wolniej. Ze strachu.|Towers near her shoot
 A ręce umyte?|Did you wash your hands?|Har du vasket hendene?|O rankas nusiplovei?
 Teściowa|Mother-in-Law|Svigermor|Uošvė
 Młot z Wypożyczalni|Rented Hammer|Leid hammer|Išsinuomotas kūjis
-Zaklęcie. Jeden potężny cios w jeden budynek. Kaucja przepadła.|Spell. One mighty blow to one building. The deposit is gone.|Trylleformel. Ett kraftig slag mot én bygning. Depositumet er tapt.|Burtas. Vienas galingas smūgis į vieną pastatą. Užstatas prarastas.
+Zaklęcie. Jeden potężny cios w jeden budynek. Kaucja przepadła. Nie rani chaty, dopóki stoi brama.|Spell. One mighty blow to one building. The deposit is gone. Cannot hurt the hall while the gate stands.|Trylleformel. Ett kraftig slag mot én bygning. Depositumet er tapt. Skader ikke hallen så lenge porten står.|Burtas. Vienas galingas smūgis į vieną pastatą. Užstatas prarastas. Nežaloja menės, kol stovi vartai.
 Młot|Hammer|Hammer|Kūjis
 Piernikowy Olbrzym|Gingerbread Giant|Pepperkakekjempen|Meduolinis milžinas
 Gdy się pokruszy, zostają po nim cztery mniejsze pierniki. Też złe.|When he crumbles, four smaller gingerbread men remain. Angry too.|Når han smuldrer, blir det fire mindre pepperkaker igjen. Også de er sinte.|Kai sutrupa, lieka keturi mažesni meduoliai. Irgi pikti.
 Kto mnie ugryzł?!|Who bit me?!|Hvem bet meg?!|Kas man įkando?!
 Piernik|Gingerbread|Pepperkake|Meduolis
 Kraken z Wanny|Bathtub Kraken|Kraken i badekaret|Krakenas iš vonios
-Zaklęcie. Macki przez # sekund okładają okolicę, a trafione wieże na chwilę zastygają.|Spell. Tentacles pound the area for # seconds, and towers they hit freeze for a moment.|Trylleformel. Tentakler slår løs på området i # sekunder, og tårn som blir truffet, stivner et øyeblikk.|Burtas. Čiuptuvai # sekundes talžo aplinką, o pataikyti bokštai akimirkai sustingsta.
+Zaklęcie. Macki przez # sekund okładają okolicę, a trafione wieże na chwilę zastygają. Nie rani chaty, dopóki stoi brama.|Spell. Tentacles pound the area for # seconds, and towers they hit freeze for a moment. Cannot hurt the hall while the gate stands.|Trylleformel. Tentakler slår løs på området i # sekunder, og tårn som blir truffet, stivner et øyeblikk. Skader ikke hallen så lenge porten står.|Burtas. Čiuptuvai # sekundes talžo aplinką, o pataikyti bokštai akimirkai sustingsta. Nežaloja menės, kol stovi vartai.
 Kraken|Kraken|Kraken|Krakenas
 Norna z Nożyczkami|Norn with Scissors|Norne med saks|Norna su žirklėmis
 Przecina nić losu. Cel, któremu została jedna piąta życia, pada od razu.|Cuts the thread of fate. A target with a fifth of its health left falls at once.|Klipper skjebnetråden. Et mål med en femtedel av livet igjen faller med en gang.|Kerpa likimo siūlą. Taikinys, kuriam liko penktadalis gyvybės, krinta iškart.
@@ -2013,4 +2013,12 @@ Wersja testowa. Zostaje # twoich ostatnich ataków i # napadów na ciebie.|Test 
 Walki w kronice|Battles in the chronicle|Kamper i krøniken|Kovos kronikoje
 Obejrzysz napady na ciebie i swoje ataki, wygrane i przegrane. Wejdź w Ustawienia, Kronika osady. To wersja testowa.|Watch raids on you and your own attacks, won and lost. Go to Settings, Village chronicle. This is a test version.|Se angrep på deg og dine egne angrep, vunnet og tapt. Gå til Innstillinger, Landsbyens krønike. Dette er en testversjon.|Žiūrėk antpuolius prieš tave ir savo puolimus, laimėtus ir pralaimėtus. Eik į Nustatymai, Kaimo kronika. Tai bandomoji versija.
 Otwórz kronikę|Open chronicle|Åpne krøniken|Atidaryti kroniką
+Wyzwanie odrzucone.|Challenge declined.|Utfordringen ble avslått.|Iššūkis atmestas.
+Może właśnie doi kozę.|Maybe they're milking a goat.|Kanskje geita må melkes.|Gal kaip tik melžia ožką.
+Zaproszenie odrzucone|Invitation declined|Invitasjonen ble avslått|Kvietimas atmestas
+Zaproszenie odrzucone: {a}|Invitation declined: {a}|Invitasjonen ble avslått: {a}|Kvietimas atmestas: {a}
+Brak odpowiedzi|No answer|Ingen svar|Jokio atsakymo
+Brak odpowiedzi: {a}|No answer: {a}|Ingen svar: {a}|Jokio atsakymo: {a}
+Brama chroni chatę!|The gate protects the hall!|Porten beskytter hallen!|Vartai saugo menę!
+Spichlerz jest pełny. Wydaj trochę łososi.|The granary is full. Spend some salmon.|Kornlageret er fullt. Bruk litt laks.|Klėtis pilna. Išleisk šiek tiek lašišų.
 `.trim().split('\n').map(l=>l.split('|'));
