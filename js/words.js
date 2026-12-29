@@ -2101,37 +2101,11 @@ Silniejszy od ciebie|Stronger than you|Sterkere enn deg|Stipresnis už tave
 Słabszy od ciebie|Weaker than you|Svakere enn deg|Silpnesnis už tave
 Równy przeciwnik|An even match|Jevnbyrdig motstander|Lygus varžovas
 Trofea za wygraną:|Trophies for a win:|Trofeer for seier:|Trofėjai už pergalę:
-Drugi topór|Second axe|Ekstra øks|Antras kirvis
-Rzucasz jeden topór więcej, każdy trochę słabszy.|You throw one more axe, each a little weaker.|Du kaster én øks til, hver litt svakere.|Meti vienu kirviu daugiau, kiekvienas truputį silpnesnis.
-Topory na boki|Side axes|Økser til sidene|Kirviai į šonus
-Dwa dodatkowe topory lecą ukosem.|Two extra axes fly at an angle.|To ekstra økser flyr på skrå.|Du papildomi kirviai skrieja įstrižai.
-Rykoszet|Ricochet|Rikosjett|Rikošetas
-Topór odbija się do następnego wroga.|The axe bounces to the next enemy.|Øksa spretter til neste fiende.|Kirvis atšoka į kitą priešą.
-Szybka ręka|Quick hand|Rask hånd|Greita ranka
-Rzucasz szybciej.|You throw faster.|Du kaster raskere.|Meti greičiau.
-Ostrzejszy topór|Sharper axe|Skarpere øks|Aštresnis kirvis
-Mocniejsze ciosy.|Stronger hits.|Hardere slag.|Stipresni smūgiai.
-Więcej życia, od razu trochę leczy.|More health, and heals a bit right away.|Mer liv, og leger litt med en gang.|Daugiau gyvybės, iškart truputį gydo.
-Rosół od Helgi|Helga's broth|Helgas buljong|Helgos sultinys
-Leczy połowę życia.|Heals half your health.|Leger halvparten av livet.|Atstato pusę gyvybės.
-Płonące ostrze|Burning blade|Brennende egg|Liepsnojanti geležtė
-Trafiony wróg płonie.|A hit enemy burns.|En truffet fiende brenner.|Pataikytas priešas dega.
-Zimny trzonek|Cold handle|Kaldt skaft|Šaltas kotas
-Trafiony wróg chodzi wolniej.|A hit enemy walks slower.|En truffet fiende går saktere.|Pataikytas priešas juda lėčiau.
-Lekkie buty|Light boots|Lette støvler|Lengvi batai
-Biegasz szybciej.|You run faster.|Du løper raskere.|Bėgi greičiau.
-Latająca tarcza|Flying shield|Flyvende skjold|Skraidantis skydas
-Krąży wokół ciebie i uderza wrogów.|It circles around you and hits enemies.|Den svever rundt deg og treffer fiender.|Sukasi aplink tave ir smogia priešams.
-Szczęśliwa ręka|Lucky hand|Heldig hånd|Laiminga ranka
-Czasem cios jest dwa razy mocniejszy.|Sometimes a hit is twice as strong.|Noen ganger er slaget dobbelt så hardt.|Kartais smūgis dvigubai stipresnis.
-Wybierz dar|Choose a gift|Velg en gave|Pasirink dovaną
 Wracasz do domu?|Going home?|Vil du dra hjem?|Grįžti namo?
 Zabierzesz wszystko, co już masz. Gdy padniesz w walce, stracisz połowę.|You keep everything you have so far. If you fall in battle, you lose half.|Du beholder alt du har nå. Faller du i kamp, mister du halvparten.|Pasiimsi viską, ką jau turi. Jei krisi kovoje, prarasi pusę.
 Wracam|Go home|Dra hjem|Grįžtu
 Gram dalej|Keep playing|Spill videre|Žaidžiu toliau
 Przerwij wyprawę|Stop the quest|Avbryt ferden|Nutraukti žygį
-Zwycięstwo! Otwórz skrzynię i wyjdź bramą.|Victory! Open the chest and leave through the gate.|Seier! Åpne kisten og gå ut gjennom porten.|Pergalė! Atidaryk skrynią ir išeik pro vartus.
-Przeciągnij palcem, żeby iść. Zatrzymaj się, a bohater sam zaatakuje.|Drag your finger to walk. Stop, and the hero attacks on his own.|Dra fingeren for å gå. Stopp, så angriper helten selv.|Brauk pirštu, kad eitum. Sustok, ir herojus pats puls.
 Przedmiot!|An item!|En gjenstand!|Daiktas!
 Pokonany|Defeated|Beseiret|Nugalėtas
 Powrót do domu|Back home|Hjem igjen|Grįžimas namo
@@ -2144,5 +2118,18 @@ Poziom łatwy|Easy level|Lett nivå|Lengvas lygis
 Poziom średni|Medium level|Middels nivå|Vidutinis lygis
 Poziom trudny|Hard level|Vanskelig nivå|Sunkus lygis
 Zagraj w wyprawę|Play a quest|Spill en ferd|Žaisk žygį
-Możesz też pójść sam. Idziesz palcem, a gdy staniesz, bohater rzuca toporem. Rąb drzewa, zbieraj żelazo i otwieraj skrzynie. Im trudniejszy poziom, tym większy łup.|You can also go yourself. Walk with your finger, and when you stop, the hero throws his axe. Chop trees, gather iron and open chests. The harder the level, the bigger the loot.|Du kan også gå selv. Gå med fingeren, og når du stopper, kaster helten øksa. Hogg trær, samle jern og åpne kister. Jo vanskeligere nivå, desto større bytte.|Gali eiti ir pats. Eik pirštu, o kai sustoji, herojus meta kirvį. Kirsk medžius, rink geležį ir atidaryk skrynias. Kuo sunkesnis lygis, tuo didesnis grobis.
+Możesz też pójść sam w dziki las. Szukaj drogi do szefa, zbieraj drewno, rudę i skrzynie. Gdy zapadnie noc, pilnuj pochodni i rozpalaj ogniska.|You can also go into the wild forest yourself. Find the way to the boss, gather wood, ore and chests. When night falls, watch your torch and light campfires.|Du kan også gå inn i villskogen selv. Finn veien til sjefen, samle ved, malm og kister. Når natten kommer, pass på fakkelen og tenn bål.|Gali ir pats eiti į laukinį mišką. Rask kelią pas vadą, rink medieną, rūdą ir skrynias. Kai sutemsta, saugok deglą ir kurk laužus.
+Rozpal ognisko|Light a campfire|Tenn bål|Užkurti laužą
+Unik|Dodge|Unna|Išsisukti
+Legowisko|The Lair|Hiet|Guolis
+Skarbiec|Treasure glade|Skattkammeret|Lobynas
+Stare ognisko|Old campfire|Gammelt bål|Sena laužavietė
+Baran Wódz|Chief Ram|Høvdingværen|Avinas Vadas
+Ogrzej się. Ogień leczy i rozpala pochodnię.|Warm up. The fire heals you and relights your torch.|Varm deg. Bålet leger deg og tenner fakkelen igjen.|Sušilk. Ugnis gydo ir vėl uždega deglą.
+Chodź palcem. Bohater sam rzuca toporem, a gdy stoi, rzuca szybciej.|Walk with your finger. The hero throws his axe on his own, and faster when standing still.|Gå med fingeren. Helten kaster øksa selv, og raskere når han står stille.|Eik pirštu. Herojus pats meta kirvį, o stovėdamas meta greičiau.
+Stań przy drzewie, rudzie albo skrzyni, a bohater weźmie się do roboty.|Stand by a tree, ore or a chest and the hero gets to work.|Stå ved et tre, malm eller en kiste, så setter helten i gang.|Sustok prie medžio, rūdos ar skrynios, ir herojus imsis darbo.
+Robi się ciemno. Drewno podsyca pochodnię, a ognisko leczy.|It's getting dark. Wood feeds your torch, and a campfire heals.|Det blir mørkt. Ved holder fakkelen i live, og et bål leger.|Temsta. Mediena palaiko deglą, o laužas gydo.
+Pochodnia gaśnie! Zetnij drzewo albo rozpal ognisko.|Your torch is dying! Chop a tree or light a campfire.|Fakkelen slukner! Hogg et tre eller tenn bål.|Deglas gęsta! Nukirsk medį arba užkurk laužą.
+Coś cię gryzie w ciemności! Potrzebujesz ognia.|Something is biting you in the dark! You need fire.|Noe biter deg i mørket! Du trenger ild.|Kažkas tau kanda tamsoje! Tau reikia ugnies.
+Zwycięstwo! Otwórz skrzynię, a potem stań w kręgu runicznym.|Victory! Open the chest, then stand in the rune circle.|Seier! Åpne kisten, og stå så i runesirkelen.|Pergalė! Atidaryk skrynią, tada stok į runų ratą.
 `.trim().split('\n').map(l=>l.split('|'));

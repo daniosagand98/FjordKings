@@ -12,7 +12,7 @@ window.SAM0=E=>{const R=[
  ['hel','Moje prośby','Tu czekam z zadaniami i płacę surowcami. Na początek wystarczy! Złota kropka pokaże ci, gdzie mam jeszcze coś do pokazania.','#goal','osada']]],
 ['Wyprawy','Bohater się nudzi. Wyślemy go na wyprawę?',[
  ['wyp','Wyprawy','Wyślij bohatera na wyprawę. Kosztuje to miód, który sam się uzupełnia. Bohater wraca z doświadczeniem, a czasem z przedmiotem.','#v-wyprawy .card:has([data-q])|#v-wyprawy .card:has(#qe)','wyprawy'],
- ['wyg','Zagraj w wyprawę','Możesz też pójść sam. Idziesz palcem, a gdy staniesz, bohater rzuca toporem. Rąb drzewa, zbieraj żelazo i otwieraj skrzynie. Im trudniejszy poziom, tym większy łup.','#v-wyprawy [data-qg]|#v-wyprawy .card:has(#qe)','wyprawy']]],
+ ['wyg','Zagraj w wyprawę','Możesz też pójść sam w dziki las. Szukaj drogi do szefa, zbieraj drewno, rudę i skrzynie. Gdy zapadnie noc, pilnuj pochodni i rozpalaj ogniska.','#v-wyprawy [data-qg]|#v-wyprawy .card:has(#qe)','wyprawy']]],
 ['Talia','Chcesz zobaczyć, kto popłynie z tobą na najazd?',[
  ['kar','Twoja talia','Na najazd płynie osiem kart. Dotknij karty, żeby przeczytać, co robi, ulepszyć ją albo wymienić na inną.','#v-talia .deck','talia'],
  ['odb','Nowe karty','Kolejne karty odblokujesz, gdy rozbudujesz chatę jarla. Kuźnia pozwala ulepszać karty na wyższe poziomy.','#v-talia .deck ~ .deck','talia']]],
