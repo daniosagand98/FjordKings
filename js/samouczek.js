@@ -12,14 +12,16 @@ window.SAM0=E=>{const R=[
  ['hel','Moje prośby','Tu czekam z zadaniami i płacę surowcami. Na początek wystarczy! Złota kropka pokaże ci, gdzie mam jeszcze coś do pokazania.','#goal','osada']]],
 ['Wyprawy','Bohater się nudzi. Wyślemy go na wyprawę?',[
  ['wyp','Wyprawy','Wyślij bohatera na wyprawę. Kosztuje to miód, który sam się uzupełnia. Bohater wraca z doświadczeniem, a czasem z przedmiotem.','#v-wyprawy .card:has([data-q])|#v-wyprawy .card:has(#qe)','wyprawy'],
- ['wyg','Zagraj w wyprawę','Możesz też pójść sam w dziki las. Szukaj drogi do szefa, zbieraj drewno, rudę i skrzynie. Gdy zapadnie noc, pilnuj pochodni i rozpalaj ogniska.','#v-wyprawy [data-qg]|#v-wyprawy .card:has(#qe)','wyprawy']]],
+ ['wyg','Zagraj w wyprawę','Możesz też pójść sam w dziki las. Szukaj drogi do szefa, zbieraj drewno, rudę i skrzynie. Gdy zapadnie noc, pilnuj pochodni i rozpalaj ogniska.','#v-wyprawy [data-qg]|#v-wyprawy .card:has(#qe)','wyprawy'],
+ ['joy','Joystick i guziki','Palcem prowadzisz bohatera, a guzikami robisz unik i rozpalasz ognisko. Jeśli wolisz odwrotnie, w Ustawieniach, w dziale Wyprawy, przełożysz joystick na prawą stronę.','#v-wyprawy [data-qg]|#v-wyprawy .card:has(#qe)','wyprawy'],
+ ['raz','Wyprawa we dwóch','Zaproś znajomego, który jest teraz w grze. Na następną polanę przejdziecie, gdy oboje staniecie przy tym samym wyjściu. Jeśli jedno padnie, drugie podniesie je, stojąc obok.','#v-wyprawy [data-qz]|#v-wyprawy .card:has(#qe)','wyprawy']]],
 ['Talia','Chcesz zobaczyć, kto popłynie z tobą na najazd?',[
  ['kar','Twoja talia','Na najazd płynie osiem kart. Dotknij karty, żeby przeczytać, co robi, ulepszyć ją albo wymienić na inną.','#v-talia .deck','talia'],
  ['odb','Nowe karty','Kolejne karty odblokujesz, gdy rozbudujesz chatę jarla. Kuźnia pozwala ulepszać karty na wyższe poziomy.','#v-talia .deck ~ .deck','talia']]],
 ['Najazdy','Jarlowie sami się nie złupią. Pokazać ci, jak to się robi?',[
  ['jar','Jarlowie','Jarlowie stoją w kolejce do lania. Za pierwszą wygraną z każdym dostajesz trofea, łup i przedmiot.','#v-najazd .foe.nx','atk'],
  ['bit','Jak wygląda bitwa','Przeciągasz karty na plażę, a załoga rusza sama. Miód na kolejne karty dostajesz za zburzone budynki. Zaklęcia zranią chatę dopiero, gdy padnie brama.','#v-najazd .foe.nx [data-f]','atk'],
- ['los','Losowy gracz','Tu napadniesz na osadę prawdziwego gracza i zabierzesz część jego surowców. Im silniejszy rywal, tym więcej trofeów. Nowe napady dostajesz rano i w południe. Przeciwnika możesz kilka razy zmienić.','#los','atk'],
+ ['los','Losowy gracz','Tu napadniesz na osadę prawdziwego gracza i zabierzesz część jego surowców. Im silniejszy rywal, tym więcej trofeów. Nowe napady dostajesz o północy i w południe. Przeciwnika możesz kilka razy zmienić.','#los','atk'],
  ['rew','Rewanże','Pokonanego jarla możesz złupić jeszcze raz. Każdy kolejny rewanż tego dnia daje trochę mniej łupu, a o północy łup znowu jest cały.','#rwz','atk']]],
 ['Bohater','Masz chwilę? Pokażę ci, jak wzmocnić bohatera.',[
  ['ekw','Ekwipunek','Masz sześć miejsc na przedmioty. Dotknij miejsca, żeby zobaczyć, co nosisz i na co możesz to wymienić.','#v-hero .hw','hero'],
@@ -52,7 +54,7 @@ window.SAM0=E=>{const R=[
  ['lod','Łódź z łupem','Łup, który nie mieści się w magazynie, czeka na łodzi. Rozładujesz go, gdy zrobisz miejsce.','#panel .eff','b:lodz'],
  ['zor','Zorza','Czasem nad fiordem pojawia się zorza. Załoga bije wtedy jarlów mocniej, więc warto wtedy płynąć na najazd.','','osada'],
  ['ust','Ustawienia','Tu zmienisz język, grafikę, dźwięk i powiadomienia. Tu też możesz włączyć samouczek jeszcze raz.','#sn','osada']]]];
-const $=s=>document.querySelector(s),ALL=R.flatMap(([n,,L],r)=>L.map((k,i)=>({id:k[0],t:k[1],d:k[2],e:k[3],w:k[4],r,i,n,z:L.length}))),/* wyprawa jako gra jest na razie na próbę */AL=()=>E.gra()?ALL:ALL.filter(k=>k.id!=='wyg'),st=()=>{const S=E.S;if(S.sam?.v!==2||!Array.isArray(S.sam.o))S.sam={v:2,o:[]};return S.sam},ma=id=>st().o.includes(id);
+const $=s=>document.querySelector(s),ALL=R.flatMap(([n,,L],r)=>L.map((k,i)=>({id:k[0],t:k[1],d:k[2],e:k[3],w:k[4],r,i,n,z:L.length}))),/* wyprawa jako gra jest na razie na próbę */AL=()=>E.gra()?ALL:ALL.filter(k=>!['wyg','joy','raz'].includes(k.id)),st=()=>{const S=E.S;if(S.sam?.v!==2||!Array.isArray(S.sam.o))S.sam={v:2,o:[]};return S.sam},ma=id=>st().o.includes(id);
 /* od: kiedy ostatnio coś pokazywaliśmy, byl: ostatnie miejsce gracza, sk: odłożone na później (do końca tej gry) */let od=Date.now()-6e4,byl='osada',sk=new Set(),zap=null;let Q=null,at=0,el=null,raf=0,tg=null,ost='';
 const wid=e=>{const r=e.getBoundingClientRect();return r.width>2&&r.height>2&&getComputedStyle(e).visibility!=='hidden'};
 const cel=k=>{for(const s of k.e.split('|')){if(!s)continue;for(const e of document.querySelectorAll(s))if(wid(e))return e}return null};

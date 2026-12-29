@@ -2,7 +2,7 @@
    sam rusza swoim bohaterem i rysuje to, co przyśle gospodarz: dziesięć razy na sekundę stan wrogów i lista zdarzeń.
    RAZEM.Lacze pilnuje rozmowy: powitanie, start, stan, ruch, pożegnanie. Test bez ekranu: node analiza/wyp2.js */
 (root=>{
-const{Gra,WR}=root.WYS,KN=Object.keys(WR),r2=v=>Math.round(v*100)/100,hyp=Math.hypot,cl=(v,a,b)=>Math.max(a,Math.min(b,v));
+const{Gra,WR,nocT}=root.WYS,KN=Object.keys(WR),r2=v=>Math.round(v*100)/100,hyp=Math.hypot,cl=(v,a,b)=>Math.max(a,Math.min(b,v));
 const zaok=o=>{const q={};for(const k in o){const v=o[k];if(k==='e'||k==='o'||k==='i'||v===undefined||typeof v==='object')continue;q[k]=typeof v==='number'?r2(v):v}return q};
 /* zdarzenie z gry -> to, co leci do gościa (0: nie wysyłamy) */
 const pakZ=e=>{switch(e.k){case'polana':return{k:e.k,p:e.p,od:e.od};case'zona':return{k:e.k,q:zaok(e.q)};case'strz':return{k:e.k,p:zaok(e.p)};case'rzecz':return{k:e.k,i:zaok(e.i)};case'mam':return{k:e.k,id:e.i.id,w:e.w};case'jest':case'pada':return{k:e.k,id:e.e.id,r:KN.indexOf(e.e.k),x:r2(e.e.x),z:r2(e.e.z),m:r2(e.e.mx)};case'traf':return{k:e.k,id:e.e.id,n:e.n,x:r2(e.x),z:r2(e.z)};case'rab':case'kuj':case'drzewo':case'ruda':case'skrzynka':case'zgaslo':return{k:e.k,id:e.o.id,w:e.w};case'ognisko':return{k:e.k,o:zaok(e.o)};case'unik':return e.w===1?0:zaok(e);default:return zaok(e)}};
@@ -11,7 +11,7 @@ const stanG=(g,ev)=>{const h=g.H[0],q=g.H[1];return{t:r2(g.t),p:g.p.nr,o:g.open?
 const odGosc=(g,m)=>{const h=g.H[1];if(!h||g.over)return;if(m.p===g.p.nr&&!h.lezy){if(h.nx==null){h.x=m.x;h.z=m.z}h.nx=cl(+m.x||0,-g.A-2,g.A+2);h.nz=cl(+m.z||0,-g.B-2,g.B+2);h.ndir=+m.d||0;h.nmv=m.v?1:0}for(const a of m.a||[])if(a==='u'){if(g.unik(0,0,h))h.ut=.22}else if(a==='o')g.ognisko(h)};
 /* gość */
 class Gosc extends Gra{
- step(dt,jx=0,jz=0){if(this.over)return;this.t+=dt;this.noc=cl((this.t-14)/40,0,1);for(const h of this.H)this.idzie(h,dt,h===this.h?jx:0,h===this.h?jz:0);
+ step(dt,jx=0,jz=0){if(this.over)return;this.t+=dt;this.noc=nocT(this.t);for(const h of this.H)this.idzie(h,dt,h===this.h?jx:0,h===this.h?jz:0);
   for(const e of this.E){e.hurt=Math.max(0,e.hurt-dt);e.at=Math.max(0,e.at-dt*3);e.wt=Math.max(0,e.wt-dt);if(e.sx!=null){const k=Math.min(1,dt*(e.st>0?20:13));e.x+=(e.sx-e.x)*k;e.z+=(e.sz-e.z)*k}}
   for(const p of this.P){p.t+=dt;p.x+=p.dx*p.v*dt;p.z+=p.dz*p.v*dt;if(p.t>p.l||Math.abs(p.x)>this.A+.3||Math.abs(p.z)>this.B+.3||this.O.some(o=>o.k==='skala'&&hyp(p.x-o.x,p.z-o.z)<o.r+.08)||(p.moj?this.E.some(e=>hyp(p.x-e.x,p.z-e.z)<e.r+p.r):this.H.some(h=>!h.lezy&&hyp(p.x-h.x,p.z-h.z)<h.r+p.r)))p.x9=1}this.P=this.P.filter(p=>!p.x9);
   for(const q of this.Z)q.t+=dt;this.Z=this.Z.filter(q=>q.t<q.l);for(const o of this.O)if(o.k==='ogien')o.t+=dt;
