@@ -2278,6 +2278,14 @@ Odrzuca i ogłusza wrogów wokół ciebie. Co 13 sekund.|Pushes back and stuns e
 Przez 3 sekundy nic nie rani ciebie ani nikogo obok. Co 17 sekund.|For 3 seconds nothing hurts you or anyone next to you. Every 17 seconds.|I 3 sekunder skader ingenting deg eller noen ved siden av. Hvert 17. sekund.|3 sekundes niekas nežeidžia tavęs ir šalia esančių. Kas 17 sekundžių.
 Robi się ciemno. Drewno podsyca pochodnię.|It is getting dark. Wood feeds the torch.|Det mørkner. Tømmer gir fakkelen liv.|Temsta. Mediena maitina deglą.
 Pochodnia gaśnie! Zetnij drzewo.|The torch is going out! Chop down a tree.|Fakkelen slukner! Fell et tre.|Deglas gęsta! Nukirsk medį.
-Przed drogą wybierasz, co robi guzik obok uniku: ognisko, wir toporów, okrzyk albo tarcza. Wybór zmienisz przed każdą wyprawą.|Before you set off, you choose what the button next to dodge does: campfire, axe whirl, war cry or shield. You can change it before every quest.|Før avreise velger du hva knappen ved siden av unnvik gjør: bål, øksevirvel, krigsrop eller skjold. Du kan bytte før hver ferd.|Prieš kelionę pasirenki, ką daro mygtukas šalia vengimo: laužas, kirvių viesulas, kovos šūksnis ar skydas. Gali keisti prieš kiekvieną žygį.
+Przed drogą wybierasz, co robi guzik obok uniku. Zaczynasz z ogniskiem, a kolejne umiejętności odblokowuje poziom wyprawy.|Before you set off, you choose what the button next to dodge does. You start with the campfire, and the quest level unlocks more abilities.|Før avreise velger du hva knappen ved siden av unnvik gjør. Du starter med bålet, og ferdnivået låser opp flere ferdigheter.|Prieš kelionę pasirenki, ką daro mygtukas šalia vengimo. Pradedi su laužu, o kitus gebėjimus atrakina žygio lygis.
 Koszt wyprawy|Quest cost|Ferdens pris|Žygio kaina
+Zamarzasz! Przez chwilę chodzisz wolniej.|You are freezing! You walk slower for a moment.|Du fryser! Du går saktere en stund.|Tu šąli! Kurį laiką eini lėčiau.
+Cios młotem|Hammer blow|Hammerslag|Kūjo smūgis
+Potężne uderzenie przed siebie, które ogłusza. Co 12 sekund.|A mighty blow in front of you that stuns. Every 12 seconds.|Et kraftig slag foran deg som lammer. Hvert 12. sekund.|Galingas smūgis priešais tave, kuris apsvaigina. Kas 12 sekundžių.
+Beczka prochu|Powder keg|Krutttønne|Parako statinė
+Zostawiasz beczkę, która zaraz wybucha. Uciekaj! Co 13 sekund.|You leave a keg that is about to blow up. Run! Every 13 seconds.|Du legger igjen en tønne som snart eksploderer. Løp! Hvert 13. sekund.|Palieki statinę, kuri tuoj sprogs. Bėk! Kas 13 sekundžių.
+Łyk miodu|Sip of mead|En slurk mjød|Gurkšnis midaus
+Leczy i rozpędza ciebie i osoby obok. Co 30 sekund.|Heals and speeds up you and those next to you. Every 30 seconds.|Helbreder og gir fart til deg og dem ved siden av. Hvert 30. sekund.|Gydo ir pagreitina tave ir šalia esančius. Kas 30 sekundžių.
+Strzały z nieba spadają na najbliższych wrogów. Co 14 sekund.|Arrows fall from the sky on the nearest enemies. Every 14 seconds.|Piler faller fra himmelen på de nærmeste fiendene. Hvert 14. sekund.|Strėlės krinta iš dangaus ant artimiausių priešų. Kas 14 sekundžių.
 `.trim().split('\n').map(l=>l.split('|'));
