@@ -2002,15 +2002,12 @@ Wyłączone|Off|Av|Išjungta
 Muzyka w tle|Background music|Bakgrunnsmusikk|Foninė muzika
 Włączona|On|På|Įjungta
 Wyłączona|Off|Av|Išjungta
-Wersja testowa. Kupuj od innych i wystawiaj swoje rzeczy|Test version. Buy from others and sell your own things|Testversjon. Kjøp fra andre og selg dine egne ting|Bandomoji versija. Pirk iš kitų ir parduok savo daiktus
-wersja testowa|test version|testversjon|bandomoji versija
 Nowości w osadzie|News in the village|Nytt i landsbyen|Naujienos kaime
 Nowe dźwięki i muzyka|New sounds and music|Nye lyder og musikk|Nauji garsai ir muzika
 Prawdziwe instrumenty, odgłosy osady i głosy kart. Głośność zmienisz w ustawieniach.|Real instruments, village sounds and card voices. Change the volume in settings.|Ekte instrumenter, landsbylyder og kortstemmer. Volumet endrer du i innstillingene.|Tikri instrumentai, kaimo garsai ir kortų balsai. Garsumą keisi nustatymuose.
-Sprzedawaj i kupuj na Placu targowym. To wersja testowa.|Buy and sell at the Market square. This is a test version.|Kjøp og selg på torget. Dette er en testversjon.|Pirk ir parduok turgaus aikštėje. Tai bandomoji versija.
+Sprzedawaj i kupuj na Placu targowym.|Buy and sell at the Market square.|Kjøp og selg på torget.|Pirk ir parduok turgaus aikštėje.
 Oglądanie napadów|Watch raids|Se angrep|Antpuolių peržiūra
-W zakładce Obrona zobaczysz, jak ktoś napadł na twoją osadę. To wersja testowa.|In the Defence tab you can see how someone raided your village. This is a test version.|I fanen Forsvar ser du hvordan noen angrep landsbyen din. Dette er en testversjon.|Skirtuke Gynyba pamatysi, kaip kas nors puolė tavo kaimą. Tai bandomoji versija.
-Wersji testowych nie sprawdziliśmy jeszcze z wieloma graczami. Coś nie działa? Napisz: Ustawienia, Zgłoszenia.|We have not tested these with many players yet. Something broken? Write to us: Settings, Reports.|Testversjonene er ikke prøvd med mange spillere ennå. Virker noe ikke? Skriv: Innstillinger, Meldinger.|Bandomųjų versijų dar neišbandėme su daug žaidėjų. Kažkas neveikia? Rašyk: Nustatymai, Pranešimai.
+W zakładce Obrona zobaczysz, jak ktoś napadł na twoją osadę.|In the Defence tab you can see how someone raided your village.|I fanen Forsvar ser du hvordan noen angrep landsbyen din.|Skirtuke Gynyba pamatysi, kaip kas nors puolė tavo kaimą.
 Twój atak|Your attack|Ditt angrep|Tavo puolimas
 Napad na ciebie|Raid on you|Angrep på deg|Antpuolis prieš tave
 Wygrana|Won|Vunnet|Laimėta
@@ -2020,9 +2017,9 @@ Przegrana, zniszczenia: #%|Lost, destruction: #%|Tapt, ødeleggelse: #%|Pralaim�
 Walki|Battles|Kamper|Kovos
 Wydarzenia|Events|Hendelser|Įvykiai
 Nie ma jeszcze walk do obejrzenia. Zapiszą się same po najbliższej bitwie.|No battles to watch yet. They are saved after your next battle.|Ingen kamper å se ennå. De lagres etter neste kamp.|Kol kas nėra kovų peržiūrai. Jos išsisaugos po artimiausios kovos.
-Wersja testowa. Zostaje # twoich ostatnich ataków i # napadów na ciebie.|Test version. Your last # attacks and # raids on you are kept.|Testversjon. De siste # angrepene dine og # angrep på deg beholdes.|Bandomoji versija. Lieka # paskutinių tavo puolimų ir # antpuolių prieš tave.
+Zostaje # twoich ostatnich ataków i # napadów na ciebie.|Your last # attacks and # raids on you are kept.|De siste # angrepene dine og # angrep på deg beholdes.|Lieka # paskutinių tavo puolimų ir # antpuolių prieš tave.
 Walki w kronice|Battles in the chronicle|Kamper i krøniken|Kovos kronikoje
-Obejrzysz napady na ciebie i swoje ataki, wygrane i przegrane. Wejdź w Ustawienia, Kronika osady. To wersja testowa.|Watch raids on you and your own attacks, won and lost. Go to Settings, Village chronicle. This is a test version.|Se angrep på deg og dine egne angrep, vunnet og tapt. Gå til Innstillinger, Landsbyens krønike. Dette er en testversjon.|Žiūrėk antpuolius prieš tave ir savo puolimus, laimėtus ir pralaimėtus. Eik į Nustatymai, Kaimo kronika. Tai bandomoji versija.
+Obejrzysz napady na ciebie i swoje ataki, wygrane i przegrane. Wejdź w Ustawienia, Kronika osady.|Watch raids on you and your own attacks, won and lost. Go to Settings, Village chronicle.|Se angrep på deg og dine egne angrep, vunnet og tapt. Gå til Innstillinger, Landsbyens krønike.|Žiūrėk antpuolius prieš tave ir savo puolimus, laimėtus ir pralaimėtus. Eik į Nustatymai, Kaimo kronika.
 Otwórz kronikę|Open chronicle|Åpne krøniken|Atidaryti kroniką
 Wyzwanie odrzucone.|Challenge declined.|Utfordringen ble avslått.|Iššūkis atmestas.
 Może właśnie doi kozę.|Maybe they're milking a goat.|Kanskje geita må melkes.|Gal kaip tik melžia ožką.
@@ -2199,8 +2196,8 @@ Stary Wilk|Old Wolf|Gamleulven|Senasis Vilkas
 Zrzędliwy Szaman|Grumpy Shaman|Den grinete sjamanen|Niurzgantis Šamanas
 Joystick i guziki|Joystick and buttons|Styrespak og knapper|Vairasvirtė ir mygtukai
 Palcem prowadzisz bohatera, a guzikami robisz unik i rozpalasz ognisko. Jeśli wolisz odwrotnie, w Ustawieniach, w dziale Wyprawy, przełożysz joystick na prawą stronę.|You steer the hero with your finger, and use the buttons to dodge and light a campfire. If you prefer it the other way round, go to Settings, Quests, and move the joystick to the right side.|Du styrer helten med fingeren og bruker knappene til å vike unna og tenne bål. Vil du ha det omvendt, flytter du styrespaken til høyre side i Innstillinger under Ferder.|Pirštu vedi herojų, o mygtukais išsisuki ir uždegi laužą. Jei nori atvirkščiai, Nustatymuose, skyriuje Žygiai, perkelsi vairasvirtę į dešinę pusę.
-To wersja próbna, więc na tym koncie nie ma nagród.|This is a trial version, so there are no rewards on this account.|Dette er en prøveversjon, så denne kontoen får ingen belønning.|Tai bandomoji versija, todėl šioje paskyroje apdovanojimų nėra.
-Idziecie razem na żywo. To wersja próbna, więc na tym koncie nie ma nagród i nie płacisz miodem.|You go together live. This is a trial version, so this account gets no rewards and pays no mead.|Dere går sammen direkte. Dette er en prøveversjon, så denne kontoen får ingen belønning og betaler ingen mjød.|Einate kartu gyvai. Tai bandomoji versija, todėl ši paskyra negauna apdovanojimų ir nemoka midaus.
+Na tym koncie nie ma nagród.|There are no rewards on this account.|Denne kontoen får ingen belønning.|Šioje paskyroje apdovanojimų nėra.
+Idziecie razem na żywo. Na tym koncie nie ma nagród i nie płacisz miodem.|You go together live. This account gets no rewards and pays no mead.|Dere går sammen direkte. Denne kontoen får ingen belønning og betaler ingen mjød.|Einate kartu gyvai. Ši paskyra negauna apdovanojimų ir nemoka midaus.
 Wyprawa we dwóch|Quest for two|Ferd for to|Žygis dviese
 Zaproś znajomego, który jest teraz w grze. Na następną polanę przejdziecie, gdy oboje staniecie przy tym samym wyjściu. Jeśli jedno padnie, drugie podniesie je, stojąc obok.|Invite a friend who is in the game right now. You move to the next glade when you both stand at the same exit. If one of you falls, the other can lift them up by standing close.|Inviter en venn som er i spillet nå. Dere går til neste lysning når begge står ved samme utgang. Faller den ene, kan den andre hjelpe ham opp ved å stå ved siden av.|Pakviesk draugą, kuris dabar žaidžia. Į kitą laukymę pereisite, kai abu stovėsite prie to paties išėjimo. Jei vienas kris, kitas jį pakels stovėdamas šalia.
 Wygląd gry|Look of the game|Spillets utseende|Žaidimo išvaizda
