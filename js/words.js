@@ -2206,7 +2206,10 @@ Stary|Old|Gammelt|Sena
 Realistyczny|Realistic|Realistisk|Realistinė
 Zmieniam wygląd gry...|Changing the look of the game...|Endrer spillets utseende...|Keičiu žaidimo išvaizdą...
 Trzy wyglądy gry|Three looks|Tre utseender|Trys išvaizdos
-W Ustawieniach, w dziale Grafika, wybierzesz wygląd: Stary, Nowy albo Realistyczny. Gra uruchomi się wtedy ponownie, a twój postęp zostanie.|In Settings, under Graphics, you choose the look: Old, New or Realistic. The game then restarts and your progress stays.|I Innstillinger, under Grafikk, velger du utseende: Gammelt, Nytt eller Realistisk. Spillet starter da på nytt, og fremgangen din blir værende.|Nustatymuose, skiltyje Grafika, pasirinksi išvaizdą: Sena, Nauja arba Realistinė. Tada žaidimas pasileis iš naujo, o tavo pažanga išliks.
+W Ustawieniach, w dziale Grafika, wybierzesz wygląd: Stary, Bajkowy albo Realistyczny. Gra uruchomi się wtedy ponownie, a twój postęp zostanie.|In Settings, under Graphics, you choose the look: Old, Fairy-tale or Realistic. The game then restarts and your progress stays.|I Innstillinger, under Grafikk, velger du utseende: Gammelt, Eventyrlig eller Realistisk. Spillet starter da på nytt, og fremgangen din blir værende.|Nustatymuose, skiltyje Grafika, pasirinksi išvaizdą: Sena, Pasakiška arba Realistinė. Tada žaidimas pasileis iš naujo, o tavo pažanga išliks.
+Bajkowy|Fairy-tale|Eventyrlig|Pasakiška
+Obróć bohatera|Turn your hero|Snu helten|Pasuk herojų
+Przesuń palcem po bohaterze, żeby obejrzeć go z każdej strony. Każdy przedmiot, który założysz, zmienia jego wygląd.|Swipe across your hero to see him from every side. Every item you put on changes how he looks.|Sveip over helten for å se ham fra alle sider. Hver gjenstand du tar på ham, endrer utseendet hans.|Perbrauk pirštu per herojų ir apžiūrėk jį iš visų pusių. Kiekvienas užsidėtas daiktas keičia jo išvaizdą.
 Nowy|New|Nytt|Nauja
 Zagraj ze znajomymi|Play with friends|Spill med venner|Žaisk su draugais
 najwięcej osób: #|up to # people|opptil # personer|daugiausia žaidėjų: #
