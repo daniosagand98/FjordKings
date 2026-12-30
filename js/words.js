@@ -2194,4 +2194,12 @@ Dalej pójdziecie, gdy druga osoba też stanie przy tym wyjściu.|You move on wh
 Druga osoba czeka przy wyjściu. Stań obok niej, żeby iść dalej.|The other person is waiting at the exit. Stand next to them to move on.|Den andre venter ved utgangen. Still deg ved siden av for å gå videre.|Kitas žaidėjas laukia prie išėjimo. Atsistok šalia, kad eitumėte toliau.
 Wyprawa we dwóch|Quest for two|Ferd for to|Žygis dviese
 Zaproś znajomego, który jest teraz w grze. Na następną polanę przejdziecie, gdy oboje staniecie przy tym samym wyjściu. Jeśli jedno padnie, drugie podniesie je, stojąc obok.|Invite a friend who is in the game right now. You move to the next glade when you both stand at the same exit. If one of you falls, the other can lift them up by standing close.|Inviter en venn som er i spillet nå. Dere går til neste lysning når begge står ved samme utgang. Faller den ene, kan den andre hjelpe ham opp ved å stå ved siden av.|Pakviesk draugą, kuris dabar žaidžia. Į kitą laukymę pereisite, kai abu stovėsite prie to paties išėjimo. Jei vienas kris, kitas jį pakels stovėdamas šalia.
+Wygląd gry|Look of the game|Spillets utseende|Žaidimo išvaizda
+Zmiana uruchamia grę ponownie. Zawsze możesz wrócić do starego.|Changing it restarts the game. You can always go back to the old one.|Endringen starter spillet på nytt. Du kan alltid gå tilbake til det gamle.|Pakeitus žaidimas paleidžiamas iš naujo. Visada gali grįžti prie senosios.
+Stary|Old|Gammelt|Sena
+Realistyczny|Realistic|Realistisk|Realistinė
+Zmieniam wygląd gry...|Changing the look of the game...|Endrer spillets utseende...|Keičiu žaidimo išvaizdą...
+Trzy wyglądy gry|Three looks|Tre utseender|Trys išvaizdos
+W Ustawieniach, w dziale Grafika, wybierzesz wygląd: Stary, Nowy albo Realistyczny. Gra uruchomi się wtedy ponownie, a twój postęp zostanie.|In Settings, under Graphics, you choose the look: Old, New or Realistic. The game then restarts and your progress stays.|I Innstillinger, under Grafikk, velger du utseende: Gammelt, Nytt eller Realistisk. Spillet starter da på nytt, og fremgangen din blir værende.|Nustatymuose, skiltyje Grafika, pasirinksi išvaizdą: Sena, Nauja arba Realistinė. Tada žaidimas pasileis iš naujo, o tavo pažanga išliks.
+Nowy|New|Nytt|Nauja
 `.trim().split('\n').map(l=>l.split('|'));
