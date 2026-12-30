@@ -1878,6 +1878,7 @@ Za przegraną dostajesz łup tylko wtedy, gdy pobijesz swój rekord zniszczeń.|
 Karty w obronie|Cards on defence|Kort i forsvar|Gynybos kortos
 Jakie postacie wolisz?|Which characters do you prefer?|Hvilke figurer liker du best?|Kokie veikėjai tau labiau patinka?
 Pracujemy nad grafiką gry i nie wiemy, w którą stronę iść: bardziej bajkowo czy realistycznie. Wybierz to, co bardziej ci się podoba.|We are working on the game's graphics and don't know which way to go: more cartoon-like or realistic. Pick the one you like more.|Vi jobber med grafikken i spillet og vet ikke hvilken vei vi skal gå: mer eventyraktig eller realistisk. Velg det du liker best.|Kuriame žaidimo grafiką ir nežinome, kuria kryptimi eiti: labiau pasakiškai ar tikroviškai. Pasirink, kas tau labiau patinka.
+Mamy nowe projekty postaci, więc pytamy jeszcze raz.|We have new character designs, so we are asking again.|Vi har nye figurer, så vi spør en gang til.|Turime naujus veikėjų projektus, todėl klausiame dar kartą.
 Bajkowe|Cartoon|Eventyr|Pasakiški
 Realistyczne|Realistic|Realistiske|Tikroviški
 Nie mam zdania|I don't mind|Vet ikke|Neturiu nuomonės
