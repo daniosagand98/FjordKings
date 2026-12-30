@@ -1876,6 +1876,7 @@ To łup za nowy rekord zniszczeń. Następny dostaniesz, gdy zniszczysz więcej 
 Twój rekord zniszczeń: #%. Za przegraną łup dostaniesz dopiero, gdy go pobijesz.|Your destruction record: #%. After a loss you only get loot if you beat it.|Din ødeleggelsesrekord: #%. Etter et tap får du bytte bare om du slår den.|Tavo sugriovimo rekordas: #%. Pralaimėjęs grobį gausi tik jį pagerinęs.
 Za przegraną dostajesz łup tylko wtedy, gdy pobijesz swój rekord zniszczeń.|After a loss you only get loot if you beat your destruction record.|Etter et tap får du bytte bare om du slår ødeleggelsesrekorden din.|Pralaimėjęs grobį gauni tik pagerinęs savo sugriovimo rekordą.
 Karty w obronie|Cards on defence|Kort i forsvar|Gynybos kortos
+Karty z tarczą bronią osady.|Cards with a shield defend your village.|Kort med skjold forsvarer landsbyen.|Kortos su skydu gina kaimą.
 Karty w obronie:|Cards on defence:|Kort i forsvar:|Gynybos kortos:
 W obronie|Defending|I forsvar|Gynyboje
 Dodaj kartę|Add a card|Legg til kort|Pridėti kortą
