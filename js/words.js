@@ -1802,6 +1802,7 @@ Zaproszenie na wyścig konny!|Horse race invitation!|Invitasjon til hesteløp!|K
 W poczekalni: # z #|In the waiting room: # of #|På venterommet: # av #|Laukiamajame: # iš #
 Dołączam!|I'm in!|Jeg er med!|Dalyvauju!
 {a} zaprasza cię na wyścig konny!|{a} invites you to a horse race!|{a} inviterer deg til hesteløp!|{a} kviečia tave į žirgų lenktynes!
+{a} zaprasza cię na wyprawę! Zamknij okno, żeby odpowiedzieć.|{a} invites you to a quest! Close the window to answer.|{a} inviterer deg på ferd! Lukk vinduet for å svare.|{a} kviečia tave į žygį! Uždaryk langą, kad atsakytum.
 Zniszczenia: chata jarla to #%, a brama, każda wieża i każdy skład po #%. Uszkodzone budynki też się liczą.|Destruction: the jarl's hall is #%, and the gate, each tower and each store are #% each. Damaged buildings count too.|Ødeleggelse: jarlens hus er #%, og porten, hvert tårn og hvert lager er #% hver. Skadede bygninger teller også.|Sugriovimas: jarlo troba yra #%, o vartai, kiekvienas bokštas ir kiekvienas sandėlis po #%. Apgadinti pastatai taip pat skaičiuojami.
 Rewanż|Rematch|Omkamp|Revanšas
 Wyścig ze znajomym|Race a friend|Løp mot en venn|Lenktynės su draugu
