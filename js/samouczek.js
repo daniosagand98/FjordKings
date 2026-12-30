@@ -17,7 +17,8 @@ window.SAM0=E=>{const R=[
  ['raz','Wspólna wyprawa','Zaproś znajomych, którzy są teraz w grze: krótką wyprawę przejdziecie we dwoje, średnią w cztery osoby, a długą nawet w sześć. Każdy może iść na inną polanę, a niebieskie kropki na mapie pokazują, gdzie są inni. Im więcej was na polanie, tym silniejsi wrogowie. Kto padnie, tego podniesie osoba stojąca obok.','#v-wyprawy [data-qz]|#v-wyprawy .card:has(#qe)','wyprawy']]],
 ['Talia','Chcesz zobaczyć, kto popłynie z tobą na najazd?',[
  ['kar','Twoja talia','Na najazd płynie osiem kart. Dotknij karty, żeby przeczytać, co robi, ulepszyć ją albo wymienić na inną.','#v-talia .deck','talia'],
- ['odb','Nowe karty','Kolejne karty odblokujesz, gdy rozbudujesz chatę jarla. Kuźnia pozwala ulepszać karty na wyższe poziomy.','#v-talia .deck ~ .deck','talia']]],
+ ['odb','Nowe karty','Kolejne karty odblokujesz, gdy rozbudujesz chatę jarla. Kuźnia pozwala ulepszać karty na wyższe poziomy.','#v-talia .deck ~ .deck','talia'],
+ ['srt','Sortowanie kart','Ułóż karty według kosztu, nazwy, rzadkości, poziomu albo rodziny. Drugie dotknięcie odwraca kolejność, a trzecie wyłącza sortowanie.','#ksr','talia']]],
 ['Najazdy','Jarlowie sami się nie złupią. Pokazać ci, jak to się robi?',[
  ['jar','Jarlowie','Jarlowie stoją w kolejce do lania. Za pierwszą wygraną z każdym dostajesz trofea, łup i przedmiot.','#v-najazd .foe.nx','atk'],
  ['bit','Jak wygląda bitwa','Przeciągasz karty na plażę, a załoga rusza sama. Miód na kolejne karty dostajesz za zburzone budynki. Zaklęcia zranią chatę dopiero, gdy padnie brama.','#v-najazd .foe.nx [data-f]','atk'],

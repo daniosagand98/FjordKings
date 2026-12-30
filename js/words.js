@@ -1299,6 +1299,11 @@ Karty|Cards|Kort|Kortos
 Każda rodzina|Every family|Alle familier|Visos šeimos
 Każdy przedmiot może wypaść w czterech klasach. Im wyższa klasa i poziom, tym większa premia do siły, wytrzymałości albo sprytu.|Every item can drop in four classes. The higher the class and level, the bigger the bonus to strength, stamina or cunning.|Hver gjenstand kan falle i fire klasser. Jo høyere klasse og nivå, desto større bonus til styrke, utholdenhet eller list.|Kiekvienas daiktas gali iškristi keturių klasių. Kuo aukštesnė klasė ir lygis, tuo didesnis jėgos, ištvermės ar gudrumo priedas.
 Koszt|Cost|Kostnad|Kaina
+Nazwa|Name|Navn|Vardas
+Rzadkość|Rarity|Sjeldenhet|Retumas
+Rodzina|Family|Familie|Šeima
+Sortowanie kart|Card sorting|Sortering av kort|Kortų rikiavimas
+Ułóż karty według kosztu, nazwy, rzadkości, poziomu albo rodziny. Drugie dotknięcie odwraca kolejność, a trzecie wyłącza sortowanie.|Sort cards by cost, name, rarity, level or family. A second tap reverses the order, and a third one turns sorting off.|Sorter kortene etter kostnad, navn, sjeldenhet, nivå eller familie. Et nytt trykk snur rekkefølgen, og et tredje slår sorteringen av.|Rikiuok kortas pagal kainą, vardą, retumą, lygį arba šeimą. Antras palietimas apverčia tvarką, o trečias išjungia rikiavimą.
 Lata|Flies|Flyr|Skraido
 Leczenie|Healing|Leging|Gydymas
 Liczba w grupie|Group size|Antall i gruppen|Būrio dydis
