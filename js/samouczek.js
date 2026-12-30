@@ -14,7 +14,7 @@ window.SAM0=E=>{const R=[
  ['wyp','Wyprawy','Wyślij bohatera na wyprawę. Kosztuje to miód, który sam się uzupełnia. Bohater wraca z doświadczeniem, a czasem z przedmiotem.','#v-wyprawy .card:has([data-q])|#v-wyprawy .card:has(#qe)','wyprawy'],
  ['wyg','Zagraj w wyprawę','Możesz też pójść sam w dziki las. Szukaj drogi do szefa, zbieraj drewno, rudę i skrzynie. Gdy zapadnie noc, pilnuj pochodni i rozpalaj ogniska.','#v-wyprawy [data-qg]|#v-wyprawy .card:has(#qe)','wyprawy'],
  ['joy','Joystick i guziki','Palcem prowadzisz bohatera, a guzikami robisz unik i rozpalasz ognisko. Jeśli wolisz odwrotnie, w Ustawieniach, w dziale Wyprawy, przełożysz joystick na prawą stronę.','#v-wyprawy [data-qg]|#v-wyprawy .card:has(#qe)','wyprawy'],
- ['raz','Wspólna wyprawa','Zaproś znajomych, którzy są teraz w grze: krótką wyprawę przejdziecie we dwoje, średnią w cztery osoby, a długą nawet w sześć. Dalej ruszacie, gdy wszyscy staną przy tym samym wyjściu. Kto padnie, tego podniesie osoba stojąca obok.','#v-wyprawy [data-qz]|#v-wyprawy .card:has(#qe)','wyprawy']]],
+ ['raz','Wspólna wyprawa','Zaproś znajomych, którzy są teraz w grze: krótką wyprawę przejdziecie we dwoje, średnią w cztery osoby, a długą nawet w sześć. Każdy może iść na inną polanę, a niebieskie kropki na mapie pokazują, gdzie są inni. Im więcej was na polanie, tym silniejsi wrogowie. Kto padnie, tego podniesie osoba stojąca obok.','#v-wyprawy [data-qz]|#v-wyprawy .card:has(#qe)','wyprawy']]],
 ['Talia','Chcesz zobaczyć, kto popłynie z tobą na najazd?',[
  ['kar','Twoja talia','Na najazd płynie osiem kart. Dotknij karty, żeby przeczytać, co robi, ulepszyć ją albo wymienić na inną.','#v-talia .deck','talia'],
  ['odb','Nowe karty','Kolejne karty odblokujesz, gdy rozbudujesz chatę jarla. Kuźnia pozwala ulepszać karty na wyższe poziomy.','#v-talia .deck ~ .deck','talia']]],
@@ -54,8 +54,9 @@ window.SAM0=E=>{const R=[
  ['lod','Łódź z łupem','Łup, który nie mieści się w magazynie, czeka na łodzi. Rozładujesz go, gdy zrobisz miejsce.','#panel .eff','b:lodz'],
  ['zor','Zorza','Czasem nad fiordem pojawia się zorza. Załoga bije wtedy jarlów mocniej, więc warto wtedy płynąć na najazd.','','osada'],
  ['ust','Ustawienia','Tu zmienisz język, grafikę, dźwięk i powiadomienia. Tu też możesz włączyć samouczek jeszcze raz.','#sn','osada'],
- ['wgl','Trzy wyglądy gry','W Ustawieniach, w dziale Grafika, wybierzesz wygląd: Stary, Nowy albo Realistyczny. Gra uruchomi się wtedy ponownie, a twój postęp zostanie.','#sn','osada']]]];
-const $=s=>document.querySelector(s),ALL=R.flatMap(([n,,L],r)=>L.map((k,i)=>({id:k[0],t:k[1],d:k[2],e:k[3],w:k[4],r,i,n,z:L.length}))),/* wyprawa jako gra jest na razie na próbę */AL=()=>E.gra()?ALL:ALL.filter(k=>!['wyg','joy','raz','wgl'].includes(k.id)),st=()=>{const S=E.S;if(S.sam?.v!==2||!Array.isArray(S.sam.o))S.sam={v:2,o:[]};return S.sam},ma=id=>st().o.includes(id);
+ ['wgl','Trzy wyglądy gry','W Ustawieniach, w dziale Grafika, wybierzesz wygląd: Stary, Nowy albo Realistyczny. Gra uruchomi się wtedy ponownie, a twój postęp zostanie.','#sn','osada'],
+ ['por','Pora dnia','W Ustawieniach, w dziale Wioska, możesz na stałe włączyć świt, dzień, zmierzch albo noc. Auto przywraca zwykły rytm.','#sn','osada']]]];
+const $=s=>document.querySelector(s),ALL=R.flatMap(([n,,L],r)=>L.map((k,i)=>({id:k[0],t:k[1],d:k[2],e:k[3],w:k[4],r,i,n,z:L.length}))),/* wyprawa jako gra jest na razie na próbę */AL=()=>E.gra()?ALL:ALL.filter(k=>!['wyg','joy','raz','wgl','por'].includes(k.id)),st=()=>{const S=E.S;if(S.sam?.v!==2||!Array.isArray(S.sam.o))S.sam={v:2,o:[]};return S.sam},ma=id=>st().o.includes(id);
 /* od: kiedy ostatnio coś pokazywaliśmy, byl: ostatnie miejsce gracza, sk: odłożone na później (do końca tej gry) */let od=Date.now()-6e4,byl='osada',sk=new Set(),zap=null;let Q=null,at=0,el=null,raf=0,tg=null,ost='';
 const wid=e=>{const r=e.getBoundingClientRect();return r.width>2&&r.height>2&&getComputedStyle(e).visibility!=='hidden'};
 const cel=k=>{for(const s of k.e.split('|')){if(!s)continue;for(const e of document.querySelectorAll(s))if(wid(e))return e}return null};
