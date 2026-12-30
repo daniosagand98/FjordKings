@@ -1876,6 +1876,16 @@ To łup za nowy rekord zniszczeń. Następny dostaniesz, gdy zniszczysz więcej 
 Twój rekord zniszczeń: #%. Za przegraną łup dostaniesz dopiero, gdy go pobijesz.|Your destruction record: #%. After a loss you only get loot if you beat it.|Din ødeleggelsesrekord: #%. Etter et tap får du bytte bare om du slår den.|Tavo sugriovimo rekordas: #%. Pralaimėjęs grobį gausi tik jį pagerinęs.
 Za przegraną dostajesz łup tylko wtedy, gdy pobijesz swój rekord zniszczeń.|After a loss you only get loot if you beat your destruction record.|Etter et tap får du bytte bare om du slår ødeleggelsesrekorden din.|Pralaimėjęs grobį gauni tik pagerinęs savo sugriovimo rekordą.
 Karty w obronie|Cards on defence|Kort i forsvar|Gynybos kortos
+Jakie postacie wolisz?|Which characters do you prefer?|Hvilke figurer liker du best?|Kokie veikėjai tau labiau patinka?
+Pracujemy nad grafiką gry i nie wiemy, w którą stronę iść: bardziej bajkowo czy realistycznie. Wybierz to, co bardziej ci się podoba.|We are working on the game's graphics and don't know which way to go: more cartoon-like or realistic. Pick the one you like more.|Vi jobber med grafikken i spillet og vet ikke hvilken vei vi skal gå: mer eventyraktig eller realistisk. Velg det du liker best.|Kuriame žaidimo grafiką ir nežinome, kuria kryptimi eiti: labiau pasakiškai ar tikroviškai. Pasirink, kas tau labiau patinka.
+Bajkowe|Cartoon|Eventyr|Pasakiški
+Realistyczne|Realistic|Realistiske|Tikroviški
+Nie mam zdania|I don't mind|Vet ikke|Neturiu nuomonės
+Zapytaj później|Ask me later|Spør meg senere|Paklausk vėliau
+To przykłady, jeszcze nad nimi pracujemy.|These are examples, we are still working on them.|Dette er eksempler, vi jobber fortsatt med dem.|Tai pavyzdžiai, dar juos tobuliname.
+Dzięki za głos!|Thanks for your vote!|Takk for stemmen!|Ačiū už balsą!
+To naprawdę pomaga. Zdecydujemy razem z wami.|It really helps. We will decide together with you.|Det hjelper virkelig. Vi bestemmer sammen med dere.|Tai tikrai padeda. Nuspręsime kartu su jumis.
+Gramy dalej|Keep playing|Spill videre|Žaidžiame toliau
 Karty z tarczą bronią osady.|Cards with a shield defend your village.|Kort med skjold forsvarer landsbyen.|Kortos su skydu gina kaimą.
 Karty w obronie:|Cards on defence:|Kort i forsvar:|Gynybos kortos:
 W obronie|Defending|I forsvar|Gynyboje
