@@ -14,7 +14,7 @@ window.SAM0=E=>{const R=[
  ['wyp','Wyprawy','Wyślij bohatera na wyprawę. Kosztuje to miód, który sam się uzupełnia. Bohater wraca z doświadczeniem, a czasem z przedmiotem.','#v-wyprawy .card:has([data-q])|#v-wyprawy .card:has(#qe)','wyprawy'],
  ['wyg','Zagraj w wyprawę','Możesz też pójść sam w dziki las. Szukaj drogi do szefa, zbieraj drewno, rudę i skrzynie. Gdy zapadnie noc, pilnuj pochodni i rozpalaj ogniska.','#v-wyprawy [data-qg]|#v-wyprawy .card:has(#qe)','wyprawy'],
  ['joy','Joystick i guziki','Palcem prowadzisz bohatera, a guzikami robisz unik i rozpalasz ognisko. Jeśli wolisz odwrotnie, w Ustawieniach, w dziale Wyprawy, przełożysz joystick na prawą stronę.','#v-wyprawy [data-qg]|#v-wyprawy .card:has(#qe)','wyprawy'],
- ['raz','Wyprawa we dwóch','Zaproś znajomego, który jest teraz w grze. Na następną polanę przejdziecie, gdy oboje staniecie przy tym samym wyjściu. Jeśli jedno padnie, drugie podniesie je, stojąc obok.','#v-wyprawy [data-qz]|#v-wyprawy .card:has(#qe)','wyprawy']]],
+ ['raz','Wspólna wyprawa','Zaproś znajomych, którzy są teraz w grze: krótką wyprawę przejdziecie we dwoje, średnią w cztery osoby, a długą nawet w sześć. Dalej ruszacie, gdy wszyscy staną przy tym samym wyjściu. Kto padnie, tego podniesie osoba stojąca obok.','#v-wyprawy [data-qz]|#v-wyprawy .card:has(#qe)','wyprawy']]],
 ['Talia','Chcesz zobaczyć, kto popłynie z tobą na najazd?',[
  ['kar','Twoja talia','Na najazd płynie osiem kart. Dotknij karty, żeby przeczytać, co robi, ulepszyć ją albo wymienić na inną.','#v-talia .deck','talia'],
  ['odb','Nowe karty','Kolejne karty odblokujesz, gdy rozbudujesz chatę jarla. Kuźnia pozwala ulepszać karty na wyższe poziomy.','#v-talia .deck ~ .deck','talia']]],

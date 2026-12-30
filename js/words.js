@@ -2202,4 +2202,31 @@ Zmieniam wygląd gry...|Changing the look of the game...|Endrer spillets utseend
 Trzy wyglądy gry|Three looks|Tre utseender|Trys išvaizdos
 W Ustawieniach, w dziale Grafika, wybierzesz wygląd: Stary, Nowy albo Realistyczny. Gra uruchomi się wtedy ponownie, a twój postęp zostanie.|In Settings, under Graphics, you choose the look: Old, New or Realistic. The game then restarts and your progress stays.|I Innstillinger, under Grafikk, velger du utseende: Gammelt, Nytt eller Realistisk. Spillet starter da på nytt, og fremgangen din blir værende.|Nustatymuose, skiltyje Grafika, pasirinksi išvaizdą: Sena, Nauja arba Realistinė. Tada žaidimas pasileis iš naujo, o tavo pažanga išliks.
 Nowy|New|Nytt|Nauja
+Zagraj ze znajomymi|Play with friends|Spill med venner|Žaisk su draugais
+Zaproś znajomych, którzy są teraz w grze: krótką wyprawę przejdziecie we dwoje, średnią w cztery osoby, a długą nawet w sześć. Dalej ruszacie, gdy wszyscy staną przy tym samym wyjściu. Kto padnie, tego podniesie osoba stojąca obok.|Invite friends who are in the game right now: two can go on a short quest, four on a medium one and up to six on a long one. You move on when everyone stands at the same exit. If someone falls, a person standing close can lift them up.|Inviter venner som er i spillet nå: to kan gå på en kort ferd, fire på en middels og opptil seks på en lang. Dere går videre når alle står ved samme utgang. Faller noen, kan en som står ved siden av hjelpe dem opp.|Pakviesk draugų, kurie dabar žaidžia: į trumpą žygį eina du, į vidutinį keturi, o į ilgą net šeši žaidėjai. Toliau eisite, kai visi stovės prie to paties išėjimo. Jei kas nors kris, jį pakels šalia stovintis žaidėjas.
+najwięcej osób: #|up to # people|opptil # personer|daugiausia žaidėjų: #
+Wyjdź|Leave|Gå ut|Išeiti
+Prowadzi wyprawę|Leads the quest|Leder ferden|Vadovauja žygiui
+Możesz ruszać albo poczekać na resztę.|You can start now or wait for the others.|Du kan starte nå eller vente på de andre.|Gali pradėti dabar arba palaukti kitų.
+Zaproś co najmniej jedną osobę.|Invite at least one person.|Inviter minst én person.|Pakviesk bent vieną žaidėją.
+Czekasz, aż gospodarz ruszy w drogę.|You are waiting for the host to start.|Du venter på at verten starter.|Lauki, kol vedlys pradės žygį.
+Nie udało się otworzyć poczekalni.|The waiting room could not be opened.|Venterommet kunne ikke åpnes.|Nepavyko atidaryti laukiamojo.
+Ktoś właśnie wyszedł. Potrzebne są co najmniej dwie osoby.|Someone just left. At least two people are needed.|Noen gikk akkurat. Dere må være minst to.|Kažkas ką tik išėjo. Reikia bent dviejų žaidėjų.
+Nie ma już wolnych miejsc.|There are no free places left.|Det er ingen ledige plasser igjen.|Laisvų vietų nebėra.
+Za dużo zaproszeń naraz. Poczekaj chwilę.|Too many invitations at once. Wait a moment.|For mange invitasjoner på en gang. Vent litt.|Per daug kvietimų vienu metu. Palauk truputį.
+Ta osoba nie może jeszcze z tobą zagrać.|This person cannot play with you yet.|Denne personen kan ikke spille med deg ennå.|Šis žaidėjas dar negali su tavimi žaisti.
+Poczekalnia jest już zamknięta.|The waiting room is closed.|Venterommet er stengt.|Laukiamasis jau uždarytas.
+w poczekalni: # z #|in the waiting room: # of #|i venterommet: # av #|laukiamajame: # iš #
+Gospodarz zrezygnował.|The host has left.|Verten trakk seg.|Vedlys atsisakė.
+Padłeś! Ktoś z grupy może cię podnieść, gdy stanie obok.|You are down! Someone from the group can lift you up by standing close.|Du falt! Noen i gruppen kan hjelpe deg opp ved å stå ved siden av.|Kritai! Kas nors iš grupės gali tave pakelti atsistojęs šalia.
+Ktoś z grupy padł! Stań obok, żeby go podnieść.|Someone from the group is down! Stand close to lift them up.|Noen i gruppen falt! Stå ved siden av for å hjelpe dem opp.|Kažkas iš grupės krito! Atsistok šalia, kad pakeltum.
+Zwycięstwo! Otwórzcie skrzynię, a potem wszyscy stańcie w kręgu runicznym.|Victory! Open the chest, then all of you stand in the rune circle.|Seier! Åpne kista, og still dere alle i runesirkelen.|Pergalė! Atidarykite skrynią, tada visi atsistokite į runų ratą.
+Stańcie wszyscy przy tym samym wyjściu.|Everyone, stand at the same exit.|Still dere alle ved samme utgang.|Visi atsistokite prie to paties išėjimo.
+Dalej pójdziecie, gdy wszyscy staną przy tym wyjściu.|You move on when everyone stands at this exit.|Dere går videre når alle står ved denne utgangen.|Eisite toliau, kai visi stovės prie šio išėjimo.
+Ktoś czeka przy wyjściu. Stań obok, żeby iść dalej.|Someone is waiting at the exit. Stand next to them to move on.|Noen venter ved utgangen. Still deg ved siden av for å gå videre.|Kažkas laukia prie išėjimo. Atsistok šalia, kad eitumėte toliau.
+Czekam, aż wszyscy dołączą...|Waiting for everyone to join...|Venter på at alle blir med...|Laukiu, kol visi prisijungs...
+Ktoś wyszedł z wyprawy. Gracie dalej bez niego.|Someone left the quest. You play on without them.|Noen forlot ferden. Dere spiller videre uten dem.|Kažkas paliko žygį. Žaidžiate toliau be jo.
+Wszyscy wyszli. Grasz dalej sam.|Everyone left. You play on alone.|Alle gikk. Du spiller videre alene.|Visi išėjo. Žaidi toliau vienas.
+Prowadzisz tę wyprawę. Gdy wyjdziesz, skończy się dla wszystkich, a każdy zabierze to, co ma.|You lead this quest. If you leave, it ends for everyone and each of you keeps what you have.|Du leder denne ferden. Går du, slutter den for alle, og hver tar med det han har.|Tu vadovauji šiam žygiui. Jei išeisi, jis baigsis visiems, o kiekvienas pasiims tai, ką turi.
+Wszyscy twoi znajomi są już w poczekalni.|All your friends are already in the waiting room.|Alle vennene dine er allerede i venterommet.|Visi tavo draugai jau laukiamajame.
 `.trim().split('\n').map(l=>l.split('|'));
