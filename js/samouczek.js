@@ -30,7 +30,7 @@ window.SAM0=E=>{const R=[
  ['tal','Drzewko talentów','Za kolejne poziomy wybierasz też talenty. Jedne wzmacniają atak, inne obronę, a jeszcze inne osadę.','#talc','hero']]],
 ['Kuźnia','Wiesz, że przedmioty można ulepszać?',[
  ['ule','Ulepszanie przedmiotów','W kuźni zamienisz kilka słabszych przedmiotów na jeden lepszej klasy. Nie wyrzucaj staroci!','#panel [data-fg]','b:kuznia'],
- ['har','Hartowanie ekwipunku','Tu wzmocnisz to, co nosisz. Każdy poziom hartowania dodaje siły przedmiotowi i trochę obrony osadzie.','#panel [data-hr]','b:kuznia']]],
+ ['har','Hartowanie ekwipunku','Tu wzmocnisz to, co nosisz. Każdy poziom hartowania dodaje siły przedmiotowi i trochę obrony osadzie. Poziom widać na obrazku przedmiotu.','#panel [data-hr]','b:kuznia']]],
 ['Karczma','Floki siedzi w karczmie i szuka kogoś do gry w kości.',[
  ['kos','Kości Jarla','W karczmie zagrasz z Flokim w kości o surowce. Floki przysięga, że gra uczciwie.','#panel [data-ks]','b:karczma']]],
 ['Stajnia','Konie w stajni aż rwą się do wyścigu. Zajrzysz?',[
