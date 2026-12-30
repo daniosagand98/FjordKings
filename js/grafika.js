@@ -12,7 +12,7 @@ const small=matchMedia('(pointer:coarse)').matches||Math.min(innerWidth,innerHei
 
 /* ---------- KOLORY OBRAZU: odrobinę żywsze barwy i cieplejsze światła, bez dodatkowego przebiegu ---------- */
 {const C=T.ShaderChunk,k='tonemapping_pars_fragment',i=C[k].indexOf('vec3 ACESFilmicToneMapping'),j=C[k].indexOf('return saturate( color );',i);
- if(i>=0&&j>0)C[k]=C[k].slice(0,j)+`color=saturate(color);{float l=dot(color,vec3(.2126,.7152,.0722));`+(RE?'color=mix(vec3(l),color,.96);color=mix(color,color*color*(3.-2.*color),.34);color+=vec3(.016,.006,-.012)*l-vec3(.004,.001,-.006)*(1.-l);':'color=mix(vec3(l),color,1.13);color=mix(color,color*color*(3.-2.*color),.16);color+=vec3(.012,.004,-.006)*l;')+`}
+ if(i>=0&&j>0)C[k]=C[k].slice(0,j)+`color=saturate(color);{float l=dot(color,vec3(.2126,.7152,.0722));`+(RE?'color=mix(color,sqrt(max(color,vec3(0.))),.13);color=mix(vec3(l),color,.96);color=mix(color,color*color*(3.-2.*color),.26);color+=vec3(.016,.006,-.012)*l-vec3(.004,.001,-.006)*(1.-l);':'color=mix(vec3(l),color,1.13);color=mix(color,color*color*(3.-2.*color),.16);color+=vec3(.012,.004,-.006)*l;')+`}
 	return saturate( color );`+C[k].slice(j+'return saturate( color );'.length)}
 
 /* ---------- SZUM, który się powtarza bez szwu ---------- */
