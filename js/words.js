@@ -2260,4 +2260,9 @@ Druga osoba padła na innej polanie! Znajdź ją na mapie i stań obok.|The othe
 Czekasz na resztę grupy. Do domu wracacie razem.|You are waiting for the rest of the group. You go home together.|Du venter på resten av gruppen. Dere drar hjem sammen.|Lauki likusios grupės. Namo grįšite kartu.
 Czekasz na drugą osobę. Do domu wracacie razem.|You are waiting for the other person. You go home together.|Du venter på den andre. Dere drar hjem sammen.|Lauki kito žaidėjo. Namo grįšite kartu.
 Ktoś czeka już w kręgu runicznym. Stań obok.|Someone is already waiting in the rune circle. Stand next to them.|Noen venter allerede i runesirkelen. Still deg ved siden av.|Kažkas jau laukia runų rate. Atsistok šalia.
+Wyprawy, w które grasz|Quests you play yourself|Ferder du spiller selv|Žygiai, kuriuos žaidi pats
+Sam prowadzisz bohatera przez dziki las: zbierasz łup, rozpalasz ogniska i pokonujesz wodza.|You lead the hero through the wild forest yourself: gather loot, light campfires and defeat the chief.|Du leder helten gjennom villskogen selv: samle bytte, tenn bål og bekjemp høvdingen.|Pats vedi herojų per laukinį mišką: renki grobį, kuri laužus ir nugali vadą.
+Wspólne wyprawy|Quests together|Ferder sammen|Bendri žygiai
+Zaproś znajomych i idźcie razem, nawet w sześć osób. Łup dostaje każdy.|Invite friends and go together, even six at once. Everyone gets the loot.|Inviter venner og dra sammen, opptil seks personer. Alle får bytte.|Pakviesk draugus ir keliaukite kartu, net šešiese. Grobį gauna kiekvienas.
+Zobacz wyprawy|See the quests|Se ferdene|Žiūrėti žygius
 `.trim().split('\n').map(l=>l.split('|'));
