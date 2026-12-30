@@ -2265,4 +2265,19 @@ Sam prowadzisz bohatera przez dziki las: zbierasz łup, rozpalasz ogniska i poko
 Wspólne wyprawy|Quests together|Ferder sammen|Bendri žygiai
 Zaproś znajomych i idźcie razem, nawet w sześć osób. Łup dostaje każdy.|Invite friends and go together, even six at once. Everyone gets the loot.|Inviter venner og dra sammen, opptil seks personer. Alle får bytte.|Pakviesk draugus ir keliaukite kartu, net šešiese. Grobį gauna kiekvienas.
 Zobacz wyprawy|See the quests|Se ferdene|Žiūrėti žygius
+Życie jednostek w najeździe: #% → #%, strażnicy u ciebie: # (to już najwięcej)|Unit health in raids: #% → #%, your guards: # (that is the maximum)|Enhetenes helse i plyndring: #% → #%, dine vakter: # (det er maks)|Karių gyvybės antpuolyje: #% → #%, tavo sargybiniai: # (tai daugiausia)
+Życie jednostek w najeździe: #% → #%, strażnicy u ciebie: #, kolejny na poziomie #|Unit health in raids: #% → #%, your guards: #, the next one at level #|Enhetenes helse i plyndring: #% → #%, dine vakter: #, neste på nivå #|Karių gyvybės antpuolyje: #% → #%, tavo sargybiniai: #, kitas #-ame lygyje
+Rośnie z każdą wygraną, a po przegranej spada. Im wyższy, tym większy łup.|It goes up with every win and drops after a loss. The higher it is, the bigger the loot.|Det øker med hver seier og synker etter et tap. Jo høyere, desto større bytte.|Jis kyla su kiekviena pergale ir krenta po pralaimėjimo. Kuo aukštesnis, tuo didesnis grobis.
+Teraz łup:|Loot now:|Bytte nå:|Grobis dabar:
+Umiejętność na wyprawę|Quest ability|Ferdighet på ferden|Žygio gebėjimas
+Ognisko|Campfire|Bål|Laužas
+Leczy i rozpala pochodnię. Płacisz drewnem z wyprawy.|Heals and relights the torch. You pay with wood from the quest.|Helbreder og tenner fakkelen. Du betaler med tømmer fra ferden.|Gydo ir uždega deglą. Moki žygio mediena.
+Wir toporów|Axe whirl|Øksevirvel|Kirvių viesulas
+Topory lecą we wszystkie strony. Co 14 sekund.|Axes fly in all directions. Every 14 seconds.|Økser flyr i alle retninger. Hvert 14. sekund.|Kirviai skrenda į visas puses. Kas 14 sekundžių.
+Odrzuca i ogłusza wrogów wokół ciebie. Co 13 sekund.|Pushes back and stuns enemies around you. Every 13 seconds.|Skyver bort og lammer fiender rundt deg. Hvert 13. sekund.|Atstumia ir apsvaigina priešus aplink tave. Kas 13 sekundžių.
+Przez 3 sekundy nic nie rani ciebie ani nikogo obok. Co 17 sekund.|For 3 seconds nothing hurts you or anyone next to you. Every 17 seconds.|I 3 sekunder skader ingenting deg eller noen ved siden av. Hvert 17. sekund.|3 sekundes niekas nežeidžia tavęs ir šalia esančių. Kas 17 sekundžių.
+Robi się ciemno. Drewno podsyca pochodnię.|It is getting dark. Wood feeds the torch.|Det mørkner. Tømmer gir fakkelen liv.|Temsta. Mediena maitina deglą.
+Pochodnia gaśnie! Zetnij drzewo.|The torch is going out! Chop down a tree.|Fakkelen slukner! Fell et tre.|Deglas gęsta! Nukirsk medį.
+Przed drogą wybierasz, co robi guzik obok uniku: ognisko, wir toporów, okrzyk albo tarcza. Wybór zmienisz przed każdą wyprawą.|Before you set off, you choose what the button next to dodge does: campfire, axe whirl, war cry or shield. You can change it before every quest.|Før avreise velger du hva knappen ved siden av unnvik gjør: bål, øksevirvel, krigsrop eller skjold. Du kan bytte før hver ferd.|Prieš kelionę pasirenki, ką daro mygtukas šalia vengimo: laužas, kirvių viesulas, kovos šūksnis ar skydas. Gali keisti prieš kiekvieną žygį.
+Koszt wyprawy|Quest cost|Ferdens pris|Žygio kaina
 `.trim().split('\n').map(l=>l.split('|'));

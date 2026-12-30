@@ -13,7 +13,7 @@ const pakZ=(e,g)=>{const q=pak1(e,g);if(q)q.g=e.g??g.h.p.nr;return q},pak1=(e,g)
 const stanG=(g,ev)=>({t:r2(g.t),f:r2(g.poch),H:g.H.map(h=>h.brak?0:[r2(h.x),r2(h.z),r2(h.dir),h.mv?1:0,r2(h.hp),h.lezy,r2(h.rat),r2(h.mx),h.p.nr]),l:[r2(g.lup.w),r2(g.lup.z),r2(g.lup.s),g.item,r2(g.xp)],
  G:[...new Set(g.H.filter((h,i)=>i&&!h.brak).map(h=>h.p))].map(p=>{const q=p===g.p?g:p;return[p.nr,q.open?1:0,r2(q.krt||0),q.E.filter(e=>e.hp>0).map(e=>[e.id,KN.indexOf(e.k),r2(e.x),r2(e.z),r2(e.dir),r2(e.hp/e.mx),r2(Math.max(0,e.wt)),r2(Math.max(0,e.st)),e.co||0,r2(e.ce||0),e.mv,r2(e.at)])]}),e:ev});
 /* ruch gościa numer i dociera do gospodarza */
-const odGosc=(g,m,i=1)=>{const h=g.H[i];if(!h||h.brak||g.over)return;/* gość jest gdzie indziej, niż myśli: zgubiła się wiadomość o przejściu, więc leci jeszcze raz */if(m.p!==h.p.nr){if((h.zle=(h.zle||0)+1)>4){h.zle=0;g.ev.push({k:'polana',w:i,od:-2,n:0,p:h.p.nr,g:h.p.nr})}return}h.zle=0;if(!h.lezy){if(h.nx==null){h.x=m.x;h.z=m.z}h.nx=cl(+m.x||0,-g.A-2,g.A+2);h.nz=cl(+m.z||0,-g.B-2,g.B+2);h.ndir=+m.d||0;h.nmv=m.v?1:0}if(m.a?.length){g.w(h.p,()=>{for(const a of m.a)if(a==='u'){if(g.unik(0,0,h))h.ut=.22}else if(a==='o')g.ognisko(h)});g.na(g.h.p)}};
+const odGosc=(g,m,i=1)=>{const h=g.H[i];if(!h||h.brak||g.over)return;/* gość jest gdzie indziej, niż myśli: zgubiła się wiadomość o przejściu, więc leci jeszcze raz */if(m.p!==h.p.nr){if((h.zle=(h.zle||0)+1)>4){h.zle=0;g.ev.push({k:'polana',w:i,od:-2,n:0,p:h.p.nr,g:h.p.nr})}return}h.zle=0;if(!h.lezy){if(h.nx==null){h.x=m.x;h.z=m.z}h.nx=cl(+m.x||0,-g.A-2,g.A+2);h.nz=cl(+m.z||0,-g.B-2,g.B+2);h.ndir=+m.d||0;h.nmv=m.v?1:0}if(m.a?.length){g.w(h.p,()=>{for(const a of m.a)if(a==='u'){if(g.unik(0,0,h))h.ut=.22}else if(a==='o')g.umiej(h)});g.na(g.h.p)}};
 /* gość */
 class Gosc extends Gra{
  step(dt,jx=0,jz=0){if(this.over)return;this.t+=dt;this.noc=nocT(this.t);this.K=this.H.filter(h=>h.p===this.p&&!h.brak);for(const h of this.K)this.idzie(h,dt,h===this.h?jx:0,h===this.h?jz:0);
@@ -23,6 +23,7 @@ class Gosc extends Gra{
   for(const i of this.I){i.t+=dt;if(i.k==='jagody')continue;if(i.vx){i.x=cl(i.x+i.vx*dt,-this.A+.3,this.A-.3);i.z=cl(i.z+i.vz*dt,-this.B+.3,this.B-.3);i.vx*=1-4*dt;i.vz*=1-4*dt;if(i.t>.4)i.vx=0}const h=this.bliski(i.x,i.z),d=hyp(i.x-h.x,i.z-h.z);if(i.t>.35&&d>.4&&d<(this.open?14:2)){const v=Math.min(d,(7+i.t*13)*dt);i.x+=(h.x-i.x)/d*v;i.z+=(h.z-i.z)/d*v}}}
  unik(jx,jz){const r=super.unik(jx,jz);if(r)this.akc.push('u');return r}
  ognisko(){if(!this.mozeOgn()||this.h.lezy)return 0;this.akc.push('o');return 1}
+ umiej(){const h=this.h,u=root.WYS.UM[h.um];if(!u||h.um==='ogn')return this.ognisko();if(this.over||h.lezy||h.uk>0)return 0;h.uk=u.c;this.akc.push('o');return 1}
  get akc(){return this._a??=[]}
  ruchDo(){const h=this.h,a=this.akc;this._a=[];return{p:this.p.nr,x:r2(h.x),z:r2(h.z),d:r2(h.dir),v:h.mv?1:0,a}}
  wrog9(id,r,x,z,m){const k=KN[r]||'owca',W=WR[k],e={k,W,x,z,sx:x,sz:z,hp:m||1,mx:m||1,r:W.r,dir:0,cd:0,st:0,wt:0,hurt:0,mv:0,ph:id,at:0,id,nr:0};this.E.push(e);return e}
@@ -43,7 +44,7 @@ class Gosc extends Gra{
    else if(k==='ognisko'){this.O.push(e.o);this.ev.push(e)}else if(k==='zgaslo'){const o=ob(e.id);if(o){this.O=this.p.O=this.O.filter(q=>q!==o);this.ev.push({k,o})}}
    else if(k==='czysto'){if(!this.p.cz)this.czysto()}
    /* swój unik gość już zrobił u siebie */else if(k==='unik'&&e.w===ja);
-   else{const h=H[e.w];if(k==='rzut'&&h)h.at=1;if(k==='au'&&h)h.inv=.55;if(k==='unik'&&h)h.ut=.19;if(k==='wygrana')this.over='wygrana';if(k==='padl')this.over='koniec';this.ev.push(e)}}
+   else{const h=H[e.w];if(k==='rzut'&&h)h.at=1;if(k==='au'&&h)h.inv=.55;if(k==='unik'&&h)h.ut=.19;if(k==='tarcza')for(const q of this.K)if(!q.lezy&&hyp(q.x-e.x,q.z-e.z)<2.4)q.ta=root.WYS.UM.tar.l;if(k==='okrzyk')this.P=this.P.filter(p=>p.moj||hyp(p.x-e.x,p.z-e.z)>4.8);if(k==='wygrana')this.over='wygrana';if(k==='padl')this.over='koniec';this.ev.push(e)}}
   const G_=(m.G||[]).find(q=>q[0]===this.p.nr);if(G_&&G_[1]&&!this.open&&!this.p.cz)this.czysto();
   this.t=Math.abs(this.t-m.t)>.6?m.t:this.t+(m.t-this.t)*.1;this.poch=m.f;if(G_)this.krt=G_[2];[this.lup.w,this.lup.z,this.lup.s,this.item,this.xp]=m.l;
   (m.H||[]).forEach((q,i)=>{const h=H[i];if(!h)return;if(!q){if(!h.brak){h.brak=1;h.lezy=1;this.ev.push({k:'brak',w:i})}return}const[x,z,d,v,hp,le,ra,mx,pn]=q;if(i===ja){/* gdzie widzi mnie gospodarz: gdy to nie to samo co u mnie, Lacze.takt od razu to naprawia */this.wi=[x,z,pn];if(this.p.nr===pn&&(this.rs||le&&!h.lezy)){this.rs=0;h.x=x;h.z=z}}else{if(this.M[pn]&&h.p!==this.M[pn]){h.p=this.M[pn];h.nx=null}if(h.nx==null){h.x=x;h.z=z}h.nx=x;h.nz=z;h.ndir=d;h.nmv=v}h.hp=hp;h.lezy=le;h.rat=ra;h.mx=mx});
