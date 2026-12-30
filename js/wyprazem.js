@@ -3,7 +3,7 @@
    RAZEM.Lacze pilnuje rozmowy: powitanie, start, stan, ruch, pożegnanie. Kanały: główny (gospodarz -> wszyscy) i osobny dla każdego gościa (gość -> gospodarz),
    dzięki temu wiadomości jest kilka razy mniej. Test bez ekranu: node analiza/wyp2.js */
 (root=>{
-const{Gra,WR,nocT}=root.WYS,KN=Object.keys(WR),r2=v=>Math.round(v*100)/100,hyp=Math.hypot,cl=(v,a,b)=>Math.max(a,Math.min(b,v));
+const{Gra,WR,nocT,plyn}=root.WYS,/* co ile ms leci stan (gospodarz) i ruch (gość). Im więcej osób, tym rzadziej: serwer przyjmuje ograniczoną liczbę wiadomości na sekundę, a postaci i tak idą płynnie (WYS.plyn) */CO=n=>n>4?190:n>2?150:100,KN=Object.keys(WR),r2=v=>Math.round(v*100)/100,hyp=Math.hypot,cl=(v,a,b)=>Math.max(a,Math.min(b,v));
 const zaok=o=>{const q={};for(const k in o){const v=o[k];if(k==='e'||k==='o'||k==='i'||v===undefined||typeof v==='object')continue;q[k]=typeof v==='number'?r2(v):v}return q};
 /* wszystko, co leży na polanie: gość dostaje to przy wejściu, bo mogła się zmienić, gdy go tam nie było */
 const migawka=p=>({O:p.O.map(o=>({...zaok(o),s:Math.min(.99,r2(o.s||0))})),I:p.I.map(zaok),c:p.cz?1:0,k:p.krag?1:0});
@@ -17,7 +17,7 @@ const odGosc=(g,m,i=1)=>{const h=g.H[i];if(!h||h.brak||g.over)return;/* gość j
 /* gość */
 class Gosc extends Gra{
  step(dt,jx=0,jz=0){if(this.over)return;this.t+=dt;this.noc=nocT(this.t);this.K=this.H.filter(h=>h.p===this.p&&!h.brak);for(const h of this.K)this.idzie(h,dt,h===this.h?jx:0,h===this.h?jz:0);
-  for(const e of this.E){e.hurt=Math.max(0,e.hurt-dt);e.at=Math.max(0,e.at-dt*3);e.wt=Math.max(0,e.wt-dt);if(e.sx!=null){const k=Math.min(1,dt*(e.st>0?20:13));e.x+=(e.sx-e.x)*k;e.z+=(e.sz-e.z)*k}}
+  for(const e of this.E){e.hurt=Math.max(0,e.hurt-dt);e.at=Math.max(0,e.at-dt*3);e.wt=Math.max(0,e.wt-dt);if(e.sx!=null)plyn(e,e.sx,e.sz,dt,e.mv||e.st>0)}
   for(const p of this.P){p.t+=dt;p.x+=p.dx*p.v*dt;p.z+=p.dz*p.v*dt;if(p.t>p.l||Math.abs(p.x)>this.A+.3||Math.abs(p.z)>this.B+.3||this.O.some(o=>o.k==='skala'&&hyp(p.x-o.x,p.z-o.z)<o.r+.08)||(p.moj?this.E.some(e=>hyp(p.x-e.x,p.z-e.z)<e.r+p.r):this.K.some(h=>!h.lezy&&hyp(p.x-h.x,p.z-h.z)<h.r+p.r)))p.x9=1}this.P=this.P.filter(p=>!p.x9);
   for(const q of this.Z)q.t+=dt;this.Z=this.Z.filter(q=>q.t<q.l);for(const o of this.O)if(o.k==='ogien')o.t+=dt;
   for(const i of this.I){i.t+=dt;if(i.k==='jagody')continue;if(i.vx){i.x=cl(i.x+i.vx*dt,-this.A+.3,this.A-.3);i.z=cl(i.z+i.vz*dt,-this.B+.3,this.B-.3);i.vx*=1-4*dt;i.vz*=1-4*dt;if(i.t>.4)i.vx=0}const h=this.bliski(i.x,i.z),d=hyp(i.x-h.x,i.z-h.z);if(i.t>.35&&d>.4&&d<(this.open?14:2)){const v=Math.min(d,(7+i.t*13)*dt);i.x+=(h.x-i.x)/d*v;i.z+=(h.z-i.z)/d*v}}}
@@ -50,6 +50,7 @@ class Gosc extends Gra{
   this.K=H.filter(h=>h.p===this.p&&!h.brak);if(!G_)return;const S=new Set();for(const[id,r,ex,ez,di,hf,wt,st,co,ce,mv,at]of G_[3]){S.add(id);const e=wr(id)||this.wrog9(id,r,ex,ez,1);e.sx=ex;e.sz=ez;e.dir=di;e.hp=hf*e.mx;e.wt=wt;e.st=st;e.co=co;e.ce=ce;e.mv=mv;if(at>e.at)e.at=at}this.E=this.E.filter(e=>S.has(e.id))}
 }
 /* rozmowa telefonów. o: ja (0 gospodarz), ile osób, dane (premie i wygląd), kanal(końcówka, odbiór) -> {wyslij(typ,dane),zamknij()}, umowa(lista danych), start(umowa, lista danych), wyszedl(numer), padl(czemu) */
+const nowsza=(a,b)=>{const x=String(a).split('.').map(Number),y=String(b).split('.').map(Number);for(let i=0;i<3;i++)if((x[i]||0)!==(y[i]||0))return(x[i]||0)>(y[i]||0);return false};
 class Lacze{
  constructor(o){this.o=o;this.ja=o.ja;this.on=1;this.z=[];this.g=null;this.byl=new Set();this.t0=Date.now();this.D=Array(o.ile).fill(null);this.D[o.ja]=o.dane;this.ost=Array(o.ile).fill(0);
   this.kg=o.kanal('',(t,d)=>this.odb(t,d,0));this.kk=[];if(this.ja===0)for(let i=1;i<o.ile;i++)this.kk[i]=o.kanal(':'+i,(t,d)=>this.odb(t,d,i));else this.kk[this.ja]=o.kanal(':'+this.ja,()=>{});
@@ -57,20 +58,21 @@ class Lacze{
  /* powitanie: goście wołają na swoich kanałach, gospodarz zbiera wszystkich, a po 12 sekundach rusza z tymi, którzy są */
  czesc(){if(!this.on)return;const t=Date.now()-this.t0;
   if(this.ja){if(this.st)return clearInterval(this.wit);if(t>3e4)return this.padl('brak');this.kk[this.ja].wyslij('czesc',this.o.dane);return}
-  if(!this.st){const sa=this.D.filter(Boolean).length;if(sa<this.o.ile&&(t<12e3||sa<2))return t>3e4?this.padl('brak'):0;const L=this.D.map(d=>d||0);this.st={...this.o.umowa(L.filter(Boolean)),L};this.kg.wyslij('start',this.st);this.o.start(this.st,L);this.ts=Date.now()}
+  if(!this.st){const sa=this.D.filter(Boolean).length;if(sa<this.o.ile&&(t<12e3||sa<2))return t>3e4?this.padl('brak'):0;const L=this.D.map(d=>d||0);this.st={...this.o.umowa(L.filter(Boolean)),L,wer:this.o.wer};this.kg.wyslij('start',this.st);this.o.start(this.st,L);this.ts=Date.now()}
   /* dopóki ktoś nie potwierdził ruchem, start leci jeszcze raz */else if(Date.now()-this.ts>15e3||this.D.every((d,i)=>!i||!d||this.ost[i]>this.ts))clearInterval(this.wit);else this.kg.wyslij('start',this.st)}
  odb(t,d,i){if(!this.on)return;this.ost[i]=Date.now();
-  if(this.ja===0){if(t==='czesc'){if(!this.st)this.D[i]=d;else if(this.D[i])this.kg.wyslij('start',this.st)}else if(t==='pa')this.odszedl(i);else if(t==='ruch'&&this.g){this.byl.add(i);odGosc(this.g,d,i)}}
-  else if(t==='start'){if(!this.st){if(!d.L?.[this.ja])return;this.st=d;this.D=d.L;this.o.start(d,d.L)}}
+  if(this.ja===0){if(t==='czesc'){/* inna wersja gry zbudowałaby inną mapę, więc taki telefon nie rusza z nami */if(d?.v!==this.o.wer){this.kg.wyslij('wersja',{i,v:this.o.wer});if(!this.zl?.has(i)){(this.zl??=new Set()).add(i);this.o.stara?.(i)}return}if(!this.st)this.D[i]=d;else if(this.D[i])this.kg.wyslij('start',this.st)}else if(t==='pa')this.odszedl(i);else if(t==='ruch'&&this.g){this.byl.add(i);odGosc(this.g,d,i)}}
+  else if(t==='wersja'){if(d.i===this.ja&&!this.st)this.padl(nowsza(this.o.wer,d.v)?'gosp':'stara')}
+  else if(t==='start'){if(!this.st){if(d.wer!==this.o.wer)return this.padl('gosp');if(!d.L?.[this.ja])return;this.st=d;this.D=d.L;this.o.start(d,d.L)}}
   else if(t==='pa')this.padl('wyszedl');else if(t==='stan'&&this.g){this.zyje=1;if(d.n>(this.nr||0)){this.nr=d.n;this.g.od(d)}}}
  odszedl(i){if(!this.D[i])return;this.D[i]=null;if(this.g){this.g.usun_(i);this.o.wyszedl?.(i,this.D.filter(Boolean).length)}}
- /* co klatkę; ev: zdarzenia, które widok zaraz wyczyści. W większej grupie stan leci 8 razy na sekundę, a ruch tylko wtedy, gdy coś się zmieniło */
+ /* co klatkę; ev: zdarzenia, które widok zaraz wyczyści. W większej grupie stan leci rzadziej, a ruch tylko wtedy, gdy coś się zmieniło */
  takt(g,ms){if(!this.on)return;const T=Date.now();if(!this.g){this.g=g;this.ost=this.ost.map(()=>T);if(!this.ja)this.D.forEach((d,i)=>d||g.usun_(i))}
   this.ac=(this.ac||0)+ms;
   if(this.ja===0){if(!this.zyje)this.zyje=this.D.every((d,i)=>!i||!d||this.byl.has(i));for(const e of g.ev){const p=pakZ(e,g);if(p)this.z.push(p)}
-   if(this.ac>=(this.o.ile>2?125:100)||g.over&&this.z.length){this.ac=0;this.nr=(this.nr||0)+1;const s=stanG(g,this.z);s.n=this.nr;this.z=[];this.kg.wyslij('stan',s)}
+   if(this.ac>=CO(this.o.ile)||g.over&&this.z.length){this.ac=0;this.nr=(this.nr||0)+1;const s=stanG(g,this.z);s.n=this.nr;this.z=[];this.kg.wyslij('stan',s)}
    for(let i=1;i<this.D.length;i++)if(this.D[i]&&T-this.ost[i]>9e3)this.odszedl(i)}
-  else{if(this.ac>=(this.o.ile>2?125:100)){this.ac=0;const r=g.ruchDo(),q=[r.p,r.x,r.z,r.v].join();if(q!==this.pq||r.a.length||T-(this.pt||0)>900){this.pq=q;this.pt=T;this.kk[this.ja].wyslij('ruch',r)}}
+  else{if(this.ac>=CO(this.o.ile)){this.ac=0;const r=g.ruchDo(),q=[r.p,r.x,r.z,r.v].join();if(q!==this.pq||r.a.length||T-(this.pt||0)>900){this.pq=q;this.pt=T;this.kk[this.ja].wyslij('ruch',r)}}
    if(T-this.ost[0]>9e3)this.padl('cisza')}}
  padl(cz){if(!this.on)return;this.zamknij(0);this.o.padl?.(cz)}
  zamknij(pa=1){if(!this.on)return;this.on=0;clearInterval(this.wit);if(pa)try{(this.ja?this.kk[this.ja]:this.kg).wyslij('pa',{})}catch{}setTimeout(()=>{for(const k of[this.kg,...this.kk])try{k?.zamknij()}catch{}},400)}

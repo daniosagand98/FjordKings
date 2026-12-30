@@ -1960,6 +1960,14 @@ Gramy tylko online|Online only|Bare på nett|Tik prisijungus
 Bez internetu możesz oglądać osadę. Dzięki temu trudniej oszukiwać.|Without internet you can look at your village. This makes cheating harder.|Uten internett kan du se på landsbyen. Da blir det vanskeligere å jukse.|Be interneto gali apžiūrėti kaimą. Taip sunkiau sukčiauti.
 Karty bronią osady|Cards defend your village|Kort forsvarer landsbyen|Kortos gina kaimą
 Od 4. poziomu chaty wybrane karty same biją napastników.|From hall level 4, chosen cards fight attackers on their own.|Fra hallnivå 4 slåss utvalgte kort mot angripere selv.|Nuo 4 menės lygio pasirinktos kortos pačios muša užpuolikus.
+Pobieram nową wersję gry. Chwilę to potrwa...|Getting the new version of the game. One moment...|Henter den nye versjonen av spillet. Et øyeblikk...|Atsisiunčiu naują žaidimo versiją. Palauk akimirką...
+Ten gracz ma inną wersję gry i musi ją odświeżyć:|This player has a different version of the game and must refresh it:|Denne spilleren har en annen versjon av spillet og må laste inn på nytt:|Šis žaidėjas turi kitą žaidimo versiją ir turi ją atnaujinti:
+Masz starszą wersję gry. Pobieram nową...|You have an older version of the game. Getting the new one...|Du har en eldre versjon av spillet. Henter den nye...|Turi senesnę žaidimo versiją. Atsisiunčiu naują...
+Gospodarz ma inną wersję gry. Niech odświeży stronę i zaprosi jeszcze raz.|The host has a different version of the game. Ask them to refresh and invite you again.|Verten har en annen versjon av spillet. Be verten laste inn på nytt og invitere igjen.|Vedlys turi kitą žaidimo versiją. Tegul atnaujina puslapį ir pakviečia dar kartą.
+Dotknij postaci na obrazku, żeby obejrzeć ją w 3D z każdej strony.|Tap a character in the picture to see it in 3D from every side.|Trykk på en figur på bildet for å se den i 3D fra alle sider.|Paliesk veikėją paveikslėlyje ir apžiūrėk jį 3D iš visų pusių.
+Obejrzyj w 3D|See in 3D|Se i 3D|Žiūrėti 3D
+Obracaj palcem, przybliżaj dwoma|Drag to turn, pinch to zoom|Dra for å snu, knip for å zoome|Suk pirštu, artink dviem
+Nie udało się wczytać. Spróbuj jeszcze raz.|Could not load. Try again.|Kunne ikke lastes inn. Prøv igjen.|Nepavyko įkelti. Bandyk dar kartą.
 Na rynku handlują gracze od 5. poziomu.|The market is for players from level 5.|Markedet er for spillere fra nivå 5.|Turguje prekiauja žaidėjai nuo 5 lygio.
 Z tym graczem już dziś handlowałeś. Wróć jutro.|You already traded with this player today. Come back tomorrow.|Du har alt handlet med denne spilleren i dag. Kom tilbake i morgen.|Su šiuo žaidėju šiandien jau prekiavai. Grįžk rytoj.
 Rynek graczy|Player market|Spillermarkedet|Žaidėjų turgus
