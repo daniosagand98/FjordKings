@@ -1960,7 +1960,7 @@ Gramy tylko online|Online only|Bare på nett|Tik prisijungus
 Bez internetu możesz oglądać osadę. Dzięki temu trudniej oszukiwać.|Without internet you can look at your village. This makes cheating harder.|Uten internett kan du se på landsbyen. Da blir det vanskeligere å jukse.|Be interneto gali apžiūrėti kaimą. Taip sunkiau sukčiauti.
 Karty bronią osady|Cards defend your village|Kort forsvarer landsbyen|Kortos gina kaimą
 Od 4. poziomu chaty wybrane karty same biją napastników.|From hall level 4, chosen cards fight attackers on their own.|Fra hallnivå 4 slåss utvalgte kort mot angripere selv.|Nuo 4 menės lygio pasirinktos kortos pačios muša užpuolikus.
-Na rynku handlują gracze od 5. poziomu, z kontem starszym niż trzy dni.|The market is for players from level 5 with an account older than three days.|Markedet er for spillere fra nivå 5 med en konto eldre enn tre dager.|Turguje prekiauja žaidėjai nuo 5 lygio, kurių paskyra senesnė nei trys dienos.
+Na rynku handlują gracze od 5. poziomu.|The market is for players from level 5.|Markedet er for spillere fra nivå 5.|Turguje prekiauja žaidėjai nuo 5 lygio.
 Z tym graczem już dziś handlowałeś. Wróć jutro.|You already traded with this player today. Come back tomorrow.|Du har alt handlet med denne spilleren i dag. Kom tilbake i morgen.|Su šiuo žaidėju šiandien jau prekiavai. Grįžk rytoj.
 Rynek graczy|Player market|Spillermarkedet|Žaidėjų turgus
 Kupuj od innych i wystawiaj swoje rzeczy|Buy from others and sell your own things|Kjøp fra andre og selg dine egne ting|Pirk iš kitų ir parduok savo daiktus
