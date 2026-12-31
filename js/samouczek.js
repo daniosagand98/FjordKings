@@ -31,7 +31,7 @@ window.SAM0=E=>{const R=[
  ['obh','Obróć bohatera','Przesuń palcem po bohaterze, żeby obejrzeć go z każdej strony. Każdy przedmiot, który założysz, zmienia jego wygląd.','#v-hero .mdw','hero'],
  ['ple','Plecak','Tu trafiają znaleziska. Dotknij przedmiotu, żeby porównać go z noszonym, założyć albo przetopić na surowce.','#bag','hero'],
  ['prz','Porównywanie przedmiotów','Przytrzymaj palcem dowolny przedmiot: w plecaku, na rynku, w kuźni albo przy znalezisku. Zobaczysz obok to, co teraz nosisz, i co się zmieni.','#bag','hero'],
- ['kpo','Karty pomocy','Na wygranych wyprawach i u bossa bardzo rzadko trafisz kartę pomocy. Jedne skracają budowę, inne od razu dolewają miodu. Użyjesz ich tutaj, w kolejce budowy albo przy beczce z miodem.','#v-hero .kpk','hero'],
+ ['kpo','Karty pomocy','Na wygranych wyprawach i u bossa bardzo rzadko trafisz kartę pomocy. Jedne skracają budowę, inne od razu dolewają miodu. Leżą w plecaku razem z przedmiotami. Użyjesz ich tutaj, w kolejce budowy albo przy beczce z miodem.','#bag','hero'],
  ['sta','Punkty bohatera','Za każdy poziom bohatera rozdajesz punkty. Siła i wytrzymałość wzmacniają załogę, a spryt wzmacnia zaklęcia i pomaga na wyprawach.','#staty','hero'],
  ['tal','Drzewko talentów','Za kolejne poziomy wybierasz też talenty. Jedne wzmacniają atak, inne obronę, a jeszcze inne osadę.','#talc','hero']]],
 ['Kuźnia','Wiesz, że przedmioty można ulepszać?',[
@@ -46,10 +46,12 @@ window.SAM0=E=>{const R=[
  ['ryn','Rynek graczy','Na rynku kupisz przedmioty i surowce od innych graczy. Możesz też wystawić swoje.','#panel [data-ry]','b:targ']]],
 ['Obrona','Ktoś w końcu nas napadnie. Przygotujemy osadę?',[
  ['obr','Obrona osady','Ustaw wieże, ich ulepszenia i pułapki. Punkty na obronę daje strażnica, więc ją też rozbudowuj.','#v-najazd .twr','def'],
- ['kob','Karty w obronie','Wybrane karty pilnują osady i same biją napastników, ale nie płyną wtedy na najazdy. Miejsca odblokowuje chata jarla.','#v-najazd .card:has(.kr4)','def']]],
+ ['kob','Karty w obronie','Wybrane karty pilnują osady i same biją napastników, ale nie płyną wtedy na najazdy. Miejsca odblokowuje chata jarla.','#v-najazd .card:has(.kr4)','def'],
+ ['umo','Umocnij osadę','Masz za dużo surowców? Za drewno, żelazo i łososie wzmocnisz całą obronę na dobę. Są trzy stopnie, a każdy następny jest mocniejszy i droższy.','#v-najazd [data-um]','def']]],
 ['Znajomi','We dwóch łupi się raźniej. Pokazać ci znajomych?',[
  ['zna','Znajomi','Dodaj znajomego po nazwie. Możecie na siebie napadać, wymieniać się rzeczami i ścigać.','#v-znajomi input','znajomi'],
- ['wym','Wymiany i wspólne najazdy','Przy znajomym znajdziesz najazd na jego osadę i wyścig, kto szybciej złupi jarla. W zakładce Wymiany dasz mu przedmioty i surowce, a w jego profilu odwiedzisz osadę.','#v-znajomi .seg','znajomi']]],
+ ['wym','Wymiany i wspólne najazdy','Przy znajomym znajdziesz najazd na jego osadę i wyścig, kto szybciej złupi jarla. W zakładce Wymiany dasz mu przedmioty i surowce, a w jego profilu odwiedzisz osadę.','#v-znajomi .seg','znajomi'],
+ ['mlt','Podaj młotek','Gdy u znajomego trwa budowa, odwiedź jego osadę i podaj mu młotek. Skrócisz mu budowę o pięć minut, a sam dostaniesz łyk miodu. Każdemu pomożesz raz dziennie.','#v-znajomi .seg','znajomi']]],
 ['Nagrody','Chcesz zobaczyć, gdzie czekają nagrody?',[
  ['osi','Osiągnięcia','Za swoje wyczyny zbierasz gwiazdki i nagrody. Czerwona kropka znaczy, że coś na ciebie czeka.','#s-ach','osada'],
  ['ran','Trofea i ranking','Za wygrane najazdy dostajesz trofea. Dotknij pucharu, żeby zobaczyć, kto rządzi na fiordzie.','#trb','osada'],
@@ -62,7 +64,7 @@ window.SAM0=E=>{const R=[
  ['ust','Ustawienia','Tu zmienisz język, grafikę, dźwięk i powiadomienia. Tu też możesz włączyć samouczek jeszcze raz.','#sn','osada'],
  ['wgl','Trzy wyglądy gry','W Ustawieniach, w dziale Grafika, wybierzesz wygląd: Stary, Bajkowy albo Realistyczny. Gra uruchomi się wtedy ponownie, a twój postęp zostanie.','#sn','osada'],
  ['por','Pora dnia','Tym guzikiem przełączasz świt, dzień, zmierzch i noc. Ostatnie dotknięcie przywraca zwykły cykl.','#s-time','osada']]]];
-const $=s=>document.querySelector(s),ALL=R.flatMap(([n,,L],r)=>L.map((k,i)=>({id:k[0],t:k[1],d:k[2],e:k[3],w:k[4],r,i,n,z:L.length}))),/* wybór wyglądu gry i guzik pory dnia ma tylko konto testowe */AL=()=>ALL.filter(k=>E.test()||!['wgl','por','umj','bos','kpo'].includes(k.id)).filter(k=>k.id!=='obh'||window.MD?.da(E.S)),st=()=>{const S=E.S;if(S.sam?.v!==2||!Array.isArray(S.sam.o))S.sam={v:2,o:[]};return S.sam},ma=id=>st().o.includes(id);
+const $=s=>document.querySelector(s),ALL=R.flatMap(([n,,L],r)=>L.map((k,i)=>({id:k[0],t:k[1],d:k[2],e:k[3],w:k[4],r,i,n,z:L.length}))),/* wybór wyglądu gry i guzik pory dnia ma tylko konto testowe */AL=()=>ALL.filter(k=>E.test()||!['wgl','por','umj','bos','kpo','umo','mlt'].includes(k.id)).filter(k=>k.id!=='obh'||window.MD?.da(E.S)),st=()=>{const S=E.S;if(S.sam?.v!==2||!Array.isArray(S.sam.o))S.sam={v:2,o:[]};return S.sam},ma=id=>st().o.includes(id);
 /* od: kiedy ostatnio coś pokazywaliśmy, byl: ostatnie miejsce gracza, sk: odłożone na później (do końca tej gry) */let od=Date.now()-6e4,byl='osada',sk=new Set(),zap=null;let Q=null,at=0,el=null,raf=0,tg=null,ost='';
 const wid=e=>{const r=e.getBoundingClientRect();return r.width>2&&r.height>2&&getComputedStyle(e).visibility!=='hidden'};
 const cel=k=>{for(const s of k.e.split('|')){if(!s)continue;for(const e of document.querySelectorAll(s))if(wid(e))return e}return null};
