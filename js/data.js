@@ -181,7 +181,7 @@ const FG={n:5,p:.15};
 /* miejsca w plecaku: 3 na początku, 8 od 25 poziomu */
 const BGL=[1,1,1,5,10,15,20,25],bagN=lv=>BGL.filter(l=>lv>=l).length;
 /* wyprawy: szansa podstawowa i premia za spryt, która maleje, im więcej go masz; na wyższym poziomie potrzeba go więcej */
-const DIFF=[{n:'Spacerek',t:60,m:8,k:.8,x:1.1,ch:82,mx:94,it:.16},{n:'Porządna wyprawa',t:180,m:14,k:1.8,x:2.6,ch:60,mx:84,it:.28},{n:'Głupi pomysł',t:480,m:22,k:3.6,x:5.5,ch:38,mx:68,it:.45}],qCh=(d,sp,lv)=>Math.min(DIFF[d].mx,Math.round(DIFF[d].ch+30*sp/(sp+12+4*lv)));
+/* t: czas w sekundach. Wysłany bohater wraca po takim czasie, jaki zajmuje zwykle ta sama wyprawa w grze (2, 5 i 10 minut), więc na karcie jest jeden czas */const DIFF=[{n:'Spacerek',t:120,m:8,k:.8,x:1.1,ch:82,mx:94,it:.16},{n:'Porządna wyprawa',t:300,m:14,k:1.8,x:2.6,ch:60,mx:84,it:.28},{n:'Głupi pomysł',t:600,m:22,k:3.6,x:5.5,ch:38,mx:68,it:.45}],qCh=(d,sp,lv)=>Math.min(DIFF[d].mx,Math.round(DIFF[d].ch+30*sp/(sp+12+4*lv)));
 /* h: {lv, a:{sila,wytrz,spryt} razem z przedmiotami, eq:[przedmioty], tal:{klucz:poziom}} */
 const mods=h=>{const m=M0(),a=h.a||{},e=k=>Math.max(0,(a[k]||0)-5);m.dm+=.012*((h.lv||1)-1)+AT.sila*e('sila');m.hm+=.012*((h.lv||1)-1)+AT.wytrz*e('wytrz');m.sp+=.012*((h.lv||1)-1)+AT.spryt*e('spryt');m.start+=e('spryt')/AT.sprytM;for(const t in h.tal||{}){const n=TN[t];if(n?.f&&h.tal[t])n.f(m,n.v*h.tal[t])}for(const i of h.eq||[]){const v=abV(i);if(v)ABL[i.a].f(m,v)}return m};
 

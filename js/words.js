@@ -2375,4 +2375,6 @@ Mocniejsze osady|Stronger villages|Sterkere landsbyer|Stipresni kaimai
 Obrona wszystkich osad jest o #% silniejsza. Napastnik musi się teraz naprawdę postarać.|The defence of every village is #% stronger. Attackers now really have to work for it.|Forsvaret i alle landsbyer er # % sterkere. Nå må angriperen virkelig anstrenge seg.|Visų kaimų gynyba # % stipresnė. Dabar puolėjui teks gerokai pasistengti.
 Przytrzymaj przedmiot|Hold an item|Hold på en gjenstand|Palaikyk daiktą
 Przytrzymaj palcem dowolny przedmiot, a zobaczysz porównanie z tym, co nosisz.|Press and hold any item to compare it with what you are wearing.|Hold fingeren på en gjenstand for å sammenligne den med det du har på deg.|Palaikyk pirštą ant bet kurio daikto ir pamatysi palyginimą su tuo, ką dėvi.
+szansa #%|chance #%|sjanse #%|tikimybė #%
+Przedmiot: #%|Item: #%|Gjenstand: #%|Daiktas: #%
 `.trim().split('\n').map(l=>l.split('|'));
