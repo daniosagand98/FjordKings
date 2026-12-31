@@ -2288,4 +2288,48 @@ Zostawiasz beczkę, która zaraz wybucha. Uciekaj! Co 13 sekund.|You leave a keg
 Łyk miodu|Sip of mead|En slurk mjød|Gurkšnis midaus
 Leczy i rozpędza ciebie i osoby obok. Co 30 sekund.|Heals and speeds up you and those next to you. Every 30 seconds.|Helbreder og gir fart til deg og dem ved siden av. Hvert 30. sekund.|Gydo ir pagreitina tave ir šalia esančius. Kas 30 sekundžių.
 Strzały z nieba spadają na najbliższych wrogów. Co 14 sekund.|Arrows fall from the sky on the nearest enemies. Every 14 seconds.|Piler faller fra himmelen på de nærmeste fiendene. Hvert 14. sekund.|Strėlės krinta iš dangaus ant artimiausių priešų. Kas 14 sekundžių.
+Walka z bossem|Boss fight|Bosskamp|Kova su bosu
+Wspólny boss|Shared boss|Felles boss|Bendras bosas
+Wezwanie na bossa!|Called to the boss!|Innkalt til bossen!|Kviečia prie boso!
+Bijecie razem na żywo przez półtorej minuty. Kto pomoże, dostaje część łupu.|You fight together live for a minute and a half. Everyone who helps gets a share of the loot.|Dere slåss sammen direkte i halvannet minutt. Alle som hjelper, får en del av byttet.|Kovojate kartu gyvai pusantros minutės. Kas padeda, gauna grobio dalį.
+Boss jest jeszcze na próbę, tylko dla wybranych.|The boss is still being tested by a chosen few.|Bossen testes fortsatt av noen få.|Bosą dar bando tik keli išrinktieji.
+Odpływa za:|Leaves in:|Drar om:|Išplaukia po:
+Pokonany! Następny boss za:|Defeated! Next boss in:|Beseiret! Neste boss om:|Nugalėtas! Kitas bosas po:
+Uciekł z resztką życia.|It got away, barely alive.|Den slapp unna med nød og neppe.|Pabėgo vos gyvas.
+Nikt go jeszcze nie uderzył. Bądź pierwszy!|Nobody has hit it yet. Be the first!|Ingen har slått den ennå. Bli den første!|Dar niekas jam nesmogė. Būk pirmas!
+Twoje obrażenia:|Your damage:|Skaden din:|Tavo žala:
+Twoje obrażenia|Your damage|Skaden din|Tavo žala
+miejsce # z #|place # of #|plass # av #|vieta # iš #
+Ten sam boss i jedno wspólne życie dla wszystkich. Kto pomoże, dostaje łup.|The same boss and one shared life for everyone. Whoever helps gets loot.|Samme boss og ett felles liv for alle. Alle som hjelper, får bytte.|Tas pats bosas ir viena bendra gyvybė visiems. Kas padeda, gauna grobio.
+Atakuj|Attack|Angrip|Pulk
+Ze znajomymi|With friends|Med venner|Su draugais
+Zostało dziś ataków: # z #|Attacks left today: # of #|Angrep igjen i dag: # av #|Šiandien liko atakų: # iš #
+Dziś już nie masz ataków. Jutro dostaniesz nowe, a teraz zwołaj innych!|No attacks left today. You get new ones tomorrow, so call the others now!|Ingen angrep igjen i dag. Du får nye i morgen, så kall på de andre nå!|Šiandien atakų nebeliko. Rytoj gausi naujų, o dabar kviesk kitus!
+Odbierz łup|Collect loot|Hent byttet|Atsiimti grobį
+Zwołaj ludzi linkiem|Call people with a link|Kall folk med lenke|Kviesk žmones nuoroda
+Próba: życie bossa i pozostali gracze są na razie udawani.|Trial: the boss's life and the other players are simulated for now.|Prøve: bossens liv og de andre spillerne er foreløpig simulert.|Bandymas: boso gyvybė ir kiti žaidėjai kol kas netikri.
+Łup z bossa!|Boss loot!|Bossbytte!|Boso grobis!
+Boss uciekł|The boss got away|Bossen slapp unna|Bosas pabėgo
+Cały fiord świętuje. To twoja część.|The whole fjord is celebrating. This is your share.|Hele fjorden feirer. Dette er din del.|Visas fiordas švenčia. Tai tavo dalis.
+Nie padł, ale za obrażenia też coś się należy.|It did not fall, but damage deserves a reward too.|Den falt ikke, men skaden gir også belønning.|Jis nekrito, bet už žalą irgi priklauso atlygis.
+Boss padł!|The boss is down!|Bossen er nede!|Bosas krito!
+Padłeś w walce!|You fell in battle!|Du falt i kamp!|Kritai mūšyje!
+Koniec czasu!|Time is up!|Tiden er ute!|Laikas baigėsi!
+Wycofujesz się|You retreat|Du trekker deg|Atsitrauki
+Zapisuję wynik...|Saving the result...|Lagrer resultatet...|Įrašau rezultatą...
+Nie udało się zapisać wyniku. Sprawdź internet.|Could not save the result. Check your connection.|Kunne ikke lagre resultatet. Sjekk nettet.|Nepavyko įrašyti rezultato. Patikrink internetą.
+Zwołaj znajomych. Razem jest łatwiej, bo jeden drugiego podnosi.|Call your friends. It is easier together, because you can pick each other up.|Kall på vennene. Sammen er det lettere, for dere kan reise hverandre opp.|Kviesk draugus. Kartu lengviau, nes galite vienas kitą pakelti.
+Nie masz już dziś ataków, więc ta walka jest dla zabawy.|You have no attacks left today, so this fight is just for fun.|Du har ingen angrep igjen i dag, så denne kampen er bare for moro.|Šiandien atakų nebeturi, tad ši kova tik dėl pramogos.
+Wikingu, potrzebna pomoc! Bijemy razem bossa:|Viking, we need your help! We are fighting a boss together:|Viking, vi trenger deg! Vi slåss mot en boss sammen:|Vikinge, reikia pagalbos! Kartu mušame bosą:
+Wikingu, potrzebna pomoc! Zagraj ze mną w FjordKings.|Viking, I need your help! Play FjordKings with me.|Viking, jeg trenger deg! Spill FjordKings med meg.|Vikinge, reikia pagalbos! Žaisk su manimi FjordKings.
+Gra działa w przeglądarce, nic nie instalujesz.|It runs in your browser, nothing to install.|Spillet går i nettleseren, ingenting å installere.|Žaidimas veikia naršyklėje, nieko diegti nereikia.
+Link skopiowany. Wklej go w wiadomości.|Link copied. Paste it into a message.|Lenken er kopiert. Lim den inn i en melding.|Nuoroda nukopijuota. Įklijuok ją į žinutę.
+Twój link|Your link|Lenken din|Tavo nuoroda
+Skopiuj go i wyślij znajomym.|Copy it and send it to your friends.|Kopier den og send den til vennene dine.|Nukopijuok ją ir nusiųsk draugams.
+Wezwanie o pomoc!|A call for help!|Et rop om hjelp!|Pagalbos šauksmas!
+Ten gracz woła cię do FjordKings. Dodać go do znajomych? Potem możecie razem chodzić na wyprawy.|This player is calling you to FjordKings. Add them as a friend? Then you can go on quests together.|Denne spilleren kaller deg til FjordKings. Legge til som venn? Da kan dere dra på ferder sammen.|Šis žaidėjas kviečia tave į FjordKings. Pridėti jį prie draugų? Tada galėsite kartu eiti į žygius.
+woła cię na pomoc!|is calling you for help!|roper på deg om hjelp!|šaukiasi tavo pagalbos!
+Obrażenia, które już zadałeś, zostaną policzone. Ten atak przepadnie.|The damage you have already done will count. This attack is used up.|Skaden du allerede har gjort, teller. Dette angrepet er brukt opp.|Jau padaryta žala bus įskaityta. Ši ataka bus išnaudota.
+Zwołaj znajomych|Call friends|Kall på venner|Kviesk draugus
+W zatoce przy osadzie stoi boss, a jego życie jest wspólne dla wszystkich graczy. Każdy ma trzy ataki dziennie, sam albo ze znajomymi. Gdy boss padnie, każdy, kto pomógł, dostaje łup.|A boss stands in the bay by your village, and its life is shared by all players. Everyone gets three attacks a day, alone or with friends. When the boss falls, everyone who helped gets loot.|En boss står i bukta ved landsbyen, og livet hans deles av alle spillere. Alle har tre angrep om dagen, alene eller med venner. Når bossen faller, får alle som hjalp, bytte.|Įlankoje prie kaimo stovi bosas, o jo gyvybė bendra visiems žaidėjams. Kiekvienas turi tris atakas per dieną, vienas arba su draugais. Kai bosas krenta, visi padėję gauna grobio.
 `.trim().split('\n').map(l=>l.split('|'));
