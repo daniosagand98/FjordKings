@@ -2122,9 +2122,9 @@ Silniejszy od ciebie|Stronger than you|Sterkere enn deg|Stipresnis už tave
 Słabszy od ciebie|Weaker than you|Svakere enn deg|Silpnesnis už tave
 Równy przeciwnik|An even match|Jevnbyrdig motstander|Lygus varžovas
 Trofea za wygraną:|Trophies for a win:|Trofeer for seier:|Trofėjai už pergalę:
-Wracasz do domu?|Going home?|Vil du dra hjem?|Grįžti namo?
+Uciekasz do domu?|Running home?|Stikker du hjem?|Bėgi namo?
 Zabierzesz wszystko, co już masz. Gdy padniesz w walce, stracisz połowę.|You keep everything you have so far. If you fall in battle, you lose half.|Du beholder alt du har nå. Faller du i kamp, mister du halvparten.|Pasiimsi viską, ką jau turi. Jei krisi kovoje, prarasi pusę.
-Wracam|Go home|Dra hjem|Grįžtu
+Uciekam|Run away|Stikk av|Bėgu
 Gram dalej|Keep playing|Spill videre|Žaidžiu toliau
 Przerwij wyprawę|Stop the quest|Avbryt ferden|Nutraukti žygį
 Przedmiot!|An item!|En gjenstand!|Daiktas!
