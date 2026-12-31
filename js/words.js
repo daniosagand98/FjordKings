@@ -2332,4 +2332,23 @@ woła cię na pomoc!|is calling you for help!|roper på deg om hjelp!|šaukiasi 
 Obrażenia, które już zadałeś, zostaną policzone. Ten atak przepadnie.|The damage you have already done will count. This attack is used up.|Skaden du allerede har gjort, teller. Dette angrepet er brukt opp.|Jau padaryta žala bus įskaityta. Ši ataka bus išnaudota.
 Zwołaj znajomych|Call friends|Kall på venner|Kviesk draugus
 W zatoce przy osadzie stoi boss, a jego życie jest wspólne dla wszystkich graczy. Każdy ma trzy ataki dziennie, sam albo ze znajomymi. Gdy boss padnie, każdy, kto pomógł, dostaje łup.|A boss stands in the bay by your village, and its life is shared by all players. Everyone gets three attacks a day, alone or with friends. When the boss falls, everyone who helped gets loot.|En boss står i bukta ved landsbyen, og livet hans deles av alle spillere. Alle har tre angrep om dagen, alene eller med venner. Når bossen faller, får alle som hjalp, bytte.|Įlankoje prie kaimo stovi bosas, o jo gyvybė bendra visiems žaidėjams. Kiekvienas turi tris atakas per dieną, vienas arba su draugais. Kai bosas krenta, visi padėję gauna grobio.
+Nosisz to teraz|You are wearing this|Du har på deg dette|Dabar tai dėvi
+Po zamianie:|After swapping:|Etter bytte:|Pakeitus:
+Bez zmian|No change|Ingen endring|Be pokyčių
+Dotknij, żeby zamknąć|Tap to close|Trykk for å lukke|Paliesk, kad uždarytum
+Szwagier z młotkiem|Brother-in-Law with a Hammer|Svoger med hammer|Svainis su plaktuku
+Brygada trolli|Troll Crew|Trollgjeng|Trolių brigada
+Kufel na drogę|One for the Road|Et krus til veien|Bokalas kelionei
+Beczka od Helgi|Helga's Barrel|Helgas tønne|Helgos statinė
+Skraca trwającą budowę.|Shortens the current construction.|Forkorter byggingen som pågår.|Sutrumpina vykstančias statybas.
+Od razu dolewa miodu do beczki.|Adds mead to the barrel right away.|Fyller på mjød med en gang.|Iškart įpila midaus į statinę.
+Bardzo rzadko trafia się na wygranych wyprawach i u bossa.|A very rare find on won quests and at the boss.|Et svært sjeldent funn på vunne ferder og hos bossen.|Labai retas radinys laimėtuose žygiuose ir pas bosą.
+Karty pomocy|Help cards|Hjelpekort|Pagalbos kortos
+Masz:|You have:|Du har:|Turi:
+Teraz nic nie budujesz.|You are not building anything now.|Du bygger ingenting nå.|Dabar nieko nestatai.
+Użyj|Use|Bruk|Naudoti
+Rzadkie znalezisko!|A rare find!|Et sjeldent funn!|Retas radinys!
+Porównywanie przedmiotów|Comparing items|Sammenligne gjenstander|Daiktų palyginimas
+Przytrzymaj palcem dowolny przedmiot: w plecaku, na rynku, w kuźni albo przy znalezisku. Zobaczysz obok to, co teraz nosisz, i co się zmieni.|Press and hold any item: in the backpack, at the market, in the forge or when you find one. You will see what you are wearing now and what would change.|Hold fingeren på en gjenstand: i sekken, på markedet, i smia eller når du finner en. Da ser du hva du har på deg nå, og hva som endrer seg.|Palaikyk pirštą ant bet kurio daikto: kuprinėje, turguje, kalvėje ar prie radinio. Šalia pamatysi, ką dabar dėvi ir kas pasikeistų.
+Na wygranych wyprawach i u bossa bardzo rzadko trafisz kartę pomocy. Jedne skracają budowę, inne od razu dolewają miodu. Użyjesz ich tutaj, w kolejce budowy albo przy beczce z miodem.|Very rarely you find a help card on won quests and at the boss. Some shorten construction, others add mead right away. Use them here, in the building queue or by the mead barrel.|Svært sjelden finner du et hjelpekort på vunne ferder og hos bossen. Noen forkorter byggingen, andre fyller på mjød med en gang. Du bruker dem her, i byggekøen eller ved mjødtønna.|Labai retai laimėtuose žygiuose ir pas bosą rasi pagalbos kortą. Vienos sutrumpina statybas, kitos iškart įpila midaus. Naudok jas čia, statybų eilėje arba prie midaus statinės.
 `.trim().split('\n').map(l=>l.split('|'));
