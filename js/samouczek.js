@@ -42,7 +42,7 @@ window.SAM0=E=>{const R=[
 ['Stajnia','Konie w stajni aż rwą się do wyścigu. Zajrzysz?',[
  ['kon','Wyścigi konne','W stajni postawisz na konia albo pojedziesz własnym. Wygrywaj w lidze, żeby awansować, albo ścigaj się na żywo ze znajomymi.','#panel [data-kw]','b:stajnia']]],
 ['Plac targowy','Brakuje ci żelaza albo drewna? Pokażę ci targ.',[
- ['tar','Plac targowy','Tu wymienisz jedne surowce na drugie. Im wyższy poziom placu, tym lepsza wymiana.','#panel #t-a','b:targ'],
+ ['tar','Plac targowy','Tu wymienisz jedne surowce na drugie. Ilość wybierz suwakiem. Im wyższy poziom placu, tym lepsza wymiana.','#panel .tgt','b:targ'],
  ['ryn','Rynek graczy','Na rynku kupisz przedmioty i surowce od innych graczy. Możesz też wystawić swoje.','#panel [data-ry]','b:targ']]],
 ['Obrona','Ktoś w końcu nas napadnie. Przygotujemy osadę?',[
  ['obr','Obrona osady','Ustaw wieże, ich ulepszenia i pułapki. Punkty na obronę daje strażnica, więc ją też rozbudowuj.','#v-najazd .twr','def'],

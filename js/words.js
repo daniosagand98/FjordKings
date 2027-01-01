@@ -2075,7 +2075,7 @@ W ustawieniach znajdziesz kronikę. Obejrzysz w niej powtórki napadów na ciebi
 Wyślij bohatera na wyprawę. Kosztuje to miód, który sam się uzupełnia. Bohater wraca z doświadczeniem, a czasem z przedmiotem.|Send your hero on a quest. It costs mead, which refills on its own. The hero returns with experience and sometimes an item.|Send helten på ferd. Det koster mjød, som fylles på av seg selv. Helten kommer tilbake med erfaring og noen ganger en gjenstand.|Išsiųsk herojų į žygį. Tai kainuoja midaus, kuris pats pasipildo. Herojus grįžta su patirtimi, o kartais ir su daiktu.
 W karczmie zagrasz z Flokim w kości o surowce. Floki przysięga, że gra uczciwie.|In the tavern you can play dice against Floki for resources. Floki swears he plays fair.|På vertshuset kan du spille terning mot Floki om ressurser. Floki sverger på at han spiller ærlig.|Smuklėje su Flokiu žaisi kauliukais iš išteklių. Flokis prisiekia, kad žaidžia sąžiningai.
 W stajni postawisz na konia albo pojedziesz własnym. Wygrywaj w lidze, żeby awansować, albo ścigaj się na żywo ze znajomymi.|In the stable you can bet on a horse or ride your own. Win in the league to move up, or race your friends live.|I stallen kan du satse på en hest eller ri din egen. Vinn i ligaen for å rykke opp, eller ri om kapp med venner direkte.|Arklidėje statysi už žirgą arba josi savuoju. Laimėk lygoje, kad pakiltum, arba lenktyniauk su draugais gyvai.
-Tu wymienisz jedne surowce na drugie. Im wyższy poziom placu, tym lepsza wymiana.|Here you swap one resource for another. The higher the square's level, the better the rate.|Her bytter du én ressurs mot en annen. Jo høyere nivå på torget, desto bedre kurs.|Čia vienus išteklius iškeisi į kitus. Kuo aukštesnis aikštės lygis, tuo geresnis kursas.
+Tu wymienisz jedne surowce na drugie. Ilość wybierz suwakiem. Im wyższy poziom placu, tym lepsza wymiana.|Here you swap one resource for another. Pick the amount with the slider. The higher the square's level, the better the rate.|Her bytter du én ressurs mot en annen. Velg mengden med glidebryteren. Jo høyere nivå på torget, desto bedre kurs.|Čia vienus išteklius iškeisi į kitus. Kiekį pasirink slankikliu. Kuo aukštesnis aikštės lygis, tuo geresnis kursas.
 Na rynku kupisz przedmioty i surowce od innych graczy. Możesz też wystawić swoje.|On the market you can buy items and resources from other players. You can also put up your own.|På markedet kjøper du gjenstander og ressurser fra andre spillere. Du kan også legge ut dine egne.|Turguje pirksi daiktus ir išteklius iš kitų žaidėjų. Gali pasiūlyti ir savo.
 Dodaj znajomego po nazwie. Możecie na siebie napadać, wymieniać się rzeczami i ścigać.|Add a friend by name. You can raid each other, trade things and race.|Legg til en venn med navnet. Dere kan angripe hverandre, bytte ting og ri om kapp.|Pridėk draugą pagal vardą. Galite vienas kitą pulti, keistis daiktais ir lenktyniauti.
 Za swoje wyczyny zbierasz gwiazdki i nagrody. Czerwona kropka znaczy, że coś na ciebie czeka.|Your deeds earn you stars and rewards. A red dot means something is waiting for you.|Du samler stjerner og belønninger for bragdene dine. En rød prikk betyr at noe venter på deg.|Už savo žygdarbius renki žvaigždutes ir apdovanojimus. Raudonas taškas reiškia, kad kažkas tavęs laukia.
@@ -2377,4 +2377,14 @@ Przytrzymaj przedmiot|Hold an item|Hold på en gjenstand|Palaikyk daiktą
 Przytrzymaj palcem dowolny przedmiot, a zobaczysz porównanie z tym, co nosisz.|Press and hold any item to compare it with what you are wearing.|Hold fingeren på en gjenstand for å sammenligne den med det du har på deg.|Palaikyk pirštą ant bet kurio daikto ir pamatysi palyginimą su tuo, ką dėvi.
 szansa #%|chance #%|sjanse #%|tikimybė #%
 Przedmiot: #%|Item: #%|Gjenstand: #%|Daiktas: #%
+Zamień miejscami|Swap sides|Bytt plass|Sukeisti vietomis
+Mniej|Less|Mindre|Mažiau
+Więcej|More|Mer|Daugiau
+Wymiana jest od # sztuk.|The minimum trade is #.|Du må bytte minst #.|Mainyti galima nuo # vienetų.
+Dotknij budynku na obrazku, żeby obejrzeć go w #D z każdej strony.|Tap a building in the picture to see it in #D from every side.|Trykk på en bygning på bildet for å se den i #D fra alle sider.|Paliesk pastatą paveikslėlyje ir apžiūrėk jį #D iš visų pusių.
+Koszty rozbudowy|Upgrade costs|Kostnader for utbygging|Plėtros kaina
+Młyn|Mill|Mølle|Malūnas
+Chatka|Hut|Hytte|Trobelė
+Szopa na łodzie|Boathouse|Naust|Valčių pašiūrė
+Długi statek|Longship|Langskip|Drakaras
 `.trim().split('\n').map(l=>l.split('|'));
